@@ -40,7 +40,7 @@
 | **Data** | Segunda-feira, **22/03/2027** (clínicas costumam folgar nesse dia) |
 | **Local** | Espaço fechado em Barra da Tijuca (contrato assinado). Nome e endereço: **A DEFINIR** no documento |
 | **Capacidade** | 120 pessoas |
-| **Divisão** | 85 ingressos pagos + cerca de 35 gratuidades e convidados |
+| **Divisão** | 85 ingressos pagos + cerca de 35 gratuidades (10 a 12 prospects qualificados, o resto é família) |
 | **Formato** | Tarde e início de noite, com pôr do sol (por volta das 18h em março, a confirmar) |
 | **Horário** | Credenciamento às 17h, início às 18h em ponto (confirmado; programa a detalhar) |
 | **Público** | Profissionais da harmonização |
@@ -70,7 +70,7 @@ O pitch do Dr. Bruno acontece **primeiro** no programa.
 
 ## 4. Metas
 
-Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 7%, 35 gratuidades. Presença estimada de 85% a 90% dos pagantes e de 60% a 70% das gratuidades. As conversões no dia são **hipóteses**, calibradas pelo jantar. Detalhes em `meta-vendas.md`.
+Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 7%, 35 gratuidades (**no máximo 10 a 12 são oportunidades de venda; o resto é família**). Presença estimada de 85% a 90% dos pagantes e de 60% a 70% das gratuidades. As conversões no dia são **hipóteses**, calibradas pelo jantar. Detalhes em `meta-vendas.md`.
 
 | Meta | Piso | Alvo | Arrojada |
 |---|---|---|---|
@@ -79,19 +79,20 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 | Receita de ingressos | R$ 40,3 mil | R$ 61,8 mil | R$ 73,6 mil |
 | Custo (infra + taxas) | R$ 22,8 mil | R$ 24,3 mil | R$ 25,2 mil |
 | **Resultado dos ingressos** | **R$ 17,4 mil** | **R$ 37,5 mil** | **R$ 48,5 mil** |
-| Presentes (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
+| Presentes no total, com a família (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
+| **Pessoas aptas a comprar** (pagantes presentes + cerca de 7 prospects gratuitos) | **cerca de 51** | **cerca de 72** | **cerca de 81** |
 | **Novos contratos da Altta** (meta: 25 a 30) | **25** | **28** | **30** |
 | Ticket médio dos contratos | R$ 6 mil | R$ 6 mil | R$ 6 mil |
 | **Valor contratado** | **R$ 150 mil** | **R$ 168 mil** | **R$ 180 mil** |
 | **Faturamento total projetado** (ingressos + contratos) | **R$ 190 mil** | **R$ 230 mil** | **R$ 254 mil** |
-| Conversão necessária sobre os presentes | cerca de 38% | cerca de 32% | cerca de 31% |
+| Conversão necessária sobre as pessoas aptas | cerca de 49% | cerca de 39% | cerca de 37% |
 | Em caixa dos contratos depois dos custos da empresa (≈ 67%) | cerca de R$ 100 mil | cerca de R$ 113 mil | cerca de R$ 121 mil |
 | Calls de diagnóstico (conversa de fechamento em metade dos casos) | cerca de 50 | cerca de 56 | cerca de 60 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
 **Ponto de equilíbrio dos ingressos:** 27 ingressos pagos.
 
-**Atenção:** a conversão necessária (31% a 38% dos presentes) é bem mais alta do que a hipótese anterior. Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
+**Atenção:** a conversão necessária (37% a 49% das pessoas aptas a comprar, já que só 10 a 12 gratuitos são prospects e o resto é família) é bem mais alta do que a hipótese anterior. A 30% de conversão, o Alvo rende cerca de 22 contratos (R$ 194 mil de faturamento total). Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
 
 **Ainda não descontados:** tráfego pago, filmagem, brindes.
 
@@ -136,7 +137,7 @@ A identidade completa está em `identidade.md`.
 
 Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 7.
 
-**Gratuidades e convidados (cerca de 35):** convidados dos clientes (a maior parte), parceiros e fornecedores, criadores de conteúdo, reserva. Regras: confirmação nominal, valor do ingresso informado no convite e restrição a profissionais da harmonização.
+**Gratuidades (cerca de 35):** **10 a 12 prospects qualificados** (profissionais da harmonização, convidados dos clientes e parceiros, escolhidos pelo perfil) e **o restante é família**. Regras: confirmação nominal e valor do ingresso informado no convite para os prospects.
 
 **No cadastro, perguntar o faturamento mensal** (até R$ 20 mil, R$ 20 a 30 mil, R$ 40 a 50 mil ou mais), para que cada vendedor saiba quem abordar.
 

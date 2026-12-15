@@ -49,18 +49,35 @@ Ponto de equilíbrio dos ingressos: **27 ingressos pagos**.
 
 ## Atenção: a conversão exigida é alta
 
+Dos 35 lugares gratuitos, **no máximo 10 a 12 são oportunidades de venda** (convidados qualificados). Os demais são família e não entram na conta de venda. Quem pode comprar na sala, então, é: pagantes presentes + cerca de 11 prospects gratuitos (60% a 70% de presença, ≈ 7 pessoas).
+
 | | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Presentes estimados (85% a 90% dos pagantes + 60% a 70% das gratuidades) | ≈ 66 | ≈ 87 | ≈ 97 |
-| Contratos necessários | 25 | 28 | 30 |
-| **Conversão sobre os presentes** | **≈ 38%** | **≈ 32%** | **≈ 31%** |
+| Pagantes presentes (≈ 87% dos pagantes) | ≈ 44 | ≈ 64 | ≈ 74 |
+| Prospects gratuitos presentes (≈ 7) | ≈ 7 | ≈ 7 | ≈ 7 |
+| **Pessoas aptas a comprar** | **≈ 51** | **≈ 72** | **≈ 81** |
+| Contratos da meta | 25 | 28 | 30 |
+| **Conversão necessária** | **≈ 49%** | **≈ 39%** | **≈ 37%** |
 
-No jantar foram 5 fechamentos para 9 presentes (56%), mas numa sala pequena e aquecida. Para sustentar 31% a 38% numa sala de 66 a 97 pessoas:
+No jantar foram 5 fechamentos para 9 presentes (56%), numa sala pequena e aquecida. Numa sala de 51 a 81 pessoas aptas, 37% a 49% é muito exigente.
+
+**O que sai com conversões mais realistas (hipóteses):**
+
+| Conversão sobre as pessoas aptas | Piso (51) | Alvo (72) | Arrojada (81) |
+|---|---|---|---|
+| 25% | 13 contratos | 18 | 20 |
+| 30% | 15 contratos | 22 | 24 |
+| 35% | 18 contratos | 25 | 28 |
+
+A 30% de conversão, o faturamento total (ingressos + contratos a R$ 6 mil) fica em cerca de **R$ 130 mil (Piso), R$ 194 mil (Alvo) e R$ 218 mil (Arrojada)**. Chegar a 25 a 30 contratos pede um cenário Alvo ou Arrojada com conversão acima de 35%, ou contratos vindos de fora da sala.
+
+**Como aproximar da meta:**
 
 - **Cabines de diagnóstico** durante o evento, com a call de fechamento já marcada.
-- **Time de vendas dimensionado** para a sala (calls nos 7 dias seguintes).
-- **Lista dos presentes qualificada antes**, com faturamento informado no cadastro.
-- Parte dos contratos pode vir de **quem comprou ingresso e não foi** ou de convidados que o time contata depois. Vale acompanhar de onde vem cada contrato.
+- **Calls antes do evento** com quem comprou ingresso, usando o faturamento informado no cadastro.
+- **Fechamento por ligação nos 7 dias seguintes**, inclusive para quem comprou e não foi, e para leads da comunidade do WhatsApp.
+- **Mais pagantes na sala:** cada ingresso a mais aumenta o público apto.
+- **Acompanhar de onde vem cada contrato** (presente, ausente, prospect gratuito), para ajustar a meta ao longo da venda.
 
 ## Marcos de venda de ingressos (cenário Alvo)
 
@@ -78,7 +95,7 @@ Ritmo médio: cerca de 10 ingressos por semana no lote 1, 8 a 9 no lote 2 e 4 no
 |---|---|---|
 | 31/01 | 24 ingressos | Reforçar tráfego e contato direto com a base |
 | 28/02 | 50 ingressos ou menos de 6 Ouro | Ligar para os clientes de maior potencial, rever a oferta Ouro |
-| 10/03 | 60 ingressos | Aumentar gratuidades qualificadas para encher a sala |
+| 10/03 | 60 ingressos | Intensificar a divulgação e a ligação para a base (os gratuitos são só 10 a 12 prospects e o resto é família) |
 
 ## Pendências
 

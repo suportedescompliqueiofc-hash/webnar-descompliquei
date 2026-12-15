@@ -66,7 +66,7 @@ Pelo que encontrei, o padrão é **kit incluído no ingresso base**, e os nívei
 
 ### Proposta para o Summit
 
-**Kit básico para todo mundo que vai** (pagantes e gratuitos): é o padrão dos eventos grandes, e os 35 gratuitos são justamente o público que a Altta quer converter.
+**Kit básico para pagantes e para os 10 a 12 prospects gratuitos:** é o padrão dos eventos grandes, e esses prospects são o público que a Altta quer converter. **Família:** só credencial e um lembrete simples (cerca de 23 pessoas), o que economiza algo como R$ 700 em relação ao kit completo. Decida se quer assim.
 
 - Credencial "expedição" com cordão.
 - Caderno ou bloco com a marca, mais uma caneta.
