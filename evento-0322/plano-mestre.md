@@ -42,7 +42,7 @@
 | **Capacidade** | 120 pessoas |
 | **Divisão** | 85 ingressos pagos + cerca de 35 gratuidades e convidados |
 | **Formato** | Tarde e início de noite, com pôr do sol (por volta das 18h em março, a confirmar) |
-| **Horário** | 16h às 21h (proposta) |
+| **Horário** | Credenciamento às 17h, início às 18h em ponto (confirmado; programa a detalhar) |
 | **Público** | Profissionais da harmonização |
 | **Palestrante** | Dr. Bruno Velasco (permuta, sem cachê). **Tema: A DEFINIR** |
 | **Conceito** | **Altta Summit**: grandeza, altitude, estar acima. Pôr do sol visto do alto, com o ouro da Altta como assinatura (ver `identidade.md`) |
@@ -158,6 +158,8 @@ Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 
 
 ## 7. Programação do dia (proposta)
 
+> **Atenção:** o horário foi atualizado para credenciamento às 17h e início às 18h. A tabela abaixo ainda tem os horários antigos e será refeita no briefing do evento.
+
 | Horário | Momento |
 |---|---|
 | 16h | Credenciamento e welcome drink |
@@ -247,14 +249,19 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 ## 10. Orçamento (estimativas)
 
+Detalhes e benchmark de brindes em `background-verbas.md`.
+
 | Item | Valor |
 |---|---|
 | **Infra (espaço, comida e bebida, som, decoração)** | **R$ 20 mil, fixo** |
-| Palestrante | R$ 0 (permuta) |
+| Filmagem e foto | R$ 1 mil |
+| Tráfego pago | R$ 3 a 5 mil |
+| Brindes e kits | R$ 3 a 6 mil (recomendado R$ 4,5 mil) |
+| Palestrantes | R$ 0 (permuta) |
 | Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
-| Filmagem e foto | **A DEFINIR** |
-| Tráfego pago | **A DEFINIR** |
-| Brindes e kits | **A DEFINIR** |
+| **Total fora a taxa** | **R$ 27 a 32 mil** (recomendado R$ 29,5 mil) |
+
+Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 27 para cerca de **40 ingressos pagos**.
 
 ---
 
