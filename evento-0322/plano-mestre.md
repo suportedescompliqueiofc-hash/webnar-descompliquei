@@ -2,7 +2,7 @@
 
 > Documento de trabalho para o time. Itens marcados **A DEFINIR** dependem de decisão ou de dado que ainda não temos.
 > Valores de **comida, bebida e plataforma** são estimativas, a confirmar com orçamentos reais.
-> Versão 2 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`)
+> Versão 3 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`) · meta de ingressos em `meta-vendas.md` e `meta-vendas.png` · **infra fixa em R$ 20 mil**
 
 ---
 
@@ -70,25 +70,29 @@ O pitch do Dr. Bruno acontece **primeiro** no programa.
 
 ## 4. Metas
 
-Premissas: presença de cerca de 85% a 90% dos pagantes e de 60% a 70% das gratuidades (**cerca de 95 pessoas na sala**). Conversões são **hipóteses**, calibradas pelo jantar.
+Premissas: infra **R$ 20 mil (fixo)**, comida e bebida a R$ 100 por pessoa para os 120, taxas de 7%, 35 gratuidades. Presença estimada de 85% a 90% dos pagantes e de 60% a 70% das gratuidades. As conversões no dia são **hipóteses**, calibradas pelo jantar. Detalhes em `meta-vendas.md`.
 
 | Meta | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Ingressos pagos vendidos | 51 (60%) | 68 (80%) | 85 (100%) |
-| Receita de ingressos | R$ 43 mil | R$ 58 mil | R$ 73,6 mil |
-| Custo total (infra R$ 8 mil + comida e bebida) | R$ 16,6 mil | R$ 18,3 mil | R$ 20 mil |
-| **Resultado dos ingressos** | **R$ 26,6 mil** | **R$ 39,9 mil** | **R$ 53,6 mil** |
-| Fechamentos do programa Altta (% dos presentes) | 5% (≈ 5) | 8% (≈ 8) | 12% (≈ 11) |
-| Valor contratado (ticket médio de R$ 4 mil) | R$ 20 mil | R$ 32 mil | R$ 46 mil |
-| Em caixa depois dos custos da empresa (≈ 67%) | R$ 13 mil | R$ 21 mil | R$ 31 mil |
-| Calls de diagnóstico agendadas | 10 | 18 | 25 |
+| Ingressos pagos vendidos | 50 | 74 | 85 |
+| **Plano 3 (Topo) vendidos** | **6 (mínimo)** | **8** | **10** |
+| Receita de ingressos | R$ 40,3 mil | R$ 61,8 mil | R$ 73,6 mil |
+| Custo (infra + comida e bebida + taxas) | R$ 31,3 mil | R$ 35,2 mil | R$ 37,2 mil |
+| **Resultado dos ingressos** | **R$ 8,9 mil** | **R$ 26,6 mil** | **R$ 36,5 mil** |
+| Presentes (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
+| Fechamentos do programa Altta (5% / 8% / 12% dos presentes) | 3 | 7 | 12 |
+| Valor contratado (ticket médio de R$ 4 mil) | R$ 12 mil | R$ 28 mil | R$ 48 mil |
+| Em caixa depois dos custos da empresa (≈ 67%) | R$ 8 mil | R$ 19 mil | R$ 32 mil |
+| Calls de diagnóstico agendadas | 8 | 15 | 22 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
-**Ainda não descontados:** tráfego pago, taxas da plataforma de ingresso e do cartão (5% a 10%), filmagem, brindes.
+**Ponto de equilíbrio dos ingressos:** 37 ingressos pagos.
+
+**Ainda não descontados:** tráfego pago, filmagem, brindes.
 
 **Metas de conteúdo:** ver o briefing de filmagem (seção 8).
 
-**Meta da mentoria do Dr. Bruno:** **A DEFINIR** com ele (preço, número de vagas e a comissão da Altta).
+**Meta da mentoria do Dr. Bruno:** definida com ele, fora deste documento.
 
 ---
 
@@ -122,6 +126,8 @@ A identidade completa está em `identidade.md`.
 | Lote 3 | R$ 697 | R$ 1.097 | |
 | Preço único | | | R$ 1.997 |
 | Entrega | Acesso, coquetel, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + mesa reservada, **diagnóstico individual**, acompanhamento. **O que a Altta entrega: A DEFINIR** |
+
+**Meta do Plano 3 (Topo): no mínimo 6 vendidos até 28/02**, por convite personalizado aos clientes e contatos de maior faturamento.
 
 Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 7.
 
@@ -238,12 +244,12 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 | Item | Valor |
 |---|---|
-| Infra (espaço, som, decoração) | até R$ 8 mil (**o teto que você definiu**) |
-| Comida e bebida | cerca de R$ 100 por pessoa, para os 120 (**A CONFIRMAR**) |
+| **Infra (espaço, som, decoração)** | **R$ 20 mil, fixo** |
+| Comida e bebida | cerca de R$ 100 por pessoa para os 120 = R$ 12 mil (**confirmar o que já está nos R$ 20 mil**) |
 | Palestrante | R$ 0 (permuta) |
+| Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
 | Filmagem e foto | **A DEFINIR** |
 | Tráfego pago | **A DEFINIR** |
-| Taxas da plataforma de ingresso e do cartão | 5% a 10% da receita |
 | Brindes e kits | **A DEFINIR** |
 
 ---
@@ -267,7 +273,7 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 | Risco | Como reduzir |
 |---|---|
-| Vender poucos ingressos a R$ 497 ou mais | Começar a venda para a base quente, acompanhar semanalmente e ter meta mínima de 51 pagantes |
+| Vender poucos ingressos a R$ 497 ou mais | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de 37 ingressos pagos e o piso é de 50 |
 | Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
 | Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
 | Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |
