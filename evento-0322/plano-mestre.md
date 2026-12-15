@@ -1,0 +1,289 @@
+# Evento de 22/03/2027 — Plano-mestre
+
+> Documento de trabalho para o time. Itens marcados **A DEFINIR** dependem de decisão ou de dado que ainda não temos.
+> Valores de **comida, bebida e plataforma** são estimativas, a confirmar com orçamentos reais.
+> Versão 1 · 15/12/2026
+
+---
+
+## 1. Contexto (background)
+
+**A Altta** ajuda profissionais da harmonização a crescer. Afirmação de prova usada na comunicação: *"mais de R$ 5 milhões de faturamento gerado para a área da harmonização nos últimos 7 meses"* (**confirmar o número antes de usar em qualquer peça pública**).
+
+**O primeiro evento: o jantar de 07/12/2026** (Bauru de Nova Iguaçu)
+
+| Indicador | Resultado |
+|---|---|
+| Custo total do evento | cerca de R$ 800 |
+| Pessoas na sala | 9 |
+| Calls agendadas | 6 |
+| Fechamentos | 5 (1 call ainda por acontecer) |
+| Valor contratado | R$ 20 mil, já recebido |
+| Em caixa depois dos custos da empresa | cerca de R$ 13 a 14 mil |
+| Retorno sobre o custo do evento | mais de 16 vezes (em caixa) |
+
+**O que o jantar ensinou**
+
+1. Evento pequeno e íntimo, com proposta no mesmo dia, converte muito (mais de metade da sala virou cliente). A amostra é pequena e a sala era aquecida, então não é uma regra.
+2. A ocupação ficou em cerca de 30% dos lugares previstos. A captação e o acompanhamento de presença precisam de mais método.
+3. Vender o evento e o nível da sala funcionou melhor do que vender os palestrantes.
+4. A mecânica de convidado (cada cliente leva alguém da área) é um canal de aquisição.
+
+**Por que um evento maior agora:** ganhar escala de alcance e de posicionamento, sem abrir mão da conversão que o formato íntimo mostrou.
+
+---
+
+## 2. Ficha do evento
+
+| Item | Definição |
+|---|---|
+| **Data** | Segunda-feira, **22/03/2027** (clínicas costumam folgar nesse dia) |
+| **Local** | Espaço fechado em Barra da Tijuca (contrato assinado). Nome e endereço: **A DEFINIR** no documento |
+| **Capacidade** | 120 pessoas |
+| **Divisão** | 85 ingressos pagos + cerca de 35 gratuidades e convidados |
+| **Formato** | Tarde e início de noite, com pôr do sol (por volta das 18h em março, a confirmar) |
+| **Horário** | 16h às 21h (proposta) |
+| **Público** | Profissionais da harmonização |
+| **Palestrante** | Dr. Bruno Velasco (permuta, sem cachê). **Tema: A DEFINIR** |
+| **Conceito visual** | Terraço, praia, natureza. Leve, aberto, com o ouro da Altta como assinatura |
+
+**Dois públicos, duas ofertas, sem sobreposição**
+
+| Faixa de faturamento mensal | Oferta | Quem vende |
+|---|---|---|
+| R$ 20 a 30 mil | Programa da Altta | Equipe da Altta |
+| **R$ 40 a 50 mil ou mais** | **Mentoria do Dr. Bruno** | **Vendedor do Dr. Bruno** (só dele) |
+
+O pitch do Dr. Bruno acontece **primeiro** no programa.
+
+---
+
+## 3. Objetivos
+
+1. **Vender o programa Altta** para a faixa de R$ 20 a 30 mil.
+2. **Gerar conteúdo** de alto valor para as redes, para anúncios e para o próximo evento.
+3. **Posicionar a Altta** como referência na harmonização.
+4. **Cumprir a parceria com o Dr. Bruno:** entregar sala qualificada e estrutura de venda para a mentoria dele.
+5. **Formar uma base de contatos qualificada** (com faturamento informado no cadastro).
+
+---
+
+## 4. Metas
+
+Premissas: presença de cerca de 85% a 90% dos pagantes e de 60% a 70% das gratuidades (**cerca de 95 pessoas na sala**). Conversões são **hipóteses**, calibradas pelo jantar.
+
+| Meta | Piso | Alvo | Arrojada |
+|---|---|---|---|
+| Ingressos pagos vendidos | 51 (60%) | 68 (80%) | 85 (100%) |
+| Receita de ingressos | R$ 43 mil | R$ 58 mil | R$ 73,6 mil |
+| Custo total (infra R$ 8 mil + comida e bebida) | R$ 16,6 mil | R$ 18,3 mil | R$ 20 mil |
+| **Resultado dos ingressos** | **R$ 26,6 mil** | **R$ 39,9 mil** | **R$ 53,6 mil** |
+| Fechamentos do programa Altta (% dos presentes) | 5% (≈ 5) | 8% (≈ 8) | 12% (≈ 11) |
+| Valor contratado (ticket médio de R$ 4 mil) | R$ 20 mil | R$ 32 mil | R$ 46 mil |
+| Em caixa depois dos custos da empresa (≈ 67%) | R$ 13 mil | R$ 21 mil | R$ 31 mil |
+| Calls de diagnóstico agendadas | 10 | 18 | 25 |
+| Cadastros com faturamento informado | 100% dos ingressos | | |
+
+**Ainda não descontados:** tráfego pago, taxas da plataforma de ingresso e do cartão (5% a 10%), filmagem, brindes.
+
+**Metas de conteúdo:** ver o briefing de filmagem (seção 8).
+
+**Meta da mentoria do Dr. Bruno:** **A DEFINIR** com ele (preço, número de vagas e a comissão da Altta).
+
+---
+
+## 5. Nome do evento
+
+| Opção | Ideia |
+|---|---|
+| **Alta Temporada** (recomendada) | Brinca com "Altta" e com a praia. Alta temporada é o momento de mais movimento e resultado |
+| **Maré Altta** | "Maré alta": a maré que sobe, crescimento. Curto e fácil de lembrar |
+| Horizonte Altta | Pôr do sol, olhar para frente |
+| Altta Sunset | Direto e internacional, menos exclusivo |
+| Nível Altta | Reforça "acima do mercado" |
+
+**Sugestão de frase:** *"Uma tarde para colocar o seu negócio em alta temporada."*
+
+**Identidade:** manter a Altta (preto e dourado) como assinatura e acrescentar areia, azul-profundo e verde, para o clima de natureza. **A DEFINIR com o time de design.**
+
+---
+
+## 6. Oferta
+
+### 6.1 Ingressos (3 planos)
+
+| | **Plano 1** | **Plano 2** | **Plano 3** |
+|---|---|---|---|
+| Vagas pagas | 50 | 25 | 10 |
+| Lote 1 | R$ 497 | R$ 897 | |
+| Lote 2 | R$ 597 | R$ 997 | |
+| Lote 3 | R$ 697 | R$ 1.097 | |
+| Preço único | | | R$ 1.997 |
+| Entrega | Acesso, coquetel, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + mesa reservada, **diagnóstico individual**, acompanhamento. **O que a Altta entrega: A DEFINIR** |
+
+Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 7.
+
+**Gratuidades e convidados (cerca de 35):** convidados dos clientes (a maior parte), parceiros e fornecedores, criadores de conteúdo, reserva. Regras: confirmação nominal, valor do ingresso informado no convite e restrição a profissionais da harmonização.
+
+**No cadastro, perguntar o faturamento mensal** (até R$ 20 mil, R$ 20 a 30 mil, R$ 40 a 50 mil ou mais), para que cada vendedor saiba quem abordar.
+
+### 6.2 Oferta da Altta no dia
+
+- **Programa Altta**, ticket de referência de R$ 4 mil (**preço e condição de evento: A DEFINIR**).
+- **Mecânica:** conversas e cabines de diagnóstico de 10 a 15 minutos durante o coquetel, com a call de fechamento já marcada.
+- **Condição de evento:** vantagem para quem fecha em até 48 horas depois (**A DEFINIR**).
+
+### 6.3 Oferta do Dr. Bruno
+
+- Mentoria para profissionais que faturam **R$ 40 a 50 mil ou mais**.
+- Pitch dele **primeiro**, no palco, logo depois da palestra.
+- **Vendedor próprio** dele durante o evento.
+- A Altta **estrutura a mentoria** com ele (promessa, método, entrega, preço, oferta do dia, roteiro de venda).
+- **Pendências:** formato, duração, preço, vagas, comissão da Altta e quem recebe o pagamento.
+
+---
+
+## 7. Programação do dia (proposta)
+
+| Horário | Momento |
+|---|---|
+| 16h | Credenciamento e welcome drink |
+| 17h | Abertura Altta (10 min) |
+| 17h10 | Palestra do Dr. Bruno Velasco (40 min) |
+| 17h50 | Pitch da mentoria do Dr. Bruno (15 min) |
+| 18h05 | Pôr do sol, coquetel e networking. Cabines de diagnóstico da Altta |
+| 20h | Encerramento Altta e próximos passos (10 min) |
+| 21h | Fim |
+
+O pôr do sol do dia 22/03 deve cair por volta das 18h. **Confirmar o horário exato** e alinhar a palestra para a luz boa coincidir com a parte mais bonita do evento.
+
+---
+
+## 8. Briefing de filmagem
+
+### Objetivo
+
+Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, **(2)** gerar prova social (depoimentos), **(3)** alimentar conteúdo e anúncios dos próximos meses e do próximo evento.
+
+### Entregáveis (propostas, ajustar com o time de vídeo)
+
+| Peça | Qtde | Prazo de entrega |
+|---|---|---|
+| Aftermovie (clima do evento) | 1 de 60 a 90 s | até 7 dias depois |
+| Teaser para divulgar o próximo evento | 1 de 15 a 30 s | até 7 dias |
+| Cortes verticais da palestra (Reels, Shorts, TikTok) | 6 a 10 | até 5 dias |
+| Depoimentos de participantes | 10 a 15, de 30 a 60 s | até 5 dias |
+| Fotos tratadas | 80 a 120 | até 3 dias |
+| Stories e conteúdo ao vivo no dia | contínuo | no dia |
+
+### Equipe sugerida
+
+- 2 câmeras (uma para palco, uma para bastidores e ambiente)
+- 1 captação de áudio
+- 1 fotógrafo
+- 1 social media no dia
+- Drone, se o espaço e a regulamentação permitirem (**confirmar**)
+
+### Roteiro de captação (shot list)
+
+1. **Antes (15h30):** o espaço vazio e montado, detalhes de decoração, a luz da tarde.
+2. **Chegada e credenciamento:** sorrisos, abraços, crachás, welcome drink.
+3. **Abertura:** a Altta no palco, a plateia reagindo.
+4. **Palestra e pitch do Dr. Bruno:** dois ângulos, plateia atenta, anotações, slides.
+5. **Pôr do sol (golden hour):** é uma janela curta, de uns 25 minutos. **Reservar a melhor câmera** para esse momento, com pessoas, taças e o horizonte.
+6. **Networking:** conversas, trocas de contatos, mesas.
+7. **Cabines de diagnóstico:** conversas de venda **só com autorização expressa** dos envolvidos.
+8. **Encerramento:** o grupo, agradecimento, foto da turma.
+
+### Depoimentos (perguntas)
+
+1. Qual é o seu nome e o que você faz?
+2. O que te trouxe aqui hoje?
+3. O que mais te chamou a atenção?
+4. O que você leva daqui para o seu negócio?
+5. Para quem você recomendaria um evento como esse?
+
+### Cuidados técnicos e de conformidade
+
+- **Termo de autorização de imagem:** assinado por **todos** os presentes (no credenciamento) e pelos palestrantes. Colocar também no aviso do ingresso.
+- **LGPD:** deixar claro que haverá gravação e como o material será usado.
+- **Saúde e pacientes:** não mostrar procedimentos, pacientes nem dados sensíveis.
+- **Promessas:** nada de resultado financeiro garantido nas peças. Conferir as regras de publicidade do setor.
+- **Áudio:** vento e ruído de ambiente aberto. Usar microfones de lapela com proteção.
+- **Luz:** terraço muda de luz rápido ao entardecer, definir a ordem das capturas.
+
+---
+
+## 9. Calendário
+
+| Quando | O que acontece |
+|---|---|
+| até 22/12 | Nome do evento, identidade, acordo escrito com o Dr. Bruno, definição do Plano 3 |
+| 23/12 a 08/01 | Página e checkout prontos (time externo), criativos, lista de interessados |
+| **11/01** | **Abre o lote 1** (primeiro para clientes e convidados do jantar) |
+| 01/02 | Lote 2 (pausa de venda forte de 6 a 9/02, Carnaval) |
+| meados de fevereiro | **Mentoria do Dr. Bruno desenhada**, vendedor treinado |
+| 01/03 | Lote 3 |
+| 15/03 | Fecha o número confirmado com o espaço e o buffet |
+| 18/03 | Fecha a venda de ingressos e lembretes finais |
+| **22/03** | **Evento** |
+| 23/03 | Acompanhamento de todos os presentes |
+| 29/03 | Aftermovie e cortes entregues |
+
+---
+
+## 10. Orçamento (estimativas)
+
+| Item | Valor |
+|---|---|
+| Infra (espaço, som, decoração) | até R$ 8 mil (**o teto que você definiu**) |
+| Comida e bebida | cerca de R$ 100 por pessoa, para os 120 (**A CONFIRMAR**) |
+| Palestrante | R$ 0 (permuta) |
+| Filmagem e foto | **A DEFINIR** |
+| Tráfego pago | **A DEFINIR** |
+| Taxas da plataforma de ingresso e do cartão | 5% a 10% da receita |
+| Brindes e kits | **A DEFINIR** |
+
+---
+
+## 11. Papéis e responsáveis
+
+| Frente | Responsável |
+|---|---|
+| Direção do evento | A DEFINIR |
+| Página, checkout e anúncios | Time externo (A DEFINIR) |
+| Conteúdo e filmagem | A DEFINIR |
+| Relacionamento com o Dr. Bruno | A DEFINIR |
+| Estruturação da mentoria dele | Altta, com o Dr. Bruno |
+| Vendas da Altta no dia | Equipe da Altta |
+| Vendas da mentoria no dia | Vendedor do Dr. Bruno |
+| Logística (espaço, buffet, credenciamento) | A DEFINIR |
+
+---
+
+## 12. Riscos e como reduzir
+
+| Risco | Como reduzir |
+|---|---|
+| Vender poucos ingressos a R$ 497 ou mais | Começar a venda para a base quente, acompanhar semanalmente e ter meta mínima de 51 pagantes |
+| Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
+| Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
+| Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |
+| Mentoria do Dr. Bruno não ficar pronta | Prazo interno de meados de fevereiro |
+| Prova pública sem comprovação | Confirmar os números antes de usar nas peças |
+| Imagem sem autorização | Termo de imagem no credenciamento |
+
+---
+
+## 13. Pendências (decisões em aberto)
+
+1. **Nome do evento:** escolher entre as opções.
+2. **Nome e foto do Dr. Bruno** na divulgação: sim ou não (e a autorização dele).
+3. **Tema da palestra** do Dr. Bruno.
+4. **O que a Altta entrega no Plano 3.**
+5. **Mentoria do Dr. Bruno:** formato, preço, vagas e comissão.
+6. **Quem recebe o pagamento** das vendas da mentoria e quem atende o aluno depois.
+7. **Tamanho da base** (clientes e contatos) para dimensionar a captação.
+8. **Orçamentos:** buffet, filmagem e tráfego pago.
+9. **Nome e endereço do espaço** e o que o contrato inclui.
+10. **Fiscal:** como tratar a permuta com o Dr. Bruno (contador).
