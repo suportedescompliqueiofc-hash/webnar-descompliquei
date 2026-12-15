@@ -285,7 +285,7 @@ Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 27 para ce
 
 | Risco | Como reduzir |
 |---|---|
-| Vender poucos ingressos a R$ 497 ou mais | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de 27 ingressos pagos e o piso é de 50 |
+| Vender poucos ingressos a R$ 497 ou mais | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de cerca de 40 ingressos pagos (com as verbas de filmagem, tráfego e brindes) e o piso é de 50 |
 | Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
 | Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
 | Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |
