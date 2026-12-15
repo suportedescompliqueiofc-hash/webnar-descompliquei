@@ -90,11 +90,11 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 | Calls de diagnóstico (conversa de fechamento em metade dos casos) | cerca de 50 | cerca de 56 | cerca de 60 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
-**Ponto de equilíbrio dos ingressos:** 27 ingressos pagos.
+**Ponto de equilíbrio dos ingressos:** 27 ingressos pagos, descontando só a infra e as taxas.
 
 **Atenção:** a conversão necessária (37% a 49% das pessoas aptas a comprar, já que só 10 a 12 gratuitos são prospects e o resto é família) é bem mais alta do que a hipótese anterior. A 30% de conversão, o Alvo rende cerca de 22 contratos (R$ 194 mil de faturamento total). Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
 
-**Ainda não descontados:** tráfego pago, filmagem, brindes.
+**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 4,5 mil), na verba recomendada, o resultado dos ingressos cai para **R$ 7,9 mil (Piso), R$ 28,0 mil (Alvo) e R$ 39,0 mil (Arrojada)**, e o equilíbrio sobe para cerca de **40 ingressos pagos**. Ver seção 10 e `background-verbas.md`.
 
 **Metas de conteúdo:** ver o briefing de filmagem (seção 8).
 

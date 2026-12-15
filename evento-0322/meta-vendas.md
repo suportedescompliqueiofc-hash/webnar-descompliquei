@@ -45,7 +45,7 @@ Mix por lote nos cenários (Bronze L1/L2/L3 · Prata L1/L2/L3):
 | **Resultado dos ingressos** | **R$ 17.432** | **R$ 37.454** | **R$ 48.490** |
 | Contratos em caixa (≈ 67% do valor, referência do jantar) | ≈ R$ 100 mil | ≈ R$ 113 mil | ≈ R$ 121 mil |
 
-Ponto de equilíbrio dos ingressos: **27 ingressos pagos**.
+Ponto de equilíbrio dos ingressos: **27 ingressos pagos**, descontando só a infra e as taxas. Com a verba recomendada de filmagem, tráfego e brindes (R$ 9,5 mil), o resultado dos ingressos cai para **R$ 7,9 mil, R$ 28,0 mil e R$ 39,0 mil** e o equilíbrio sobe para cerca de **40 ingressos pagos** (ver `background-verbas.md`).
 
 ## Atenção: a conversão exigida é alta
 
