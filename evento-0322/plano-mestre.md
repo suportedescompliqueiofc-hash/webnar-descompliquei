@@ -2,7 +2,7 @@
 
 > Documento de trabalho para o time. Itens marcados **A DEFINIR** dependem de decisão ou de dado que ainda não temos.
 > Valores de **comida, bebida e plataforma** são estimativas, a confirmar com orçamentos reais.
-> Versão 3 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`) · meta de ingressos em `meta-vendas.md` e `meta-vendas.png` · **infra fixa em R$ 20 mil**
+> Versão 3 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`) · meta de ingressos em `meta-vendas.md` e `meta-vendas.png` · **infra fixa em R$ 20 mil, com comida e bebida incluídas**
 
 ---
 
@@ -70,15 +70,15 @@ O pitch do Dr. Bruno acontece **primeiro** no programa.
 
 ## 4. Metas
 
-Premissas: infra **R$ 20 mil (fixo)**, comida e bebida a R$ 100 por pessoa para os 120, taxas de 7%, 35 gratuidades. Presença estimada de 85% a 90% dos pagantes e de 60% a 70% das gratuidades. As conversões no dia são **hipóteses**, calibradas pelo jantar. Detalhes em `meta-vendas.md`.
+Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 7%, 35 gratuidades. Presença estimada de 85% a 90% dos pagantes e de 60% a 70% das gratuidades. As conversões no dia são **hipóteses**, calibradas pelo jantar. Detalhes em `meta-vendas.md`.
 
 | Meta | Piso | Alvo | Arrojada |
 |---|---|---|---|
 | Ingressos pagos vendidos | 50 | 74 | 85 |
 | **Plano 3 (Topo) vendidos** | **6 (mínimo)** | **8** | **10** |
 | Receita de ingressos | R$ 40,3 mil | R$ 61,8 mil | R$ 73,6 mil |
-| Custo (infra + comida e bebida + taxas) | R$ 31,3 mil | R$ 35,2 mil | R$ 37,2 mil |
-| **Resultado dos ingressos** | **R$ 8,9 mil** | **R$ 26,6 mil** | **R$ 36,5 mil** |
+| Custo (infra + taxas) | R$ 22,8 mil | R$ 24,3 mil | R$ 25,2 mil |
+| **Resultado dos ingressos** | **R$ 17,4 mil** | **R$ 37,5 mil** | **R$ 48,5 mil** |
 | Presentes (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
 | Fechamentos do programa Altta (5% / 8% / 12% dos presentes) | 3 | 7 | 12 |
 | Valor contratado (ticket médio de R$ 4 mil) | R$ 12 mil | R$ 28 mil | R$ 48 mil |
@@ -86,7 +86,7 @@ Premissas: infra **R$ 20 mil (fixo)**, comida e bebida a R$ 100 por pessoa para 
 | Calls de diagnóstico agendadas | 8 | 15 | 22 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
-**Ponto de equilíbrio dos ingressos:** 37 ingressos pagos.
+**Ponto de equilíbrio dos ingressos:** 27 ingressos pagos.
 
 **Ainda não descontados:** tráfego pago, filmagem, brindes.
 
@@ -244,8 +244,7 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 | Item | Valor |
 |---|---|
-| **Infra (espaço, som, decoração)** | **R$ 20 mil, fixo** |
-| Comida e bebida | cerca de R$ 100 por pessoa para os 120 = R$ 12 mil (**confirmar o que já está nos R$ 20 mil**) |
+| **Infra (espaço, comida e bebida, som, decoração)** | **R$ 20 mil, fixo** |
 | Palestrante | R$ 0 (permuta) |
 | Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
 | Filmagem e foto | **A DEFINIR** |
@@ -273,7 +272,7 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 | Risco | Como reduzir |
 |---|---|
-| Vender poucos ingressos a R$ 497 ou mais | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de 37 ingressos pagos e o piso é de 50 |
+| Vender poucos ingressos a R$ 497 ou mais | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de 27 ingressos pagos e o piso é de 50 |
 | Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
 | Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
 | Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |
