@@ -74,19 +74,24 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 
 | Meta | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Ingressos pagos vendidos | 50 | 74 | 85 |
-| **Plano 3 (Topo) vendidos** | **6 (mínimo)** | **8** | **10** |
+| Ingressos pagos vendidos (Bronze + Prata + Ouro) | 50 | 74 | 85 |
+| **Ouro (Plano 3, Topo) vendidos** | **6 (mínimo)** | **8** | **10** |
 | Receita de ingressos | R$ 40,3 mil | R$ 61,8 mil | R$ 73,6 mil |
 | Custo (infra + taxas) | R$ 22,8 mil | R$ 24,3 mil | R$ 25,2 mil |
 | **Resultado dos ingressos** | **R$ 17,4 mil** | **R$ 37,5 mil** | **R$ 48,5 mil** |
 | Presentes (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
-| Fechamentos do programa Altta (5% / 8% / 12% dos presentes) | 3 | 7 | 12 |
-| Valor contratado (ticket médio de R$ 4 mil) | R$ 12 mil | R$ 28 mil | R$ 48 mil |
-| Em caixa depois dos custos da empresa (≈ 67%) | R$ 8 mil | R$ 19 mil | R$ 32 mil |
+| **Novos contratos da Altta** (meta: 25 a 30) | **25** | **28** | **30** |
+| Ticket médio dos contratos | R$ 6 mil | R$ 6 mil | R$ 6 mil |
+| **Valor contratado** | **R$ 150 mil** | **R$ 168 mil** | **R$ 180 mil** |
+| **Faturamento total projetado** (ingressos + contratos) | **R$ 190 mil** | **R$ 230 mil** | **R$ 254 mil** |
+| Conversão necessária sobre os presentes | cerca de 38% | cerca de 32% | cerca de 31% |
+| Em caixa dos contratos depois dos custos da empresa (≈ 67%) | cerca de R$ 100 mil | cerca de R$ 113 mil | cerca de R$ 121 mil |
 | Calls de diagnóstico agendadas | 8 | 15 | 22 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
 **Ponto de equilíbrio dos ingressos:** 27 ingressos pagos.
+
+**Atenção:** a conversão necessária (31% a 38% dos presentes) é bem mais alta do que a hipótese anterior. Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
 
 **Ainda não descontados:** tráfego pago, filmagem, brindes.
 
