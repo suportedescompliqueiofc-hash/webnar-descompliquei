@@ -86,7 +86,7 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 | **Faturamento total projetado** (ingressos + contratos) | **R$ 190 mil** | **R$ 230 mil** | **R$ 254 mil** |
 | Conversão necessária sobre os presentes | cerca de 38% | cerca de 32% | cerca de 31% |
 | Em caixa dos contratos depois dos custos da empresa (≈ 67%) | cerca de R$ 100 mil | cerca de R$ 113 mil | cerca de R$ 121 mil |
-| Calls de diagnóstico agendadas | 8 | 15 | 22 |
+| Calls de diagnóstico (conversa de fechamento em metade dos casos) | cerca de 50 | cerca de 56 | cerca de 60 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
 **Ponto de equilíbrio dos ingressos:** 27 ingressos pagos.
