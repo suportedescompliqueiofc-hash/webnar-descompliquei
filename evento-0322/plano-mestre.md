@@ -1,8 +1,8 @@
-# Evento de 22/03/2027 — Plano-mestre
+# Altta Summit — Plano-mestre (22/03/2027)
 
 > Documento de trabalho para o time. Itens marcados **A DEFINIR** dependem de decisão ou de dado que ainda não temos.
 > Valores de **comida, bebida e plataforma** são estimativas, a confirmar com orçamentos reais.
-> Versão 1 · 15/12/2026
+> Versão 2 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`)
 
 ---
 
@@ -45,7 +45,7 @@
 | **Horário** | 16h às 21h (proposta) |
 | **Público** | Profissionais da harmonização |
 | **Palestrante** | Dr. Bruno Velasco (permuta, sem cachê). **Tema: A DEFINIR** |
-| **Conceito visual** | Terraço, praia, natureza. Leve, aberto, com o ouro da Altta como assinatura |
+| **Conceito** | **Altta Summit**: grandeza, altitude, estar acima. Pôr do sol visto do alto, com o ouro da Altta como assinatura (ver `identidade.md`) |
 
 **Dois públicos, duas ofertas, sem sobreposição**
 
@@ -94,17 +94,19 @@ Premissas: presença de cerca de 85% a 90% dos pagantes e de 60% a 70% das gratu
 
 ## 5. Nome do evento
 
-| Opção | Ideia |
+**Definido: Altta Summit.**
+
+| Item | Definição |
 |---|---|
-| **Alta Temporada** (recomendada) | Brinca com "Altta" e com a praia. Alta temporada é o momento de mais movimento e resultado |
-| **Maré Altta** | "Maré alta": a maré que sobe, crescimento. Curto e fácil de lembrar |
-| Horizonte Altta | Pôr do sol, olhar para frente |
-| Altta Sunset | Direto e internacional, menos exclusivo |
-| Nível Altta | Reforça "acima do mercado" |
+| Ideia | *Summit* é o cume, o encontro de quem chegou ao topo. A Altta, com a grandeza do Everest |
+| Assinatura | **Altta Summit** · 22.03.2027 · Barra da Tijuca |
+| Hashtag | #AlttaSummit |
+| Frases para testar | "O encontro de quem está por cima." · "Quem chega ao topo conta como." · "Acima do mercado, de frente para o pôr do sol." |
+| Planos (sugestão) | **Base**, **Ascensão** e **Topo** |
 
-**Sugestão de frase:** *"Uma tarde para colocar o seu negócio em alta temporada."*
+**Antes de divulgar, o time precisa verificar:** registro de marca no INPI (classes 35 e 41), domínio `.com.br`, perfil nas redes e eventos já existentes com nome parecido.
 
-**Identidade:** manter a Altta (preto e dourado) como assinatura e acrescentar areia, azul-profundo e verde, para o clima de natureza. **A DEFINIR com o time de design.**
+A identidade completa está em `identidade.md`.
 
 ---
 
@@ -112,7 +114,7 @@ Premissas: presença de cerca de 85% a 90% dos pagantes e de 60% a 70% das gratu
 
 ### 6.1 Ingressos (3 planos)
 
-| | **Plano 1** | **Plano 2** | **Plano 3** |
+| | **Plano 1 · Base** | **Plano 2 · Ascensão** | **Plano 3 · Topo** |
 |---|---|---|---|
 | Vagas pagas | 50 | 25 | 10 |
 | Lote 1 | R$ 497 | R$ 897 | |
@@ -277,7 +279,7 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 ## 13. Pendências (decisões em aberto)
 
-1. **Nome do evento:** escolher entre as opções.
+1. ~~Nome do evento~~ **definido: Altta Summit.** Falta a checagem de marca (INPI), domínio e perfil.
 2. **Nome e foto do Dr. Bruno** na divulgação: sim ou não (e a autorização dele).
 3. **Tema da palestra** do Dr. Bruno.
 4. **O que a Altta entrega no Plano 3.**
