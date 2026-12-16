@@ -108,7 +108,7 @@ Boas práticas, segundo o que encontrei (blogs de fornecedores de software, **n�
 
 ## 7. Horário do evento
 
-Credenciamento às **17h** e início do evento às **18h em ponto**. O programa detalhado (quem fala, a que horas) fica para o briefing. O pôr do sol de 22/03 deve cair perto das 18h, ou seja, **na abertura**. Vale confirmar a hora exata para decidir o que acontece ao ar livre.
+Credenciamento às **17h**, início às **18h em ponto** e encerramento às **22h**. O programa detalhado está em `briefing-do-evento.md`. O pôr do sol de 22/03 deve cair perto das 18h, ou seja, **na abertura**. Vale confirmar a hora exata para decidir o que acontece ao ar livre.
 
 ## 8. Pendências
 

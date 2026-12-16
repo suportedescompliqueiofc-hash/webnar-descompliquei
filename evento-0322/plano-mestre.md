@@ -42,7 +42,7 @@
 | **Capacidade** | 120 pessoas |
 | **Divisão** | 85 ingressos pagos + cerca de 35 gratuidades (10 a 12 prospects qualificados, o resto é família) |
 | **Formato** | Tarde e início de noite, com pôr do sol (por volta das 18h em março, a confirmar) |
-| **Horário** | Credenciamento às 17h, início às 18h em ponto (confirmado; programa a detalhar) |
+| **Horário** | Credenciamento às 17h, início às 18h em ponto, encerramento às 22h |
 | **Público** | Profissionais da harmonização |
 | **Palestrante** | Dr. Bruno Velasco (permuta, sem cachê). **Tema: A DEFINIR** |
 | **Conceito** | **Altta Summit**: grandeza, altitude, estar acima. Pôr do sol visto do alto, com o ouro da Altta como assinatura (ver `identidade.md`) |
@@ -143,7 +143,7 @@ Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 
 
 ### 6.2 Oferta da Altta no dia
 
-- **Programa Altta**, ticket de referência de R$ 4 mil (**preço e condição de evento: A DEFINIR**).
+- **Programa Altta**, ticket médio de referência de R$ 6 mil (**preço e condição de evento: A DEFINIR**).
 - **Mecânica:** conversas e cabines de diagnóstico de 10 a 15 minutos durante o coquetel, com a call de fechamento já marcada.
 - **Condição de evento:** vantagem para quem fecha em até 48 horas depois (**A DEFINIR**).
 
@@ -159,19 +159,22 @@ Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 
 
 ## 7. Programação do dia (proposta)
 
-> **Atenção:** o horário foi atualizado para credenciamento às 17h e início às 18h. A tabela abaixo ainda tem os horários antigos e será refeita no briefing do evento.
+Credenciamento às 17h, início às 18h em ponto e encerramento às 22h. Detalhes, equipe, cabines e checklist em `briefing-do-evento.md`.
 
 | Horário | Momento |
 |---|---|
-| 16h | Credenciamento e welcome drink |
-| 17h | Abertura Altta (10 min) |
-| 17h10 | Palestra do Dr. Bruno Velasco (40 min) |
-| 17h50 | Pitch da mentoria do Dr. Bruno (15 min) |
-| 18h05 | Pôr do sol, coquetel e networking. Cabines de diagnóstico da Altta |
-| 20h | Encerramento Altta e próximos passos (10 min) |
-| 21h | Fim |
+| 17h | Credenciamento e welcome drink (luz do pôr do sol) |
+| 18h | Abertura Altta: palestra do Arthur (25 min) |
+| 18h25 | Palestra do Dr. Bruno Velasco (40 min) |
+| 19h05 | Pitch do Dr. Bruno, com o vendedor dele (15 min) |
+| 19h20 | Intervalo, coquetel e pré-diagnósticos Altta nas cabines (40 min) |
+| 20h | Talk com os embaixadores da Altta (35 min) |
+| 20h35 | Palestra do João: comercial e vendas (30 min) |
+| 21h05 | Pitch Altta (15 min) |
+| 21h20 | Cabines de fechamento e networking (40 min) |
+| 22h | Fim |
 
-O pôr do sol do dia 22/03 deve cair por volta das 18h. **Confirmar o horário exato** e alinhar a palestra para a luz boa coincidir com a parte mais bonita do evento.
+O pôr do sol do dia 22/03 deve cair por volta das 18h, na abertura. **Confirmar o horário exato** e se o espaço permite o evento até as 22h (som e silêncio após esse horário).
 
 ---
 
