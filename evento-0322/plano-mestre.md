@@ -131,7 +131,7 @@ A identidade completa está em `identidade.md`.
 | Lote 2 | R$ 597 | R$ 997 | |
 | Lote 3 | R$ 697 | R$ 1.097 | |
 | Preço único | | | R$ 1.997 |
-| Entrega | Acesso, coquetel, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + mesa reservada, **diagnóstico individual**, acompanhamento. **O que a Altta entrega: A DEFINIR** |
+| Entrega | Acesso, comida e bebida, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + mesa reservada, **diagnóstico individual**, acompanhamento. **O que a Altta entrega: A DEFINIR** |
 
 **Meta do Plano 3 (Topo): no mínimo 6 vendidos até 28/02**, por convite personalizado aos clientes e contatos de maior faturamento.
 
@@ -144,7 +144,7 @@ Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 
 ### 6.2 Oferta da Altta no dia
 
 - **Programa Altta**, ticket médio de referência de R$ 6 mil (**preço e condição de evento: A DEFINIR**).
-- **Mecânica:** conversas e cabines de diagnóstico de 10 a 15 minutos durante o coquetel, com a call de fechamento já marcada.
+- **Mecânica:** vendedores circulando desde o credenciamento, abordagem ativa na sala logo depois do pitch e cabines de conversa de cerca de 15 minutos, com a call de fechamento já marcada para quem preferir pensar.
 - **Condição de evento:** vantagem para quem fecha em até 48 horas depois (**A DEFINIR**).
 
 ### 6.3 Oferta do Dr. Bruno
@@ -159,22 +159,21 @@ Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 
 
 ## 7. Programação do dia (proposta)
 
-Credenciamento às 17h, início às 18h em ponto e encerramento às 22h. Detalhes, equipe, cabines e checklist em `briefing-do-evento.md`.
+Credenciamento às 17h, início às 18h em ponto e encerramento às 22h, **sem intervalo**. Detalhes, equipe, cabines e checklist em `briefing-do-evento.md`.
 
 | Horário | Momento |
 |---|---|
-| 17h | Credenciamento e welcome drink (luz do pôr do sol) |
-| 18h | Abertura Altta: palestra do Arthur (25 min) |
-| 18h25 | Palestra do Dr. Bruno Velasco (40 min) |
-| 19h05 | Pitch do Dr. Bruno, com o vendedor dele (15 min) |
-| 19h20 | Intervalo, coquetel e pré-diagnósticos Altta nas cabines (40 min) |
-| 20h | Talk com os embaixadores da Altta (35 min) |
-| 20h35 | Palestra do João: comercial e vendas (30 min) |
-| 21h05 | Pitch Altta (15 min) |
-| 21h20 | Cabines de fechamento e networking (40 min) |
+| 17h | Credenciamento e welcome drink (luz do pôr do sol), com vendedores circulando |
+| 18h | Abertura Altta: palestra do Arthur (40 min) |
+| 18h40 | Palestra do Dr. Bruno Velasco (40 min) |
+| 19h20 | Pitch do Dr. Bruno, com a esposa e o vendedor dele (15 min) |
+| 19h35 | Talk com os embaixadores da Altta (35 min) |
+| 20h10 | Palestra do João: comercial e vendas (30 min) |
+| 20h40 | Pitch Altta (15 min) |
+| 20h55 | Vendedores em campo, cabines de fechamento e networking (65 min) |
 | 22h | Fim |
 
-O pôr do sol do dia 22/03 deve cair por volta das 18h, na abertura. **Confirmar o horário exato** e se o espaço permite o evento até as 22h (som e silêncio após esse horário).
+Se o programa terminar antes, a janela de venda começa mais cedo. O pôr do sol do dia 22/03 deve cair por volta das 18h, na abertura. **Confirmar o horário exato** e se o espaço permite o evento até as 22h (som e silêncio após esse horário).
 
 ---
 
