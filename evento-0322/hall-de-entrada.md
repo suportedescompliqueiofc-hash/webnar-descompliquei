@@ -4,6 +4,19 @@
 > Imagens: `assets/hall-proposta.png` (proposta sobre a foto do espaço) e `assets/hall-planta.png` (planta esquemática, sem escala).
 > **Benchmark:** não consegui acessar nenhum material da Patrícia Andrade (os sites dela são bloqueados nesta sessão e as buscas não trouxeram nada sobre o First Class). As ideias de encantamento abaixo vêm de boas práticas de eventos premium e do que já combinamos, **não de uma cópia do evento dela**. Quando você colar fotos ou textos, eu comparo.
 
+## Visual 3D da proposta
+
+Quatro imagens em `assets/`, geradas a partir da cena 3D em `hall3d/` (three.js). São **ilustrações estilizadas**: as medidas são estimadas pela foto e as pessoas são figuras de escala.
+
+| Imagem | O que mostra |
+|---|---|
+| `hall-visual-1-chegada.png` | Chegada: tapete verde, credenciamento, portal do auditório e bar |
+| `hall-visual-2-credenciamento.png` | Credenciamento, espelho dourado e as 4 mesas dos parceiros |
+| `hall-visual-3-marca-e-cabines.png` | Parede da marca e as cabines de fechamento |
+| `hall-visual-4-vista-de-cima.png` | Vista de cima do hall |
+
+Para gerar de novo: instalar `three` (npm), servir a pasta `hall3d/` e abrir `hall.html?view=1`, `2`, `3` ou `top`.
+
 ## 1. O que o espaço já tem a favor
 
 Pela foto: teto preto com linhas de LED, piso de madeira, espelho dourado grande, balcão branco, portas de madeira para o auditório e poltronas pretas. É um ambiente de **luxo discreto**, que combina com verde floresta, creme e dourado. O trabalho é dar uma identidade a ele, e não reformá-lo.
