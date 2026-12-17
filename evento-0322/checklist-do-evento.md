@@ -6,11 +6,11 @@
 
 ## 0. Para continuar o mockup do hall (resolver primeiro)
 
-☐ **P1 · Verba de cenografia.** Hoje não existe linha no orçamento. Decidir quanto reservar, para eu dizer o que cabe na parede do cume, na poltrona e nas folhagens.
+☐ **P1 · Verba de cenografia.** Hoje não existe linha no orçamento. Decidir quanto reservar, para eu dizer o que cabe no tapete, na poltrona do cume, nas folhagens e no balcão vestido.
 ☐ **P1 · Medidas e regras do espaço.** Metragem do hall, o que pode ser movido, se pode tapete, painel e fixação na parede, energia, internet e controle da luz.
 ☐ **P1 · Logo em vetor** (PDF, SVG, AI ou CDR) e confirmar a **paleta oficial** (verde floresta `#10241C`, creme `#F2ECDD`, dourado `#C9A961`, dourado escuro `#8A7A45`).
 ☐ **P2 · Mural da turma.** Entra ou não? Se entrar, incluir no cadastro o consentimento de imagem.
-☐ **P2 · Frase da parede.** Confirmar "Bem-vindo(a) ao cume" e "Escreva seu próximo cume. Em 2027 eu...".
+☐ **P2 · Sem placas na parede.** Confirmado: as paredes ficam livres. Decidir se haverá algum cenário de foto em pé (opcional).
 ☐ **P2 · Padronizar os nomes dos planos** (Bronze, Prata e Ouro). Alguns documentos ainda dizem Base, Ascensão e Topo.
 ☐ **P2 · Atualizar a arte do auditório.** O render mostra "Evento Altta 2027" e o nome definido é Altta Summit.
 ☐ **P2 · Auditório.** O render mostra mesas escolares com caderno, e o programa tem um talk com cadeiras no palco. Definir o layout da sala.
@@ -29,13 +29,12 @@
 
 ## 2. Estética do evento (cenografia e identidade)
 
-☐ **P1 · Parede do cume.** Arte, painel, LED, cartões em forma de pico (cerca de 120 ou mais), canetas, e onde colar.
+☐ **P1 · Balcão do credenciamento vestido com a marca.** Arte e produção da frente do balcão.
 ☐ **P2 · Poltrona do cume** (aluguel de poltrona e moldura) e a regra de que o Ouro entra sem fila.
 ☐ **P2 · Folhagens** (aluguel, vasos pretos com aro dourado) e checar alergias.
 ☐ **P2 · LED no piso e contorno de LED** na marca e no portal.
-☐ **P2 · Balcão do credenciamento vestido com a marca.**
 ☐ **P2 · Tapete verde-floresta**, com medida e permissão do espaço.
-☐ **P2 · Painéis dos parceiros e biombos das cabines.** Quem produz, medidas e arte.
+☐ **P2 · Mesas dos parceiros e biombos das cabines.** Toalhas, medidas e quem produz.
 ☐ **P2 · Telas.** Vídeo institucional, vídeos de 60 a 90 segundos dos parceiros e o totem de boas-vindas.
 ☐ **P2 · Uniforme da equipe** (verde e creme) e, se quiser, uma orientação de traje para os convidados.
 ☐ **P3 · Fragrância** discreta no hall e **trilha sonora** instrumental.

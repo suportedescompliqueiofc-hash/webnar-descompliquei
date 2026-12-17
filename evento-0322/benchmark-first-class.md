@@ -26,6 +26,8 @@
 
 ## 3. O que adaptar para a Altta, e o que evitar
 
+> **Atualização (17/12):** o Arthur decidiu **não colocar placas da Altta nas paredes** do hall. A parede de metas e a parede da marca saíram do mockup. Ficam as ideias que não dependem de parede: poltrona do cume, folhagens, tapete e luz. A parede "Em 2027 eu..." pode voltar como cenário em pé, se ele quiser.
+
 | Ideia deles | Versão Altta | Observação |
 |---|---|---|
 | Borboleta em LED | **Marca das montanhas em contorno de LED dourado**, na parede do hall | O símbolo deles é a borboleta. Usamos o nosso e não copiamos o deles |

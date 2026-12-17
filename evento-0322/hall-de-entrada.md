@@ -6,19 +6,19 @@
 
 ## Visual 3D da proposta
 
-Cinco imagens em `assets/`, geradas pela cena 3D em `hall3d/` (three.js). São **ilustrações estilizadas**: as medidas são estimadas pela foto e as pessoas são figuras de escala.
+Cinco imagens em `assets/`, geradas pela cena 3D em `hall3d/` (three.js), **refeitas a partir da foto do espaço**: o hall tem o teto preto com os LEDs, o piso de madeira em blocos, o espelho dourado, o balcão branco em L, as portas de madeira, as poltronas pretas e a mesa alta. **Não há placas da Altta nas paredes.** As medidas são estimadas pela foto e a cena não tem pessoas.
 
 | Imagem | O que mostra |
 |---|---|
-| `hall-visual-1-chegada.png` | Chegada: tapete verde, credenciamento, portal do auditório, plantas e bar |
-| `hall-visual-2-credenciamento.png` | Credenciamento, espelho dourado e as 4 mesas dos parceiros |
-| `hall-visual-3-marca-e-cabines.png` | **Parede do cume** (marca em LED e cartões "Em 2027 eu...") e as cabines de fechamento |
-| `hall-visual-4-vista-de-cima.png` | Vista de cima do hall |
-| `hall-visual-5-poltrona-do-cume.png` | **Poltrona do cume** diante do espelho dourado, com folhagens |
+| `hall-visual-1-chegada.png` | Chegada, no ponto de vista da foto: balcão, espelho, tapete verde, mesas dos parceiros e portas |
+| `hall-visual-2-das-portas-para-a-entrada.png` | Das portas do auditório olhando para a entrada |
+| `hall-visual-3-espelho-e-poltrona.png` | Espelho dourado com a poltrona do cume, folhagens e o credenciamento |
+| `hall-visual-4-parceiros-e-bar.png` | As quatro mesas dos parceiros e o bar do welcome drink, na parede direita |
+| `hall-visual-5-vista-de-cima.png` | Vista de cima do hall |
 
-**Mudanças depois do benchmark do First Class** (ver `benchmark-first-class.md`): a parede da marca virou a **parede do cume** (a marca das montanhas em contorno de LED, com a frase "Bem-vindo(a) ao cume" e cartões em forma de pico para a pessoa escrever "Em 2027 eu..."); o lounge Ouro em frente ao espelho deu lugar à **poltrona do cume**, um ponto de foto, com atendimento sem fila para o Ouro; entraram **folhagens** e **barras de LED no piso**.
+**O que foi acrescentado ao espaço real:** tapete verde-floresta com filete dourado, balcão vestido com a marca (a única identificação, na frente do balcão), poltrona do cume diante do espelho, folhagens tropicais, mesas dos parceiros com toalha creme e um bar branco. As paredes ficam livres.
 
-Para gerar de novo: instalar `three` (npm), servir a pasta `hall3d/` e abrir `hall.html?view=1`, `2`, `3`, `5` ou `top`.
+Para gerar de novo: instalar `three` (npm), servir a pasta `hall3d/` e abrir `hall2.html?view=1`, `2`, `3`, `4` ou `top`.
 
 ## 1. O que o espaço já tem a favor
 
@@ -34,7 +34,7 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 |---|---|---|
 | **Chegada** | Recepcionista na porta | Saudação pelo nome, antes mesmo do check-in |
 | **1. Credenciamento** | Check-in nominal, pulseira, termo de imagem e kit | Atendimento prioritário para o Ouro. O kit já está separado com o nome |
-| **4. Parceiros** | Mesas dos 4 parceiros | Vídeo curto de cada um na tela |
+| **4. Parceiros** | Mesas dos 4 parceiros | Material dos parceiros sobre a mesa, sem placas na parede |
 | **2. Espelho Altta** | Foto de chegada | Fotógrafo para registrar quem chega, com foto enviada no WhatsApp do evento |
 | **7. Bar** | Welcome drink e água | Bebida de chegada servida por garçom, sem fila |
 | **3. Portal** | Portas abrem às 17h50 | Cerimonial convida a sala a entrar, com a luz mudando |
@@ -45,7 +45,7 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 
 | Sentido | Proposta |
 |---|---|
-| **Visão** | Tapete verde floresta do portão até o auditório, parede da marca com a logo das montanhas em dourado, luz quente e dimerizada nas linhas de LED, flores em verde e creme |
+| **Visão** | Tapete verde floresta do portão até o auditório, luz quente e dimerizada nas linhas de LED, folhagens, poltrona do cume e o espelho dourado do espaço |
 | **Audição** | Trilha instrumental baixa, que não impeça a conversa, e o mesmo clima sonoro da abertura |
 | **Olfato** | Fragrância discreta e suave no hall. Evite perfume forte (alergia) e flor de cheiro intenso |
 | **Paladar** | Bebida de boas-vindas, água, e um petisco simples. A comida e a bebida fazem parte da infra de R$ 20 mil |
@@ -64,8 +64,8 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 | Poltronas pretas (esquerda) | Mover para a direita e liberar a lateral para os parceiros |
 | Espelho dourado + canto da parede | **Poltrona do cume** (veludo verde, moldura dourada) e duas folhagens ao lado |
 | Poltronas pretas (direita) e mesas altas | Cabines de fechamento, com biombos com a marca |
-| Parede branca (direita) | **Parede do cume**: marca em contorno de LED, "Bem-vindo(a) ao cume" e cartões "Em 2027 eu..." |
-| Portas de madeira | Portal do auditório, com moldura de luz e a marca |
+| Parede branca (direita) | **Livre, sem placas.** As mesas dos parceiros e o bar ficam encostados nela |
+| Portas de madeira | Mantidas como estão, sem placas. Uma moldura de luz é opcional |
 | Piso de madeira | Tapete verde floresta marcando o caminho |
 
 ## 6. O que confirmar com o espaço
@@ -82,7 +82,7 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 
 ## 7. Itens a cotar (sem valores ainda)
 
-Tapete, painel da marca, tela, biombos, balcão vestido, flores, uniformes da equipe, fragrância, fotógrafo e a estrutura do welcome drink.
+Tapete, balcão vestido, poltrona do cume, folhagens, mesas e toalhas dos parceiros, bar, biombos, uniformes da equipe, fragrância, fotógrafo e a estrutura do welcome drink.
 
 ## 8. Pendências
 
