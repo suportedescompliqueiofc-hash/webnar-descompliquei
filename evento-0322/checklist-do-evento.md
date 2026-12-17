@@ -6,7 +6,7 @@
 
 ## 0. Para continuar o mockup do hall (resolver primeiro)
 
-☐ **P1 · Verba de cenografia.** Hoje não existe linha no orçamento. Decidir quanto reservar, para eu dizer o que cabe no tapete, na lojinha, nas folhagens e no balcão vestido.
+☐ **P1 · Verba de cenografia.** Hoje não existe linha no orçamento. Decidir quanto reservar, para eu dizer o que cabe no tapete, no cenário de fotos, nas folhagens e no balcão vestido.
 ☐ **P1 · Medidas e regras do espaço.** Metragem do hall, o que pode ser movido, se pode tapete, painel e fixação na parede, energia, internet e controle da luz.
 ☐ **P1 · Logo em vetor** (PDF, SVG, AI ou CDR) e confirmar a **paleta oficial** (verde floresta `#10241C`, creme `#F2ECDD`, dourado `#C9A961`, dourado escuro `#8A7A45`).
 ☐ **P2 · Mural da turma.** Entra ou não? Se entrar, incluir no cadastro o consentimento de imagem.
@@ -30,8 +30,7 @@
 ## 2. Estética do evento (cenografia e identidade)
 
 ☐ **P1 · Balcão do credenciamento vestido com a marca.** Arte e produção da frente do balcão.
-☐ **P2 · Lojinha da Altta.** Produtos (camiseta, caderno, caneca, boné, ecobag), fornecedor, preços, estoque, quem atende, maquininha e Pix, e nota fiscal.
-☐ **P2 · Horário da lojinha.** Aberta no credenciamento e depois do pitch, sem competir com as cabines de fechamento.
+☐ **P2 · Cenário para fotos (arcos floridos).** Produção ou aluguel, flores naturais ou artificiais, medidas, plintos com luz e quem monta. A lojinha foi descartada.
 ☐ **P2 · Espelho dourado.** Confirmar com o espaço se pode ser retirado ou coberto. Ele saiu do mockup.
 ☐ **P2 · Folhagens** (aluguel, vasos pretos com aro dourado) e checar alergias.
 ☐ **P2 · LED no piso e contorno de LED** na marca e no portal.
@@ -109,7 +108,7 @@
 ## 9. Foto e vídeo
 
 ☐ **P2 · Profissional contratado** dentro de R$ 1.000, com escopo claro (fotos, depoimentos e cortes curtos).
-☐ **P2 · Fotógrafo no credenciamento e na lojinha** nos primeiros 60 minutos.
+☐ **P2 · Fotógrafo no cenário de fotos e no credenciamento** nos primeiros 60 minutos.
 ☐ **P2 · Lista de depoimentos** (6 a 10 pessoas) e as perguntas.
 ☐ **P3 · Entrega das fotos** por WhatsApp ou QR code depois do evento.
 
