@@ -77,18 +77,9 @@ scene.add(new THREE.HemisphereLight(0xfff3e0, 0x6a5238, .36));
 const key = new THREE.SpotLight(0xffe7c4, 30, 16, Math.PI / 3.2, .9, 1.4); key.position.set(0, 2.9, 5.2); key.target.position.set(0, .5, -1.5); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -.0004; key.shadow.normalBias = .03; scene.add(key, key.target);
 const key2 = new THREE.SpotLight(0xffe7c4, 22, 14, Math.PI / 3, .9, 1.4); key2.position.set(0, 2.9, -1.8); key2.target.position.set(0, .5, 3.0); key2.castShadow = true; key2.shadow.mapSize.set(2048, 2048); key2.shadow.bias = -.0004; key2.shadow.normalBias = .03; scene.add(key2, key2.target);
 
-// ---------- espelho dourado (espelho real, com reflexo) ----------
-const mx = X0 + .12, mz = -.2, mw = 2.2, mh = 2.9, lean = .06;
-const mirror = new Reflector(new THREE.PlaneGeometry(mw - .2, mh - .2), { color: 0xa8a8a8, textureWidth: 1024, textureHeight: 1024, clipBias: .003 });
-mirror.position.set(mx + .06, mh / 2 + .12, mz); mirror.rotation.y = Math.PI / 2; mirror.rotation.x = 0; scene.add(mirror);
+// (espelho removido a pedido do Arthur)
 const goldM = P(GOLD, { metalness: .9, roughness: .3, envMapIntensity: 1.1 });
-const fr = (w, h, d, x, y, z) => { const o = new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 3, .02), goldM); o.position.set(x, y, z); o.castShadow = true; scene.add(o); };
-fr(.1, .12, mw, mx + .06, .12 + .06, mz); fr(.1, .12, mw, mx + .06, mh + .1, mz); fr(.1, mh, .12, mx + .06, mh / 2 + .12, mz - mw / 2 + .06); fr(.1, mh, .12, mx + .06, mh / 2 + .12, mz + mw / 2 - .06);
-// coroa esculpida (aproximada por volutas)
-for (let i = 0; i < 9; i++) { const t = i / 8, zz = mz + (t - .5) * mw * .8, hh = .22 + Math.sin(t * Math.PI) * .38; fr(.08, hh, .1, mx + .06, mh + .1 + hh / 2, zz); const s = new THREE.Mesh(new THREE.SphereGeometry(.07 + Math.sin(t * Math.PI) * .05, 16, 12), goldM); s.position.set(mx + .06, mh + .1 + hh, zz); scene.add(s); }
-const topL = new THREE.Mesh(new THREE.BoxGeometry(.03, .025, mw - .35), ledM); topL.position.set(mx + .1, mh + .02, mz); scene.add(topL); ledObjs.push(topL);
-// painéis brancos encostados no espelho
-box(.04, 1.8, 1.1, M(0xf6f4ee), X0 + .95, .9, -1.4, -.6); box(.04, 1.8, 1.1, M(0xf6f4ee), X0 + .95, .9, -1.9, -.25);
+const mz = 1.55;
 
 // ---------- balcão branco em L ----------
 const whiteM = P(0xf5f3ee, { roughness: .45 });
@@ -168,21 +159,42 @@ if (!noAltta) {
     }
     scene.add(g);
   }
-  plant(-2.8, -1.55, 1.1); plant(-2.8, 1.45, .95); plant(.75, -3.45, 1.0); plant(2.85, -3.5, 1.0);
+  plant(-3.0, -2.0, 1.05); plant(-3.0, 2.85, .95); plant(.75, -3.45, 1.0); plant(2.85, -3.5, 1.0);
 
-  // ---------- poltrona do cume (frente do espelho) ----------
-  const velvet = P(0x14382a, { roughness: .85, sheen: 1, sheenColor: new THREE.Color(0x4a8a6a), sheenRoughness: .6 });
-  const tg = new THREE.Group(); tg.position.set(-2.2, 0, mz); tg.rotation.y = Math.PI / 2;
-  const tp = (geo, m, px, py, pz) => { const o = new THREE.Mesh(geo, m); o.position.set(px, py, pz); o.castShadow = true; tg.add(o); return o; };
-  [[-.36, -.32], [.36, -.32], [-.36, .32], [.36, .32]].forEach(([px, pz]) => tp(new RoundedBoxGeometry(.1, .3, .1, 3, .03), goldM, px, .15, pz));
-  tp(new RoundedBoxGeometry(.92, .1, .84, 3, .03), goldM, 0, .33, 0); tp(new RoundedBoxGeometry(.8, .22, .72, 6, .08), velvet, 0, .47, .02);
-  [-.47, .47].forEach(px => { tp(new RoundedBoxGeometry(.12, .1, .8, 3, .03), goldM, px, .62, 0); tp(new RoundedBoxGeometry(.1, .3, .7, 5, .05), velvet, px * .94, .5, .02); });
-  tp(new RoundedBoxGeometry(1.0, 1.55, .12, 3, .04), goldM, 0, 1.08, -.36); tp(new RoundedBoxGeometry(.8, 1.3, .12, 6, .06), velvet, 0, 1.0, -.31);
-  tp(new THREE.CylinderGeometry(.52, .52, .12, 36, 1, false, 0, Math.PI), goldM, 0, 1.85, -.36).rotation.x = Math.PI / 2;
-  tp(new THREE.CylinderGeometry(.42, .42, .1, 36, 1, false, 0, Math.PI), velvet, 0, 1.65, -.31).rotation.x = Math.PI / 2;
-  tp(new THREE.SphereGeometry(.09, 18, 14), goldM, 0, 2.02, -.36);
-  for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) tp(new THREE.SphereGeometry(.018, 8, 6), M(0xf2ecdd, { metalness: .3, roughness: .2 }), -.22 + c * .22, .78 + r * .24, -.24);
-  scene.add(tg);
+  // ---------- lojinha da Altta (parede esquerda, onde ficava o espelho) ----------
+  const _n0 = scene.children.length;
+  const shelfWood = M(0xd9cdb4, { roughness: .6 }), shelfDark = M(0x1c1c1c, { roughness: .5 });
+  const tee = (px, py, pz, col) => box(.3, .045, .26, M(col, { roughness: .9 }), px, py, pz, 0, false);
+  const book = (px, py, pz, col) => { box(.2, .025, .26, M(col, { roughness: .6 }), px, py, pz, .1, false); };
+  [-1.45, -.3].forEach((zz, k) => {
+    box(.03, 1.95, 1.05, shelfWood, X0 + .14, .975, zz); box(.38, 1.95, .03, shelfWood, X0 + .32, .975, zz - .51); box(.38, 1.95, .03, shelfWood, X0 + .32, .975, zz + .51);
+    [.05, .55, 1.05, 1.5, 1.92].forEach(y => box(.4, .035, 1.05, shelfDark, X0 + .32, y, zz, 0, false));
+    [0, 1, 2].forEach(i => { tee(X0 + .3, .08 + i * .045, zz - .25, [GREEN, CREAM, 0x1d1d1d][ (i + k) % 3 ]); tee(X0 + .3, .08 + i * .045, zz + .25, [CREAM, GREEN, 0xc9a961][(i + k) % 3]); });
+    [0, 1, 2, 3].forEach(i => { book(X0 + .3, .58 + i * .027, zz - .22, GREEN); book(X0 + .3, .58 + i * .027, zz + .25, 0x2a2a2a); });
+    for (let i = 0; i < 4; i++) cyl(.045, .04, .1, M(CREAM, { roughness: .35 }), X0 + .32, 1.12, zz - .38 + i * .24);
+    for (let i = 0; i < 3; i++) { const cap = new THREE.Mesh(new THREE.SphereGeometry(.1, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), M(i % 2 ? GREEN : 0x1d1d1d)); cap.position.set(X0 + .32, 1.55, zz - .3 + i * .3); cap.castShadow = true; scene.add(cap); }
+    for (let i = 0; i < 3; i++) box(.2, .24, .08, M([GREEN, CREAM, 0x2a2a2a][(i + k) % 3], { roughness: .9 }), X0 + .32, 1.69, zz - .28 + i * .28, 0, false);
+  });
+  // arara com camisetas penduradas
+  box(.04, 1.5, .04, goldM, X0 + .55, .75, .62); box(.04, 1.5, .04, goldM, X0 + .55, .75, 1.52); box(.04, .04, .95, goldM, X0 + .55, 1.5, 1.07);
+  [GREEN, CREAM, 0x1d1d1d].forEach((col, i) => { const zz = .78 + i * .3; box(.05, .62, .27, M(col, { roughness: .9 }), X0 + .55, 1.15, zz, 0, false); box(.052, .17, .38, M(col, { roughness: .9 }), X0 + .55, 1.4, zz, 0, false); box(.01, .06, .01, goldM, X0 + .55, 1.5, zz, 0, false); });
+  cyl(.2, .22, .03, goldM, X0 + .55, .015, 1.07);
+  // mesa de exposição
+  rbox(.9, .8, 1.0, .01, M(CREAM, { roughness: .95 }), -2.25, .4, -.92); box(.92, .03, 1.02, goldM, -2.25, .815, -.92, 0, false);
+  [0, 1, 2, 3].forEach(i => { tee(-2.25, .85 + i * .045, -1.12, [GREEN, CREAM, 0x1d1d1d, GREEN][i]); tee(-2.25, .85 + i * .045, -.72, [CREAM, 0xc9a961, GREEN, CREAM][i]); });
+  // caixa com a identificação da lojinha
+  const shopFront = tex(900, 330, (g, w, h) => {
+    g.fillStyle = '#10241c'; g.fillRect(0, 0, w, h); g.strokeStyle = '#c9a961'; g.lineWidth = 5; g.strokeRect(10, 10, w - 20, h - 20);
+    const c = tinted('#c9a961'); const lw = 120, lh = lw * img.height / img.width; g.drawImage(c, 55, h / 2 - lh / 2, lw, lh);
+    g.fillStyle = '#f2ecdd'; g.textBaseline = 'middle'; g.font = '56px "DejaVu Serif"'; let x = 215; for (const ch of 'LOJINHA ALTTA') { g.fillText(ch, x, h * .45); x += g.measureText(ch).width + 12; }
+    g.fillStyle = '#c9a961'; g.font = '24px "DejaVu Sans"'; x = 217; for (const ch of 'ALTTA SUMMIT · 22.03.2027') { g.fillText(ch, x, h * .75); x += g.measureText(ch).width + 7; }
+  });
+  rbox(.55, 1.0, 1.25, .015, whiteM, -1.75, .5, .55); box(.6, .04, 1.3, M(0xeceae3), -1.75, 1.02, .55, 0, false);
+  const sf = new THREE.Mesh(new THREE.PlaneGeometry(1.15, .62), new THREE.MeshStandardMaterial({ map: shopFront, roughness: .6 })); sf.position.set(-1.75 + .285, .5, .55); sf.rotation.y = Math.PI / 2; scene.add(sf);
+  box(.2, .3, .02, M(0x1c1c1c), -1.75, 1.2, .3, 0, false).rotation.x = -.3; box(.12, .02, .09, M(0x2a2a2a), -1.75, 1.04, .8, 0, false);
+  const lamp = new THREE.SpotLight(0xffe0b0, 26, 8, .6, .8, 1.5); lamp.position.set(-1.0, 2.8, -.2); lamp.target.position.set(X0 + .4, 1.0, -.4); scene.add(lamp, lamp.target);
+
+  for (let i = _n0; i < scene.children.length; i++) scene.children[i].position.z += .5;
 
   // ---------- mesas dos parceiros (parede direita) e bar do welcome drink ----------
   const cloth = M(CREAM, { roughness: .95 });
@@ -199,7 +211,7 @@ if (!noAltta) {
 const cams = {
   '1': { p: [.2, 1.38, 4.9], t: [.8, 1.05, -3.0], fov: 86 },
   '2': { p: [1.9, 1.65, -3.3], t: [-.8, 1.15, 3.4], fov: 70 },
-  '3': { p: [.5, 1.5, 2.6], t: [-3.2, 1.2, -1.2], fov: 68 },
+  '3': { p: [-.1, 1.55, 2.6], t: [-3.0, 1.05, .3], fov: 72 },
   '4': { p: [-1.2, 1.6, 2.6], t: [3.0, 1.1, -.4], fov: 68 },
   'top': { p: [0, 15.5, .1], t: [0, 0, 0], fov: 42 },
 };

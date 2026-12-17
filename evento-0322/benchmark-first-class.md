@@ -26,6 +26,8 @@
 
 ## 3. O que adaptar para a Altta, e o que evitar
 
+> **Atualização (17/12, 2):** o espelho dourado saiu do mockup e, com ele, a poltrona do cume. Entrou a **lojinha da Altta** no lugar.
+>
 > **Atualização (17/12):** o Arthur decidiu **não colocar placas da Altta nas paredes** do hall. A parede de metas e a parede da marca saíram do mockup. Ficam as ideias que não dependem de parede: poltrona do cume, folhagens, tapete e luz. A parede "Em 2027 eu..." pode voltar como cenário em pé, se ele quiser.
 
 | Ideia deles | Versão Altta | Observação |
