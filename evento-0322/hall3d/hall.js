@@ -35,6 +35,10 @@ function mark(g, cx, cy, w, color) {
   const k = c.getContext('2d'); k.drawImage(img, 0, 0); k.globalCompositeOperation = 'source-in'; k.fillStyle = color; k.fillRect(0, 0, c.width, c.height);
   g.drawImage(c, cx - w / 2, cy - h / 2, w, h);
 }
+function tinted(color) {
+  const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const k = c.getContext('2d');
+  k.drawImage(img, 0, 0); k.globalCompositeOperation = 'source-in'; k.fillStyle = color; k.fillRect(0, 0, c.width, c.height); return c;
+}
 function spaced(g, text, x, y, size, color, sp = 0.3, font = 'DejaVu Serif') {
   g.fillStyle = color; g.textBaseline = 'middle';
   const measure = (s) => { g.font = `${s}px "${font}"`; const ws = [...text].map(c => g.measureText(c).width + s * sp); return [ws, ws.reduce((a, b) => a + b, 0) - s * sp]; };
@@ -148,8 +152,34 @@ const cloth = M(CREAM, { roughness: .9 });
 });
 
 // ---------- parede da marca (direita) ----------
-plane(2.7, 2.5, brandPanel(900, 830, { logo: .4, ly: .36, title: 'ALTTA SUMMIT', ts: 62, ty: .68, sub: 'MARKETING E VENDAS PARA HARMONIZAÇÃO FACIAL', sy: .78, ss: 20 }), HW - .09, 1.55, -1.3, -Math.PI / 2, .25);
-const wl = new THREE.Mesh(new THREE.BoxGeometry(.03, .03, 2.7), led); wl.position.set(HW - .12, 2.85, -1.3); scene.add(wl);
+const goalTex = tex(1100, 1000, (g, w, h) => {
+  g.fillStyle = '#08130f'; g.fillRect(0, 0, w, h);
+  const gr = g.createRadialGradient(w / 2, h * .6, 10, w / 2, h * .6, w * .62); gr.addColorStop(0, 'rgba(201,169,97,.30)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 320; i++) { g.fillStyle = `rgba(201,169,97,${Math.random() * .18})`; g.beginPath(); g.arc(Math.random() * w, h * (.5 + Math.random() * .5), 1 + Math.random() * 4, 0, 7); g.fill(); }
+  spaced(g, 'BEM-VINDO(A) AO CUME', w / 2, h * .085, 50, '#f2ecdd', .3);
+  const mw = w * .74, mh = mw * img.height / img.width, cx = w / 2, cy = h * .5;
+  g.save(); g.shadowColor = 'rgba(255,205,120,1)'; g.shadowBlur = 34; const gold = tinted('#ffd98a'); const s1 = 1.05;
+  g.drawImage(gold, cx - mw * s1 / 2, cy - mh * s1 / 2, mw * s1, mh * s1); g.restore();
+  g.drawImage(tinted('#0a1a14'), cx - mw / 2, cy - mh / 2, mw, mh);
+  // cartões em forma de pico colados dentro da marca
+  const ac = tinted('#000'); const ad = ac.getContext('2d').getImageData(0, 0, ac.width, ac.height).data;
+  let placed = 0, tries = 0;
+  while (placed < 54 && tries < 4000) {
+    tries++; const u = Math.random(), v = Math.random(); const ix = Math.floor(u * ac.width), iy = Math.floor(v * ac.height);
+    if (ad[(iy * ac.width + ix) * 4 + 3] < 200) continue;
+    const x = cx - mw / 2 + u * mw, y = cy - mh / 2 + v * mh, s = 15 + Math.random() * 11, rot = (Math.random() - .5) * 1.0;
+    g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = Math.random() < .25 ? '#e9d7a4' : '#f2ecdd'; g.strokeStyle = 'rgba(0,0,0,.35)'; g.lineWidth = 1;
+    g.beginPath(); g.moveTo(0, -s); g.lineTo(s * 1.05, s * .75); g.lineTo(-s * 1.05, s * .75); g.closePath(); g.fill(); g.stroke();
+    g.strokeStyle = 'rgba(16,36,28,.55)'; g.lineWidth = 1.1; g.beginPath(); g.moveTo(-s * .45, s * .35); g.lineTo(s * .45, s * .35); g.moveTo(-s * .3, s * .05); g.lineTo(s * .3, s * .05); g.stroke(); g.restore(); placed++;
+  }
+  g.fillStyle = '#c9a961'; g.textAlign = 'center'; spaced(g, 'ESCREVA SEU PRÓXIMO CUME', w / 2, h * .86, 28, '#c9a961', .3, 'DejaVu Sans');
+  g.font = 'italic 64px "DejaVu Serif"'; g.fillStyle = '#f2ecdd'; g.textAlign = 'center'; g.fillText('Em 2027 eu...', w / 2, h * .93);
+});
+plane(2.7, 2.45, goalTex, HW - .09, 1.55, -1.3, -Math.PI / 2, .5);
+// barras de LED no piso, como nos cenários do benchmark
+const floorLed = new THREE.MeshStandardMaterial({ color: 0xfff1d6, emissive: 0xffd9a0, emissiveIntensity: 3 });
+box(.05, .03, 2.5, floorLed, HW - .14, .04, -1.3, 0, false); box(3.4, .03, .05, floorLed, 1.75, .04, -HL + .16, 0, false);
+const wl = new THREE.Mesh(new THREE.BoxGeometry(.03, .03, 2.7), led); wl.position.set(HW - .12, 2.85, -1.3); wl.visible = false; scene.add(wl);
 // tela de boas-vindas (totem)
 box(.08, 1.7, 1.0, M(0x111111), -.2, .9, 4.2, Math.PI / 2 * 0 + Math.PI / 2 * 0); 
 plane(.92, 1.55, tex(460, 780, (g, w, h) => {
@@ -194,7 +224,34 @@ function flowers(x, z, s = 1) {
 }
 flowers(.45, -4.75, 1.1); flowers(3.05, -4.75, 1.1); flowers(-.55, -1.15, .3); flowers(-3.0, 4.7, .9); flowers(-2.0, 4.95, .7);
 // poltronas do lounge Ouro (esquerda, fundo)
-armchair(-2.95, -4.35, 0); armchair(-2.95, -2.9, Math.PI); cyl(.26, .26, .45, M(0x6b4a22, { roughness: .4 }), -2.95, .22, -3.62); cyl(.28, .28, .03, M(GOLD, { metalness: .7, roughness: .3 }), -2.95, .46, -3.62);
+function throne(x, z, ry) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry;
+  const velvet = M(0x14382a, { roughness: .9 }), goldF = M(GOLD, { metalness: .85, roughness: .28 });
+  const add = (geo, m, px, py, pz) => { const o = new THREE.Mesh(geo, m); o.position.set(px, py, pz); o.castShadow = true; g.add(o); return o; };
+  [[-.36, -.32], [.36, -.32], [-.36, .32], [.36, .32]].forEach(([px, pz]) => add(new THREE.BoxGeometry(.1, .3, .1), goldF, px, .15, pz));
+  add(new THREE.BoxGeometry(.9, .1, .82), goldF, 0, .33, 0); add(new THREE.BoxGeometry(.8, .22, .72), velvet, 0, .47, .02);
+  [-.46, .46].forEach(px => { add(new THREE.BoxGeometry(.12, .1, .78), goldF, px, .62, 0); add(new THREE.BoxGeometry(.1, .3, .7), velvet, px * .94, .5, .02); });
+  add(new THREE.BoxGeometry(1.0, 1.55, .12), goldF, 0, 1.08, -.36); add(new THREE.BoxGeometry(.8, 1.3, .12), velvet, 0, 1.0, -.31);
+  add(new THREE.CylinderGeometry(.52, .52, .12, 28, 1, false, 0, Math.PI), goldF, 0, 1.85, -.36).rotation.x = Math.PI / 2;
+  const arch = add(new THREE.CylinderGeometry(.42, .42, .1, 28, 1, false, 0, Math.PI), velvet, 0, 1.65, -.31); arch.rotation.x = Math.PI / 2;
+  add(new THREE.SphereGeometry(.09, 16, 12), goldF, 0, 2.02, -.36);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) add(new THREE.SphereGeometry(.018, 8, 6), M(0xf2ecdd, { metalness: .2, roughness: .2 }), -.22 + c * .22, .78 + r * .24, -.24);
+  scene.add(g);
+}
+throne(-3.55, -3.55, Math.PI / 2);
+function plant(x, z, s = 1) {
+  const g = new THREE.Group(); g.position.set(x, 0, z);
+  const pot = new THREE.Mesh(new THREE.CylinderGeometry(.24 * s, .19 * s, .55 * s, 24), M(0x141414, { roughness: .3, metalness: .2 })); pot.position.y = .275 * s; pot.castShadow = true; g.add(pot);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(.245 * s, .012 * s, 8, 28), M(GOLD, { metalness: .8, roughness: .3 })); ring.rotation.x = Math.PI / 2; ring.position.y = .5 * s; g.add(ring);
+  const lm = M(0x2c6a3a, { roughness: .4 });
+  for (let i = 0; i < 15; i++) {
+    const L = (1.0 + Math.random() * .9) * s, az = (i / 12) * Math.PI * 2 + Math.random() * .4, tilt = .25 + Math.random() * .5;
+    const piv = new THREE.Group(); piv.position.y = .5 * s; piv.rotation.y = az; piv.rotation.z = tilt; 
+    const leaf = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 10), lm); leaf.scale.set(.035 * s, L / 2, .12 * s); leaf.position.y = L / 2; leaf.castShadow = true; piv.add(leaf); g.add(piv);
+  }
+  scene.add(g);
+}
+plant(-3.7, -2.0, 1.15); plant(-3.7, -5.05, 1.15); plant(3.95, .55, 1.1); plant(3.95, -2.5, 1.1); plant(-2.6, 5.0, 1.0);
 // ---------- pessoas ----------
 function person(x, z, color, ry = 0, skin = 0xd9a47c, h = 1.0, hair = 0x2a1a10) {
   const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry; g.scale.setScalar(h);
@@ -210,7 +267,7 @@ person(-3.2, .6, 0x2b2b30, -Math.PI / 2, 0xe0b08c, 1.0, 0x222222); person(-2.7, 
 person(-3.4, 3.2, 0x2f2f33, Math.PI / 2, 0xd9a47c, 1.0, 0x1b1b1b); person(-2.9, 3.4, 0xe7dfcf, -Math.PI / 2, 0xc98c64, .98, 0x2a1a10);
 person(3.0, -4.4, 0x1b1b1f, Math.PI / 2, 0xe0b08c, 1.0, 0x111111); person(3.15, -3.6, 0x6a8f7a, Math.PI / 2, 0xd9a47c, .95, 0x3a2615);
 person(HW - 1.55, -3.9, 0x10241c, -Math.PI / 2, 0xd49a72, 1.0, 0x111111);
-person(-3.3, -3.6, 0x1b1b1f, Math.PI / 2, 0xe0b08c, 1.0, 0x2a1a10);
+person(-3.4, -1.3, 0x1b1b1f, -Math.PI / 2, 0xe0b08c, 1.0, 0x2a1a10);
 person(3.3, 1.9, 0xe7dfcf, Math.PI, 0xc98c64, 1.0, 0x111111);
 
 // ---------- luzes ----------
@@ -220,20 +277,21 @@ const pts = [[0, 2.9, 3], [2, 2.9, 3.3], [0, 2.9, 0], [2.4, 2.9, -.4], [-1.5, 2.
 pts.forEach(([x, y, z], i) => { const l = new THREE.PointLight(0xffd7a0, 13, 9, 2); l.position.set(x, y, z);  scene.add(l); });
 function spot(x, y, z, tx, ty, tz, i = 40, ang = .55) { const s = new THREE.SpotLight(0xffe2b0, i, 10, ang, .6, 1.6); s.position.set(x, y, z); s.target.position.set(tx, ty, tz); scene.add(s, s.target); }
 spot(1.5, 3.0, -2.5, 3.9, 1.5, -.9, 40, .5); spot(-1.2, 3.0, -1.3, -1.7, .9, -2.2, 38, .5); spot(-1.6, 3.0, -2.2, -4.3, 1.5, -3.55, 45, .55); spot(1.75, 3.0, -2.8, 1.75, 1.6, -5.4, 30, .6);
-spot(-1.5, 3.0, 3, -4.2, 1.2, 2.2, 38, .6);
+spot(-1.5, 3.0, 3, -4.2, 1.2, 2.2, 38, .6); spot(-1.6, 3.0, -3.55, -3.55, .9, -3.55, 60, .45);
 
 // sombras suaves no chão
 const blobTex = tex(128, 128, (g, w, h) => { const r = g.createRadialGradient(w / 2, h / 2, 4, w / 2, h / 2, w / 2); r.addColorStop(0, 'rgba(0,0,0,.55)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, w, h); });
 function blob(x, z, sx, sz) { const o = new THREE.Mesh(new THREE.PlaneGeometry(sx, sz), new THREE.MeshBasicMaterial({ map: blobTex, transparent: true, depthWrite: false })); o.rotation.x = -Math.PI / 2; o.position.set(x, .02, z); scene.add(o); }
-[[-1.7, -2.75], [-.9, -2.8], [-3.2, .6], [-2.7, .2], [-3.4, 3.2], [-2.9, 3.4], [3.0, -4.4], [3.15, -3.6], [HW - 1.55, -3.9], [-3.3, -3.6], [3.3, 1.9]].forEach(([x, z]) => blob(x, z, .9, .9));
-blob(-1.7, -2.0, 3.6, 1.9); blob(3.0, 3.6, 2.0, 2.2); blob(3.0, 1.7, 2.0, 2.2); blob(-2.95, -3.62, 1.8, 2.8); blob(HW - 1.0, -3.9, 1.3, 3.0);
+[[-1.7, -2.75], [-.9, -2.8], [-3.2, .6], [-2.7, .2], [-3.4, 3.2], [-2.9, 3.4], [3.0, -4.4], [3.15, -3.6], [HW - 1.55, -3.9], [-3.4, -1.3], [3.3, 1.9]].forEach(([x, z]) => blob(x, z, .9, .9));
+blob(-1.7, -2.0, 3.6, 1.9); blob(3.0, 3.6, 2.0, 2.2); blob(3.0, 1.7, 2.0, 2.2); blob(-3.55, -3.55, 1.4, 1.4); blob(HW - 1.0, -3.9, 1.3, 3.0);
 [3.8, 2.25, .95, -.4].forEach((z, i) => blob(-HW + 1.0, z, 1.1, i === 0 ? 2.4 : 1.8));
 // ---------- câmera ----------
 const cams = {
   '1': { p: [1.9, 1.62, 5.0], t: [1.3, 1.35, -5.0], fov: 66 },
   '2': { p: [2.6, 1.65, 2.2], t: [-3.4, 1.15, -2.9], fov: 62 },
-  '3': { p: [.9, 1.65, -3.6], t: [3.9, 1.1, 2.8], fov: 64 },
+  '3': { p: [-.5, 1.6, -4.3], t: [4.0, 1.3, 1.3], fov: 62 },
   '4': { p: [-.4, 1.65, 4.4], t: [-4.4, 1.2, .6], fov: 62 },
+  '5': { p: [-.4, 1.5, -5.0], t: [-4.3, 1.25, -3.1], fov: 60 },
   'top': { p: [0, 15.5, .05], t: [0, 0, 0], fov: 42 },
 };
 const c = cams[view]; const cam = new THREE.PerspectiveCamera(c.fov, W / H, .05, 60); cam.position.set(...c.p); cam.lookAt(...c.t);

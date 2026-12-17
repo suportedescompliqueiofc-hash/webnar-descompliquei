@@ -6,16 +6,19 @@
 
 ## Visual 3D da proposta
 
-Quatro imagens em `assets/`, geradas a partir da cena 3D em `hall3d/` (three.js). São **ilustrações estilizadas**: as medidas são estimadas pela foto e as pessoas são figuras de escala.
+Cinco imagens em `assets/`, geradas pela cena 3D em `hall3d/` (three.js). São **ilustrações estilizadas**: as medidas são estimadas pela foto e as pessoas são figuras de escala.
 
 | Imagem | O que mostra |
 |---|---|
-| `hall-visual-1-chegada.png` | Chegada: tapete verde, credenciamento, portal do auditório e bar |
+| `hall-visual-1-chegada.png` | Chegada: tapete verde, credenciamento, portal do auditório, plantas e bar |
 | `hall-visual-2-credenciamento.png` | Credenciamento, espelho dourado e as 4 mesas dos parceiros |
-| `hall-visual-3-marca-e-cabines.png` | Parede da marca e as cabines de fechamento |
+| `hall-visual-3-marca-e-cabines.png` | **Parede do cume** (marca em LED e cartões "Em 2027 eu...") e as cabines de fechamento |
 | `hall-visual-4-vista-de-cima.png` | Vista de cima do hall |
+| `hall-visual-5-poltrona-do-cume.png` | **Poltrona do cume** diante do espelho dourado, com folhagens |
 
-Para gerar de novo: instalar `three` (npm), servir a pasta `hall3d/` e abrir `hall.html?view=1`, `2`, `3` ou `top`.
+**Mudanças depois do benchmark do First Class** (ver `benchmark-first-class.md`): a parede da marca virou a **parede do cume** (a marca das montanhas em contorno de LED, com a frase "Bem-vindo(a) ao cume" e cartões em forma de pico para a pessoa escrever "Em 2027 eu..."); o lounge Ouro em frente ao espelho deu lugar à **poltrona do cume**, um ponto de foto, com atendimento sem fila para o Ouro; entraram **folhagens** e **barras de LED no piso**.
+
+Para gerar de novo: instalar `three` (npm), servir a pasta `hall3d/` e abrir `hall.html?view=1`, `2`, `3`, `5` ou `top`.
 
 ## 1. O que o espaço já tem a favor
 
@@ -59,8 +62,9 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 | Balcão branco | Vestir com a marca (creme e verde, logo em dourado) para virar o credenciamento |
 | Linhas de LED | Manter, em tom quente e dimerizado |
 | Poltronas pretas (esquerda) | Mover para a direita e liberar a lateral para os parceiros |
+| Espelho dourado + canto da parede | **Poltrona do cume** (veludo verde, moldura dourada) e duas folhagens ao lado |
 | Poltronas pretas (direita) e mesas altas | Cabines de fechamento, com biombos com a marca |
-| Parede branca (direita) | Parede da marca, com a logo, o painel de parceiros e a tela |
+| Parede branca (direita) | **Parede do cume**: marca em contorno de LED, "Bem-vindo(a) ao cume" e cartões "Em 2027 eu..." |
 | Portas de madeira | Portal do auditório, com moldura de luz e a marca |
 | Piso de madeira | Tapete verde floresta marcando o caminho |
 
@@ -72,8 +76,9 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 4. **Pontos de energia e internet** para o check-in, a tela e o fotógrafo.
 5. **Controle da iluminação** (dimmer e cor).
 6. **Onde fica o bar** e a rota de serviço de comida e bebida.
-7. **Cabines extras:** o hall comporta só as cabines da direita, então as demais cabines (até 5) precisam de outro lugar, como o próprio auditório ou uma área anexa.
-8. **Acessibilidade:** largura do caminho e rampa, se houver degrau.
+7. **Cenografia:** a verba ainda não existe no orçamento (ver `benchmark-first-class.md`).
+8. **Cabines extras:** o hall comporta só as cabines da direita, então as demais cabines (até 5) precisam de outro lugar, como o próprio auditório ou uma área anexa.
+9. **Acessibilidade:** largura do caminho e rampa, se houver degrau.
 
 ## 7. Itens a cotar (sem valores ainda)
 
@@ -83,5 +88,5 @@ Tapete, painel da marca, tela, biombos, balcão vestido, flores, uniformes da eq
 
 1. **Medidas e regras do espaço.**
 2. **Logo em vetor** para o painel, o balcão e os biombos.
-3. **Benchmark da Patrícia Andrade:** fotos, prints ou textos do que ela faz na recepção, para eu comparar.
+3. **Mural da turma:** decidir se entra, e incluir no cadastro o consentimento de imagem.
 4. **Orçamento do hall**, dentro da verba de infra e dos brindes.

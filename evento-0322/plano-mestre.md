@@ -266,6 +266,8 @@ Detalhes e benchmark de brindes em `background-verbas.md`.
 
 Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 27 para cerca de **40 ingressos pagos**.
 
+**Cenografia do hall:** sem verba definida. Ver `hall-de-entrada.md` e `benchmark-first-class.md`.
+
 **Parcerias:** quatro parceiros (Renova, advogada, contabilidade e seguro). A Renova entra sem cobrança. Duas cotas de apoio de R$ 3 a 5 mil poderiam somar R$ 6 a 10 mil e baixar o equilíbrio em 8 a 13 ingressos, mas esse valor não está nas contas. Detalhes em `parcerias.md`.
 
 ---
