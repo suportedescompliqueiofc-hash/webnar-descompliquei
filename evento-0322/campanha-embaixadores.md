@@ -1,11 +1,12 @@
 # Altta Summit — Campanha dos embaixadores
 
-> Versão 5 · 18/12/2026 · rascunho para validar com você e revisar com a advogada
+> Versão 6 · 18/12/2026 · rascunho para validar com você e revisar com a advogada
 > Viagem do 1º lugar: Beto Carrero World, com 2 acompanhantes, custo estimado por você em **R$ 3,5 a 4 mil**. Os demais custos são **hipóteses minhas, sem cotação**.
 
 ## 1. Resumo
 
-- **5 a 6 embaixadores**, cerca de 3 com alto potencial de conversão.
+- **5 a 6 embaixadores** (base Obsidian), cerca de 3 com alto potencial de conversão.
+- Eles entram no evento como **convidados** (ingresso gratuito, pulseira Convidado) e **falam no talk**. O ingresso deles não conta no ranking.
 - **Jantar de lançamento** na semana de 04/01/2027, antes de a venda abrir (11/01).
 - Cada embaixador recebe um **kit** (com a pulseira dele dentro) e um **link próprio** para divulgar.
 - Todos falam no evento, no **talk dos embaixadores** (35 min). O Dr. Bruno Velasco continua sendo o palestrante oficial.
@@ -89,5 +90,5 @@ Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfe
 2. O **corte do ranking** (15/03 ou depois).
 3. O **reconhecimento mínimo** para todos os embaixadores, sim ou não.
 4. **Quanto pode gastar** no total da campanha.
-5. Os embaixadores **ganham ingresso**? De qual tipo, e a pulseira dentro do kit é de qual tipo (se for "Embaixador", avisar o fornecedor antes da produção).
+5. ~~Os embaixadores ganham ingresso?~~ **Definido:** entram como convidados, com ingresso gratuito e a **pulseira Convidado** dentro do kit. Eles ocupam lugares dos cerca de 35 gratuitos e não contam entre os 10 a 12 prospects de venda.
 6. Os **nomes e a estimativa** de cada embaixador.
