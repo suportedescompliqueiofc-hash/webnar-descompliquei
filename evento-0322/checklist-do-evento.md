@@ -56,7 +56,7 @@
 ## 4. Ingressos, página e cadastro
 
 ☐ **P1 · Plataforma de ingresso** e **taxa real** (hoje estimada em 7%).
-☐ **P1 · Detalhar o Ouro.** O Ouro agora tem kit premium, Caderno completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno (o Attlas por 2 meses e a consultoria saíram, porque são o pitch da Altta). Falta o que cada Ouro recebe na cobertura, o custo de entrega e o conteúdo do kit premium. Ver `planos-e-ingressos.md`.
+☐ **P1 · Detalhar o Ouro.** O Ouro agora tem kit premium, Guia completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno (o Attlas por 2 meses e a consultoria saíram, porque são o pitch da Altta). Falta o que cada Ouro recebe na cobertura, o custo de entrega e o conteúdo do kit premium. Ver `planos-e-ingressos.md`.
 ☐ **P2 · Kits.** Bronze e Prata têm o kit de boas-vindas definido, e o Ouro tem um kit premium, a detalhar.
 ☑ **Preço do lote 1 definido:** Bronze R$ 397 (lotes 2 e 3: R$ 597 e R$ 697).
 ☐ **P1 · Política de reembolso e cancelamento.**
@@ -165,5 +165,5 @@
 ☐ **P2 · Definir o prêmio do 2º lugar** (faixa de valor) e do 3º (produto Altta).
 ☐ **P2 · Orçar o custo da campanha** (cerca de R$ 5,5 a 6 mil de prêmios, ainda não está nas verbas).
 
-☐ **P2 · Cadernos de aplicação** (PDF): Prata = Posicionamento e Aquisição, Ouro = Posicionamento, Aquisição e Vendas. Definir quem escreve, o design e o prazo (roteiros até 15/02). Ver `material-de-aplicacao.md`.
+☐ **P2 · Guias de aplicação** (digitais): Prata = Posicionamento e Aquisição, Ouro = Posicionamento, Aquisição e Vendas. Definir quem escreve, o design e o prazo (roteiros até 15/02). Ver `material-de-aplicacao.md`.
 ☐ **P1 · Página de vendas:** protótipo em `pagina-de-vendas/index.html`. Falta checkout, endereço, política de privacidade e termos, e validar provas e nomes. Ver `pagina-de-vendas/LEIA-ME.md`.

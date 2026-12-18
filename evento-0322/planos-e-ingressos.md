@@ -11,14 +11,14 @@
 | Preço | R$ 397 · 597 · 697 (3 lotes) | R$ 697 · 797 · 897 (3 lotes) | R$ 1.997 (preço único) |
 | Acesso à noite (17h às 22h), comida e bebida | ✓ | ✓ | ✓ |
 | **Kit de boas-vindas** | ✓ | ✓ | **Kit premium** (caixa de presente, com item personalizado) |
-| **Caderno de aplicação (PDF)** | | ✓ Posicionamento e Aquisição | ✓ Posicionamento, Aquisição e Vendas |
+| **Guia de aplicação** | | ✓ Posicionamento e Aquisição | ✓ Posicionamento, Aquisição e Vendas |
 | **Replay do evento** | | ✓ | ✓ |
 | **Lugar na frente** | | ✓ | ✓ |
 | **Condição especial na mentoria do Dr. Bruno Velasco** | | | ✓ |
 | **Cobertura de foto e vídeo do evento com a participante (bônus)** | | | ✓ |
 | **Voucher de 35% para entrar na Altta** | | | ✓ |
 
-Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, **Caderno de Posicionamento e Aquisição**, **replay** e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
+Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, **Guia de Posicionamento e Aquisição**, **replay** e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
 
 **Replay entrou no Prata** (decisão do Arthur). Ele exige **autorização por escrito de todos os que falam** (Dr. Bruno, Dr. Derek, embaixadores, João e Arthur), uma captação de vídeo e áudio das falas e um lugar para hospedar. Ver a seção 6.
 
@@ -28,7 +28,7 @@ Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: 
 
 ### Texto provisório do Ouro (para a página)
 
-> **Ouro · 10 vagas.** Kit premium de boas-vindas, Caderno de Posicionamento, Aquisição e Vendas, lugar na frente e mais: condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo sua no evento e um voucher de 35% para qualquer produto da Altta.
+> **Ouro · 10 vagas.** Kit premium de boas-vindas, Guia de Posicionamento, Aquisição e Vendas, lugar na frente e mais: condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo sua no evento e um voucher de 35% para qualquer produto da Altta.
 
 Sem promessa de resultado, e só com os itens confirmados.
 
@@ -71,7 +71,7 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 
 ## 5. Perguntas para fechar
 
-1. ~~Material do evento (Prata) e todos os materiais (Ouro)~~ **Definido:** Prata recebe o Caderno de Posicionamento e Aquisição, e o Ouro o Caderno de Posicionamento, Aquisição e Vendas. Detalhes em `material-de-aplicacao.md`.
+1. ~~Material do evento (Prata) e todos os materiais (Ouro)~~ **Definido:** Prata recebe o Guia de Posicionamento e Aquisição, e o Ouro o Guia de Posicionamento, Aquisição e Vendas. Detalhes em `material-de-aplicacao.md`.
 2. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
 3. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
 4. **Mesa com o palestrante:** entra no Prata?
@@ -97,14 +97,14 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 - **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
 - **KIT DE BOAS-VINDAS PRATA** · Itens preparados para acompanhar a sua noite no evento.
 - **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
-- **CADERNO DE POSICIONAMENTO E AQUISIÇÃO** · Material em PDF com exercícios, modelos e um plano de 30 dias para aplicar na sua clínica.
+- **GUIA DE POSICIONAMENTO E AQUISIÇÃO** · O plano de 30 dias para colocar em prática, na sua clínica, o que você viu no Summit: exercícios, modelos e checklists.
 - **REPLAY** · Acesso à gravação do evento depois da noite.
 
 ### OURO · R$ 1.997 · 10 vagas
 - **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
 - **KIT PREMIUM OURO** · Itens preparados em caixa de presente, com um item personalizado.
 - **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
-- **CADERNO DE POSICIONAMENTO, AQUISIÇÃO E VENDAS** · Material em PDF com exercícios, modelos de atendimento e um plano de 30 dias para aplicar na sua clínica.
+- **GUIA DE POSICIONAMENTO, AQUISIÇÃO E VENDAS** · O plano de 30 dias, agora com vendas: exercícios, modelos de atendimento e checklists para posicionar, atrair e vender melhor.
 - **REPLAY** · Acesso à gravação do evento depois da noite.
 
 **Bônus exclusivos do Ouro**
@@ -118,4 +118,4 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 - O prazo do replay e o conteúdo do kit premium ainda estão em definição.
 
 ### Nota sobre o Ouro (18/12)
-O **Attlas por 2 meses** e a **consultoria estratégica** saíram do Ouro, porque fazem parte do pitch da Altta no evento e ficariam incongruentes como bônus do ingresso. O Ouro fica com kit premium, Caderno completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno.
+O **Attlas por 2 meses** e a **consultoria estratégica** saíram do Ouro, porque fazem parte do pitch da Altta no evento e ficariam incongruentes como bônus do ingresso. O Ouro fica com kit premium, Guia completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno.
