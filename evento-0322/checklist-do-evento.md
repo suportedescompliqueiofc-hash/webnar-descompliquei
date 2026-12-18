@@ -57,7 +57,7 @@
 
 ☐ **P1 · Plataforma de ingresso** e **taxa real** (hoje estimada em 7%).
 ☐ **P1 · Detalhar o Ouro.** Os itens estão definidos (Attlas, consultoria, materiais, condição na mentoria, vídeo e foto, voucher de 35%). Falta o escopo de cada um, o custo de entrega e a regra do voucher. Ver `planos-e-ingressos.md`.
-☐ **P1 · Confirmar a grafia de "Attlas"** e a diferença entre o material do Prata e "todos os materiais" do Ouro. Bronze, Prata e Ouro já têm o kit de boas-vindas definido.
+☐ **P1 · Confirmar a grafia de "Attlas"** e a diferença entre o material do Prata e "todos os materiais" do Ouro. Bronze e Prata têm o kit de boas-vindas definido (o Prata ainda com material do evento e lugar na frente) e o Ouro tem um kit premium, a detalhar.
 ☐ **P1 · Preço do lote 1.** Manter R$ 497 ou testar R$ 397.
 ☐ **P1 · Política de reembolso e cancelamento.**
 ☐ **P1 · Cadastro do ingresso.** Nome, WhatsApp, Instagram, especialidade, **faixa de faturamento**, **consentimento de contato por parceiros (LGPD)**, termo de imagem e restrição alimentar.

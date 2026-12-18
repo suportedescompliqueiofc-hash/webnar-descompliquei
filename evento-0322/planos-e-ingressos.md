@@ -10,21 +10,24 @@
 | Vagas | 50 | 25 | 10 |
 | Preço | R$ 497 · 597 · 697 (3 lotes) | R$ 897 · 997 · 1.097 (3 lotes) | R$ 1.997 (preço único) |
 | Acesso à noite (17h às 22h), comida e bebida | ✓ | ✓ | ✓ |
-| **Kit de boas-vindas** | ✓ | ✓ | ✓ |
+| **Kit de boas-vindas** | ✓ | ✓ | **Kit premium** (caixa de presente, com item personalizado) |
 | **Material do evento** | | ✓ | ✓ (todos os materiais) |
+| **Lugar na frente** | | ✓ | ✓ |
 | **2 meses de acesso ao Attlas** | | | ✓ |
 | **1 consultoria estratégica** | | | ✓ |
 | **Condição especial na mentoria do Dr. Bruno Velasco** | | | ✓ |
 | **Vídeo e foto da participante no evento (bônus)** | | | ✓ |
 | **Voucher de 35% para entrar na Altta** | | | ✓ |
 
-Definição do Arthur em 18/12: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas + material do evento; **Ouro** = kit de boas-vindas + o que está acima. Sai da tabela o que eu havia proposto antes (lugar na frente, mesa com o palestrante e replay), porque não foi pedido.
+Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, material do evento e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
+
+**Itens que eu havia sugerido antes e que ficam como opção para o Prata**, cada um com uma condição: *mesa com o palestrante* (depende da disponibilidade e da autorização do palestrante) e *replay* (depende da autorização de todos os que falam). Se quiser somar, é só dizer.
 
 **A confirmar no Ouro, do plano anterior:** mesa reservada e entrada sem fila no cenário de fotos.
 
 ### Texto provisório do Ouro (para a página)
 
-> **Ouro · 10 vagas.** Kit de boas-vindas, material do evento e mais: 2 meses de acesso ao Attlas, 1 consultoria estratégica com a Altta, acesso a todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto sua no evento e um voucher de 35% para entrar na Altta.
+> **Ouro · 10 vagas.** Kit premium de boas-vindas, material do evento, lugar na frente e mais: 2 meses de acesso ao Attlas, 1 consultoria estratégica com a Altta, acesso a todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto sua no evento e um voucher de 35% para entrar na Altta.
 
 Sem promessa de resultado, e só com os itens confirmados.
 
@@ -73,9 +76,9 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 
 1. **Attlas:** qual é o nome certo e o que ele entrega?
 2. **Material do evento (Prata) e todos os materiais (Ouro):** qual é a diferença? Por exemplo, Prata com slides e workbook, e Ouro com a gravação completa também.
-3. **Kit de boas-vindas:** é o mesmo nos três planos (credencial com cordão, caderno, caneta e cartões) ou o do Ouro é premium, numa caixa de presente?
-4. **Degrau do Bronze para o Prata:** a diferença é de cerca de R$ 400 e hoje paga só o material do evento. Dá para somar algo sem custo, como **lugar na frente**, para o salto se justificar.
-5. **Consultoria:** duração, formato e prazo.
-6. **Vídeo e foto:** "dela" é da participante? Qual o escopo?
-7. **Voucher:** validade, programas e se soma com a condição de 48 horas.
-8. **Preço do lote 1:** R$ 497 ou R$ 397?
+3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (a verba de brindes previa cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
+4. **Consultoria:** duração, formato e prazo.
+5. **Vídeo e foto:** "dela" é da participante? Qual o escopo?
+6. **Voucher:** validade, programas e se soma com a condição de 48 horas.
+7. **Preço do lote 1:** R$ 497 ou R$ 397?
+8. **Mesa com o palestrante e replay:** entram no Prata?
