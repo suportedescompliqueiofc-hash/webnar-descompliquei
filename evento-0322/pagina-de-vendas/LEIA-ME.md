@@ -8,18 +8,23 @@ Arquivo único: `index.html` (HTML, CSS e JavaScript juntos, sem dependências, 
 2. **Textos e valores** estão no próprio HTML. Os planos seguem a seção 6 de `planos-e-ingressos.md`.
 3. **Paleta:** verde floresta `#10241C`, creme `#F2ECDD` e dourado `#C9A961`. A marca das montanhas está embutida no arquivo.
 
-## O que a página já tem
+## O que a página já tem (v2)
 
-Abertura, a tese (posicionamento, aquisição e vendas), a programação, o que a pessoa leva, os três planos (Prata como "Recomendado"), data e local, perguntas frequentes e fechamento. Funciona no celular e no computador.
+Faixa de urgência do lote 1, abertura com o número **+R$ 10 milhões em vendas na HOF em 2026**, faixa de números rolando, **carrossel de resultados** (7 fotos de clientes com a placa de faturamento), a dor ("Você reconhece essa rotina?"), a tese, para quem é e para quem não é, a programação, o que a pessoa leva, os três planos (Prata como "Recomendado"), data e local, perguntas frequentes e fechamento. Alterna seções escuras e claras e tem botão fixo de compra no celular. Funciona no computador e no celular.
+
+As fotos estão embutidas no `index.html` e também salvas em `../assets/resultados/` para o time reaproveitar.
 
 ## O que ainda falta (não inventei)
 
+- **Autorização de uso de imagem** das pessoas que aparecem nas 7 fotos (em duas aparece o nome de uma clínica). As legendas trazem só o marco de faturamento, sem nomes.
+- **Comprovação do número de R$ 10 milhões** (planilha ou relatório), e a confirmação de que são vendas que os clientes da Altta geraram na HOF em 2026.
+- **Prints de depoimento** (sem dados de pacientes) para uma faixa perto dos ingressos.
 - **Links de checkout** e a plataforma de venda (parcelamento, cupom por embaixador e link por divulgador).
 - **Endereço do local.** A página diz que o endereço é enviado aos inscritos.
-- **Números de prova** (R$ 5 milhões, R$ 1 milhão por ano): ficaram de fora porque ainda precisam de confirmação sua.
+- **Outros números de prova** (R$ 5 milhões, R$ 1 milhão por ano) seguem fora até você confirmar.
 - **Nome do Dr. Bruno Velasco:** aparece só como texto, sem foto. Precisa da autorização dele.
 - **Prazo do replay** e conteúdo do kit premium.
 - **Política de privacidade, termos de compra e contato** (rodapé).
 - **Pixel e métricas**, se vão usar.
-- **Revisão da advogada** do texto de cancelamento (7 dias) e da menção à mentoria do Dr. Bruno.
-- O texto diz "Lote 1, até 31/01": confirme as datas dos lotes.
+- **Revisão da advogada** da página: texto de cancelamento (7 dias), menção à mentoria do Dr. Bruno e uso de resultados e imagens (publicidade na área da saúde).
+- O texto diz "Lote 1, até 31/01": confirme as datas dos lotes. Só mantenha a faixa de urgência se for verdade.
