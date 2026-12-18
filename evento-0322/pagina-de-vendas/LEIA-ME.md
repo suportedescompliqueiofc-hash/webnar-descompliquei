@@ -37,5 +37,5 @@ As fotos estão embutidas no `index.html` e também salvas em `../assets/resulta
 
 - **Cases com plaquinha:** no computador, as 7 fotos em grade de quadradinhos à esquerda (mais um quadrado dourado com "+R$ 10 mi na HOF em 2026") e o texto à direita. No celular, só 3 fotos: R$ 1 milhão e dois de R$ 500 mil.
 - **Tema Everest nos ingressos:** título "Rumo ao cume · 8.849 m", lotes tratados como "Campo 1" e o cume ao fundo. A seção final usa a mesma cena.
-- **Atenção:** `assets/everest-fundo.webp` é uma **ilustração gerada por código**, não uma foto. Para trocar por uma foto real (com licença), substitua o arquivo e ajuste a variável `--cume` no CSS.
+- **Foto do Everest:** `assets/everest-foto.webp` é a foto do cume ao pôr do sol enviada pelo Arthur, com leve ajuste de cor. **A licença e o crédito da foto precisam ser confirmados antes de publicar.** Para trocar, substitua o arquivo e a variável `--cume` no CSS.
 - Prévias novas: `previa-desktop-resultados.png`, `previa-desktop-ingressos.png`, `previa-celular-resultados.png`, `previa-celular-ingressos.png`.
