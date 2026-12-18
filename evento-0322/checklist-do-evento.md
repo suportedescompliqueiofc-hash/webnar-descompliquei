@@ -165,4 +165,4 @@
 ☐ **P2 · Definir o prêmio do 2º lugar** (faixa de valor) e do 3º (produto Altta).
 ☐ **P2 · Orçar o custo da campanha** (cerca de R$ 5,5 a 6 mil de prêmios, ainda não está nas verbas).
 
-☐ **P2 · Caderno de Aplicação** (impresso no Ouro, PDF no Prata): definir quem recebe, o nome, quem escreve e cotar a impressão. Ver `material-de-aplicacao.md`.
+☐ **P2 · Cadernos de aplicação** (PDF): Prata = Posicionamento e Aquisição, Ouro = Posicionamento, Aquisição e Vendas. Definir quem escreve, o design e o prazo (roteiros até 15/02). Ver `material-de-aplicacao.md`.
