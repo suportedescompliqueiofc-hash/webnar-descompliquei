@@ -166,3 +166,4 @@
 ☐ **P2 · Orçar o custo da campanha** (cerca de R$ 5,5 a 6 mil de prêmios, ainda não está nas verbas).
 
 ☐ **P2 · Cadernos de aplicação** (PDF): Prata = Posicionamento e Aquisição, Ouro = Posicionamento, Aquisição e Vendas. Definir quem escreve, o design e o prazo (roteiros até 15/02). Ver `material-de-aplicacao.md`.
+☐ **P1 · Página de vendas:** protótipo em `pagina-de-vendas/index.html`. Falta checkout, endereço, política de privacidade e termos, e validar provas e nomes. Ver `pagina-de-vendas/LEIA-ME.md`.

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altta Summit · 22 de março de 2027</title>
+<meta name="description" content="Uma noite com profissionais da harmonização num nível acima do mercado, sobre posicionamento, aquisição e vendas. 22 de março de 2027, Barra da Tijuca.">
+<meta name="theme-color" content="#10241C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#10241C; --verde-2:#16301F; --verde-3:#1B3A2B; --creme:#F2ECDD; --ouro:#C9A961; --ouro-esc:#8A7A45;
+  --linha:rgba(201,169,97,.22); --texto:#E7E0CE; --suave:#A9B3A5;
+  --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--verde);color:var(--texto);font-family:var(--sans);font-weight:300;line-height:1.65;font-size:17px;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.marca{display:inline-block;background:var(--ouro);-webkit-mask:var(--marca) center/contain no-repeat;mask:var(--marca) center/contain no-repeat}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.on{background:rgba(16,36,28,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--linha)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.34em;font-size:15px;color:var(--creme);font-weight:500}
+.logo .marca{width:34px;height:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--ouro);color:var(--ouro);padding:12px 26px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;transition:all .25s;cursor:pointer;background:transparent;font-family:var(--sans)}
+.btn:hover{background:var(--ouro);color:var(--verde)}
+.btn.cheio{background:var(--ouro);color:var(--verde);font-weight:500}
+.btn.cheio:hover{background:var(--creme);border-color:var(--creme)}
+.btn.sm{padding:10px 20px;font-size:12px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 90px;overflow:hidden;
+  background:radial-gradient(900px 520px at 78% 18%,rgba(201,169,97,.16),transparent 65%),radial-gradient(700px 500px at 10% 100%,rgba(27,58,43,.9),transparent 70%),var(--verde)}
+.hero svg.mont{position:absolute;inset:auto 0 0 0;width:100%;height:34%;opacity:.8;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-bottom:6vh}
+.eyebrow{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--ouro);font-weight:400}
+h1{font-family:var(--serif);font-weight:500;color:var(--creme);font-size:clamp(54px,11vw,132px);line-height:.95;letter-spacing:.01em;margin:22px 0 26px}
+h1 em{font-style:italic;color:var(--ouro);font-weight:400}
+.lead{max-width:640px;font-size:clamp(18px,2.2vw,22px);color:var(--texto);line-height:1.6}
+.hero .acoes{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.faixa{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:54px;padding-top:26px;border-top:1px solid var(--linha);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.faixa b{color:var(--creme);font-weight:400}
+.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--ouro),transparent);z-index:2}
+
+/* seções */
+section{padding:110px 0;position:relative}
+.sec-titulo{font-family:var(--serif);color:var(--creme);font-weight:500;font-size:clamp(34px,5vw,56px);line-height:1.1;margin:14px 0 22px}
+.sec-titulo em{color:var(--ouro);font-style:italic;font-weight:400}
+.sub{max-width:680px;color:var(--texto);font-size:19px}
+.fio{width:64px;height:1px;background:var(--ouro);margin:28px 0}
+
+.tese{background:linear-gradient(var(--verde),var(--verde-2))}
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.pilar{border:1px solid var(--linha);padding:36px 30px;background:rgba(255,255,255,.02);position:relative}
+.pilar .n{font-family:var(--serif);font-size:44px;color:var(--ouro);line-height:1;font-style:italic}
+.pilar h3{font-family:var(--serif);font-size:30px;color:var(--creme);font-weight:500;margin:14px 0 10px}
+.pilar p{color:var(--texto);font-size:16.5px}
+
+.noite{background:var(--verde-2)}
+.linha-tempo{margin-top:50px;border-left:1px solid var(--linha);padding-left:0}
+.bloco{display:grid;grid-template-columns:150px 1fr;gap:26px;padding:26px 0 26px 34px;position:relative;border-bottom:1px solid rgba(201,169,97,.1)}
+.bloco:last-child{border-bottom:0}
+.bloco::before{content:"";position:absolute;left:-5px;top:36px;width:9px;height:9px;border-radius:50%;background:var(--ouro)}
+.bloco .quando{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro);padding-top:4px;font-weight:400}
+.bloco h3{font-family:var(--serif);font-size:28px;color:var(--creme);font-weight:500;line-height:1.2}
+.bloco p{color:var(--texto);font-size:16.5px;margin-top:4px}
+.nota{margin-top:26px;color:var(--suave);font-size:15px}
+
+.leva{background:var(--verde)}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.cx{padding:28px 24px;border:1px solid var(--linha)}
+.cx h4{font-family:var(--serif);font-size:24px;color:var(--creme);font-weight:500;margin-bottom:6px}
+.cx p{font-size:15.5px;color:var(--texto)}
+
+/* ingressos */
+.ingressos{background:linear-gradient(var(--verde-2),var(--verde));}
+.planos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;align-items:stretch}
+.plano{border:1px solid var(--linha);padding:44px 30px 34px;display:flex;flex-direction:column;position:relative;background:rgba(255,255,255,.025)}
+.plano.dest{border-color:var(--ouro);background:linear-gradient(rgba(201,169,97,.08),rgba(201,169,97,.02));transform:translateY(-14px)}
+.selo{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--ouro);color:var(--verde);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;padding:5px 16px;font-weight:500;white-space:nowrap}
+.plano h3{font-family:var(--serif);font-size:44px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.bronze h3{color:#C58A5A}.prata h3{color:#D3D6DC}.ouro h3{color:var(--ouro)}
+.lote{display:block;text-align:center;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--suave);margin:8px 0 2px}
+.preco{text-align:center;font-family:var(--serif);color:var(--creme);font-size:58px;font-weight:500;line-height:1.1}
+.preco small{font-size:22px;color:var(--suave);margin-right:6px;font-family:var(--sans);font-weight:300}
+.sobe{text-align:center;font-size:14px;color:var(--suave);margin-bottom:26px}
+.itens{list-style:none;display:grid;gap:12px;margin-bottom:28px;flex:1;align-content:start}
+.itens li{border:1px solid rgba(201,169,97,.16);padding:13px 16px 13px 44px;position:relative;font-size:15px;line-height:1.5;color:var(--texto);background:rgba(16,36,28,.5)}
+.itens li::before{content:"";position:absolute;left:16px;top:19px;width:14px;height:14px;border-radius:50%;background:var(--ouro) ;opacity:.9;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/></svg>") center/contain no-repeat}
+.itens li b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--creme);font-weight:500;margin-bottom:2px}
+.bonus-t{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ouro);text-align:center;margin:4px 0 14px}
+.vagas{text-align:center;font-size:13px;color:var(--suave);margin:-14px 0 24px;letter-spacing:.08em}
+.plano .btn{width:100%}
+.rodape-plano{text-align:center;font-size:13px;color:var(--suave);margin-top:12px}
+.aviso{margin-top:34px;text-align:center;color:var(--suave);font-size:15px}
+
+.local{background:var(--verde-2)}
+.local-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.info{display:grid;gap:18px}
+.info div{border-bottom:1px solid var(--linha);padding-bottom:14px}
+.info span{display:block;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ouro)}
+.info b{font-family:var(--serif);font-size:28px;font-weight:500;color:var(--creme)}
+
+.faq{background:var(--verde)}
+details{border-bottom:1px solid var(--linha);padding:22px 0}
+summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:25px;color:var(--creme);display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--ouro);font-size:30px;font-family:var(--sans);font-weight:200;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--texto);max-width:760px;font-size:16.5px}
+
+.final{text-align:center;padding:120px 0;background:radial-gradient(700px 400px at 50% 0,rgba(201,169,97,.14),transparent 70%),var(--verde-2)}
+.final .marca{width:70px;height:40px;margin:0 auto 22px}
+.final .sec-titulo{margin-inline:auto;max-width:760px}
+footer{background:#0B1A14;padding:34px 0;color:var(--suave);font-size:13.5px;text-align:center;letter-spacing:.06em}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .pilares,.planos{grid-template-columns:1fr}
+  .plano.dest{transform:none}
+  .grade{grid-template-columns:repeat(2,1fr)}
+  .local-grid{grid-template-columns:1fr}
+  section{padding:84px 0}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .grade{grid-template-columns:1fr}
+  .bloco{grid-template-columns:1fr;gap:4px;padding-left:26px}
+  .hero{padding-top:104px}
+  .nav .btn{padding:9px 14px;font-size:11px;letter-spacing:.14em}
+  .logo{font-size:13px;letter-spacing:.26em}
+  .faixa{font-size:12.5px;gap:6px 22px}
+  .preco{font-size:52px}
+}
+</style>
+</head>
+<body style="--marca:url('data:image/png;base64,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')">
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Altta Summit"><span class="marca" aria-hidden="true"></span>ALTTA</a>
+    <a class="btn sm" href="#ingressos">Garantir ingresso</a>
+  </div>
+</header>
+
+<main id="topo">
+<!-- HERO -->
+<section class="hero">
+  <svg class="mont" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9A961" stop-opacity=".16"/><stop offset="1" stop-color="#10241C" stop-opacity="0"/></linearGradient></defs>
+    <path d="M0 520 L0 360 L170 250 L290 330 L520 120 L700 300 L860 190 L1040 330 L1210 220 L1440 360 L1440 520Z" fill="url(#g1)"/>
+    <g fill="none" stroke="#C9A961" stroke-width="1.2">
+      <path d="M0 360 L170 250 L290 330 L520 120 L700 300 L860 190 L1040 330 L1210 220 L1440 360" opacity=".55"/>
+      <path d="M0 400 L170 305 L290 372 L520 190 L700 346 L860 250 L1040 372 L1210 288 L1440 404" opacity=".3"/>
+      <path d="M0 440 L170 360 L290 414 L520 262 L700 392 L860 312 L1040 414 L1210 352 L1440 446" opacity=".18"/>
+      <path d="M0 480 L170 412 L290 456 L520 330 L700 436 L860 372 L1040 456 L1210 414 L1440 486" opacity=".1"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow rv">22 de março de 2027 · Barra da Tijuca · Rio de Janeiro</p>
+    <h1 class="rv">Altta <em>Summit</em></h1>
+    <p class="lead rv">O encontro de quem está por cima. Uma noite com profissionais da harmonização num nível acima do mercado, sobre posicionamento, aquisição e vendas.</p>
+    <div class="acoes rv">
+      <a class="btn cheio" href="#ingressos">Garantir meu ingresso</a>
+      <a class="btn" href="#noite">Ver a programação</a>
+    </div>
+    <div class="faixa rv">
+      <span>Segunda-feira</span><span>Credenciamento <b>17h</b></span><span>Início <b>18h em ponto</b></span><span>Encerramento <b>22h</b></span>
+    </div>
+  </div>
+  <span class="cue" aria-hidden="true"></span>
+</section>
+
+<!-- TESE -->
+<section class="tese">
+  <div class="wrap">
+    <p class="eyebrow rv">A tese</p>
+    <h2 class="sec-titulo rv">Quem chega ao topo <em>sabe o caminho.</em></h2>
+    <p class="sub rv">O mercado da harmonização está cheio de bons profissionais. Os que se destacam fazem três coisas muito bem, e é sobre elas que vamos conversar, com quem já está num patamar acima.</p>
+    <div class="pilares">
+      <article class="pilar rv"><span class="n">I</span><h3>Posicionamento</h3><p>Para quem a sua clínica existe, o que a diferencia e como mostrar isso de forma que seja lembrada e escolhida.</p></article>
+      <article class="pilar rv"><span class="n">II</span><h3>Aquisição</h3><p>De onde vêm os seus pacientes e como trazer mais, de forma previsível, sem depender de sorte.</p></article>
+      <article class="pilar rv"><span class="n">III</span><h3>Vendas</h3><p>Como conduzir o atendimento até o fechamento, com processo, abordagem e acompanhamento.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- A NOITE -->
+<section class="noite" id="noite">
+  <div class="wrap">
+    <p class="eyebrow rv">A noite</p>
+    <h2 class="sec-titulo rv">Quatro horas, <em>sem intervalo.</em></h2>
+    <p class="sub rv">Um programa direto, em sequência, para você aproveitar cada minuto.</p>
+    <div class="linha-tempo">
+      <div class="bloco rv"><span class="quando">17h</span><div><h3>Credenciamento</h3><p>Receba o seu kit, conheça os parceiros e circule pelo ambiente antes de começar.</p></div></div>
+      <div class="bloco rv"><span class="quando">18h em ponto</span><div><h3>Abertura</h3><p>A tese do evento e o que esperar da noite, com a Altta.</p></div></div>
+      <div class="bloco rv"><span class="quando">Palestra</span><div><h3>Dr. Bruno Velasco</h3><p>Palestrante convidado, com a sua trajetória e a sua visão de mercado.</p></div></div>
+      <div class="bloco rv"><span class="quando">Talk</span><div><h3>Conversa com os embaixadores da Altta</h3><p>Profissionais que vivem o dia a dia da clínica contam o que fazem na prática.</p></div></div>
+      <div class="bloco rv"><span class="quando">Palestra</span><div><h3>Comercial e vendas</h3><p>Como estruturar o atendimento e o fechamento na sua clínica.</p></div></div>
+      <div class="bloco rv"><span class="quando">Até 22h</span><div><h3>Conversas e próximos passos</h3><p>Networking e conversas individuais com a equipe da Altta.</p></div></div>
+    </div>
+    <p class="nota rv">A ordem e os horários de cada fala podem ser ajustados pela organização.</p>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ LEVA -->
+<section class="leva">
+  <div class="wrap">
+    <p class="eyebrow rv">O que você leva</p>
+    <h2 class="sec-titulo rv">Da noite <em>para a clínica.</em></h2>
+    <p class="sub rv">Conteúdo para aplicar, pessoas para conhecer e materiais para continuar depois do evento.</p>
+    <div class="grade">
+      <div class="cx rv"><h4>Comida e bebida</h4><p>Incluídas em todos os ingressos, ao longo da noite.</p></div>
+      <div class="cx rv"><h4>Kit de boas-vindas</h4><p>Itens preparados para a sua experiência no Summit.</p></div>
+      <div class="cx rv"><h4>Cadernos de aplicação</h4><p>Exercícios, modelos e um plano de 30 dias, nos planos Prata e Ouro.</p></div>
+      <div class="cx rv"><h4>Replay</h4><p>A gravação do evento para rever o conteúdo, nos planos Prata e Ouro.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- INGRESSOS -->
+<section class="ingressos" id="ingressos">
+  <div class="wrap">
+    <p class="eyebrow rv" style="text-align:center">Ingressos</p>
+    <h2 class="sec-titulo rv" style="text-align:center">Escolha a sua <em>experiência.</em></h2>
+    <p class="sub rv" style="text-align:center;margin-inline:auto">Lote 1, até 31/01. O valor sobe a cada lote.</p>
+
+    <div class="planos">
+      <!-- BRONZE -->
+      <article class="plano bronze rv">
+        <h3>Bronze</h3>
+        <span class="lote">Lote 1</span>
+        <div class="preco"><small>R$</small>397</div>
+        <p class="sobe">por pessoa</p>
+        <ul class="itens">
+          <li><b>Acesso ao Altta Summit</b>Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.</li>
+          <li><b>Kit de boas-vindas Bronze</b>Itens preparados para acompanhar a sua noite no evento.</li>
+        </ul>
+        <a class="btn" data-plano="bronze" href="#ingressos">Garantir ingresso Bronze</a>
+      </article>
+
+      <!-- PRATA -->
+      <article class="plano prata dest rv">
+        <span class="selo">Recomendado</span>
+        <h3>Prata</h3>
+        <span class="lote">Lote 1</span>
+        <div class="preco"><small>R$</small>697</div>
+        <p class="sobe">por pessoa</p>
+        <ul class="itens">
+          <li><b>Acesso ao Altta Summit</b>Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.</li>
+          <li><b>Kit de boas-vindas Prata</b>Itens preparados para acompanhar a sua noite no evento.</li>
+          <li><b>Lugar privilegiado</b>Localização próxima ao palco.</li>
+          <li><b>Caderno de Posicionamento e Aquisição</b>Material em PDF com exercícios, modelos e um plano de 30 dias para aplicar na sua clínica.</li>
+          <li><b>Replay</b>Acesso à gravação do evento depois da noite.</li>
+        </ul>
+        <a class="btn cheio" data-plano="prata" href="#ingressos">Garantir ingresso Prata</a>
+      </article>
+
+      <!-- OURO -->
+      <article class="plano ouro rv">
+        <h3>Ouro</h3>
+        <span class="lote">Preço único</span>
+        <div class="preco"><small>R$</small>1.997</div>
+        <p class="sobe">por pessoa</p>
+        <p class="vagas">Somente 10 vagas</p>
+        <ul class="itens">
+          <li><b>Acesso ao Altta Summit</b>Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.</li>
+          <li><b>Kit premium Ouro</b>Itens preparados em caixa de presente, com um item personalizado.</li>
+          <li><b>Lugar privilegiado</b>Localização próxima ao palco.</li>
+          <li><b>Caderno de Posicionamento, Aquisição e Vendas</b>Material em PDF com exercícios, modelos de atendimento e um plano de 30 dias.</li>
+          <li><b>Replay</b>Acesso à gravação do evento depois da noite.</li>
+          <li><b>Attlas por 2 meses</b>Acesso ao sistema completo da Altta para clínicas, com IA de pré-atendimento e recursos para anamnese e consulta.</li>
+          <li><b>Consultoria estratégica</b>60 minutos por videochamada com o Arthur e o João, com análise do seu negócio de ponta a ponta e resumo por escrito.</li>
+        </ul>
+        <p class="bonus-t">Bônus exclusivos</p>
+        <ul class="itens" style="flex:0">
+          <li><b>Voucher Altta 35%</b>Desconto para qualquer produto da Altta.</li>
+          <li><b>Cobertura de foto e vídeo</b>A equipe da Altta registra você durante o evento.</li>
+          <li><b>Condição especial na mentoria do Dr. Bruno Velasco</b>Para quem garante o Ouro.</li>
+        </ul>
+        <a class="btn" data-plano="ouro" href="#ingressos">Garantir ingresso Ouro</a>
+      </article>
+    </div>
+    <p class="aviso rv">Compra online com cancelamento em até 7 dias, conforme o Código de Defesa do Consumidor.</p>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section class="local">
+  <div class="wrap local-grid">
+    <div>
+      <p class="eyebrow rv">Data e local</p>
+      <h2 class="sec-titulo rv">Uma segunda-feira <em>para se dedicar à clínica.</em></h2>
+      <p class="sub rv">A data foi pensada para quem costuma folgar nesse dia. O endereço completo e as orientações de chegada são enviados aos inscritos.</p>
+    </div>
+    <div class="info rv">
+      <div><span>Quando</span><b>22 de março de 2027</b></div>
+      <div><span>Horário</span><b>Credenciamento 17h · Início 18h</b></div>
+      <div><span>Onde</span><b>Barra da Tijuca, Rio de Janeiro</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <p class="eyebrow rv">Dúvidas</p>
+    <h2 class="sec-titulo rv">Perguntas <em>frequentes.</em></h2>
+    <div class="rv">
+      <details><summary>Para quem é o Altta Summit?</summary><p>Para profissionais da harmonização que querem estruturar posicionamento, aquisição e vendas na clínica e conviver com quem está num patamar acima do mercado.</p></details>
+      <details><summary>Comida e bebida estão incluídas?</summary><p>Sim, em todos os ingressos, ao longo da noite.</p></details>
+      <details><summary>Qual a diferença entre os planos?</summary><p>O Bronze dá acesso à noite e ao kit de boas-vindas. O Prata acrescenta lugar privilegiado, o Caderno de Posicionamento e Aquisição e o replay. O Ouro, limitado a 10 vagas, inclui tudo isso, com o caderno completo (com Vendas), kit premium, 2 meses de Attlas, consultoria estratégica e os bônus.</p></details>
+      <details><summary>Quando recebo os cadernos e o replay?</summary><p>Os cadernos em PDF são enviados em até 2 dias depois do evento. Os avisos sobre o replay chegam pelo WhatsApp do evento.</p></details>
+      <details><summary>Posso cancelar a compra?</summary><p>Sim, em até 7 dias após a compra online, conforme o Código de Defesa do Consumidor.</p></details>
+      <details><summary>O que é o Attlas?</summary><p>É o sistema completo da Altta para clínicas, com IA de pré-atendimento e recursos para anamnese e consulta. No plano Ouro, o acesso dura 2 meses.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <span class="marca rv" aria-hidden="true"></span>
+    <h2 class="sec-titulo rv">Esteja onde <em>está quem está por cima.</em></h2>
+    <p class="sub rv" style="margin-inline:auto;margin-bottom:34px">22 de março de 2027, Barra da Tijuca. As vagas do lote 1 são limitadas.</p>
+    <a class="btn cheio rv" href="#ingressos">Garantir meu ingresso</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Altta Summit · 22.03.2027 · Barra da Tijuca</div></footer>
+
+<script>
+/* ===== CONFIGURAÇÃO DO TIME =====
+   Cole aqui o link de checkout de cada plano. Enquanto vazio, o botão leva à seção de ingressos. */
+var CHECKOUT = { bronze: "", prata: "", ouro: "" };
+
+document.querySelectorAll("[data-plano]").forEach(function(a){
+  var url = CHECKOUT[a.dataset.plano];
+  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+});
+
+var nav = document.getElementById("nav");
+function onScroll(){ nav.classList.toggle("on", window.scrollY > 24); }
+onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
+
+var els = document.querySelectorAll(".rv");
+if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold: .12, rootMargin: "0px 0px -6% 0px"});
+  els.forEach(function(el, i){ el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
+} else { els.forEach(function(el){ el.classList.add("in"); }); }
+</script>
+</body>
+</html>
