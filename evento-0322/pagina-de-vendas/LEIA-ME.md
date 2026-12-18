@@ -8,9 +8,9 @@ Arquivo único: `index.html` (HTML, CSS e JavaScript juntos, sem dependências, 
 2. **Textos e valores** estão no próprio HTML. Os planos seguem a seção 6 de `planos-e-ingressos.md`.
 3. **Paleta:** verde floresta `#10241C`, creme `#F2ECDD` e dourado `#C9A961`. A marca das montanhas está embutida no arquivo.
 
-## O que a página já tem (v3)
+## O que a página já tem (v4)
 
-Abertura em tela cheia com o render do auditório ao fundo, o **Dr. Bruno Velasco** como palestrante convidado, a promessa, o botão dourado e a faixa de números (**+R$ 10 milhões em vendas na HOF em 2026**, 120 lugares, 4 horas, data, 100% presencial); faixa de urgência do lote 1; **carrossel de resultados** (7 fotos de clientes com a placa de faturamento), a dor ("Você reconhece essa rotina?"), a tese, para quem é e para quem não é, a programação, o que a pessoa leva, os três planos (Prata como "Recomendado"), data e local, perguntas frequentes e fechamento. Alterna seções escuras e claras e tem botão fixo de compra no celular. Funciona no computador e no celular.
+Abertura em tela cheia com o render do auditório ao fundo, a promessa, o botão dourado e a faixa de números (**+R$ 10 milhões em vendas na HOF em 2026**, 120 lugares, 4 horas, data, 100% presencial); faixa de urgência do lote 1; **carrossel de resultados** (7 fotos de clientes com a placa de faturamento); "Você reconhece essa rotina?"; **a tese em pirâmide** (posicionamento, aquisição e vendas); **"Por que o Altta Summit" em 6 cartões** numerados; **"Para quem é / não é" em cartões**, com chamada para o ingresso; a programação com o cartão do Dr. Bruno Velasco (palestrante convidado); os três planos (Prata como "Recomendado"); data e local; perguntas frequentes e fechamento. Alterna seções escuras e claras e tem botão fixo de compra no celular. Funciona no computador e no celular. O Dr. Bruno aparece só na programação, não na abertura.
 
 As fotos estão embutidas no `index.html` e também salvas em `../assets/resultados/` para o time reaproveitar.
 
