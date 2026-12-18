@@ -14,7 +14,7 @@
 | **Material do evento** | | ✓ | ✓ (todos os materiais) |
 | **Replay do evento** | | ✓ | ✓ |
 | **Lugar na frente** | | ✓ | ✓ |
-| **2 meses de acesso ao Attlas** | | | ✓ |
+| **2 meses de acesso ao Attlas** (sistema completo da Altta para clínicas) | | | ✓ |
 | **1 consultoria estratégica** | | | ✓ |
 | **Condição especial na mentoria do Dr. Bruno Velasco** | | | ✓ |
 | **Vídeo e foto da participante no evento (bônus)** | | | ✓ |
@@ -30,7 +30,7 @@ Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: 
 
 ### Texto provisório do Ouro (para a página)
 
-> **Ouro · 10 vagas.** Kit premium de boas-vindas, material do evento, lugar na frente e mais: 2 meses de acesso ao Attlas, 1 consultoria estratégica com a Altta, acesso a todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto sua no evento e um voucher de 35% para entrar na Altta.
+> **Ouro · 10 vagas.** Kit premium de boas-vindas, material do evento, lugar na frente e mais: 2 meses de acesso ao Attlas, o sistema completo da Altta para clínicas, 1 consultoria estratégica com a Altta, acesso a todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto sua no evento e um voucher de 35% para entrar na Altta.
 
 Sem promessa de resultado, e só com os itens confirmados.
 
@@ -38,7 +38,7 @@ Sem promessa de resultado, e só com os itens confirmados.
 
 | Item | O que falta definir | Atenção |
 |---|---|---|
-| **Acesso ao Attlas (2 meses)** | O que é, o que a pessoa consegue fazer, quando começa, limite de uso, o que acontece depois dos 2 meses | Confirmar a grafia do nome (você escreveu "attlas"). São 10 contas, com custo e suporte |
+| **Acesso ao Attlas (2 meses)** | O **Attlas é o sistema completo da Altta para clínicas**, com IA de pré-atendimento e a tecnologia para anamnese, consulta e o resto da rotina. Falta definir: quais módulos entram nos 2 meses, quando a conta é ativada (por exemplo em até 7 dias depois do evento), limite de uso, quem faz a configuração inicial e o que acontece depois dos 2 meses | São 10 contas, com custo e suporte. Anamnese e consulta envolvem **dados de saúde de pacientes**: precisam de termo de uso e de tratamento de dados (LGPD) e de uma regra para exportar ou apagar os dados ao fim dos 2 meses |
 | **Consultoria estratégica** | Duração (por exemplo 60 min), formato (videochamada), quem atende, prazo para agendar (por exemplo até 30 dias depois) | 10 sessões saem da agenda do time. Se é a mesma coisa que o "diagnóstico individual" do plano antigo |
 | **Todos os materiais do evento** | O que entra (gravação, slides, workbook), por quanto tempo e para quem | **Precisa de autorização por escrito** do Dr. Bruno, do Dr. Derek e dos embaixadores para distribuir a gravação e os slides |
 | **Condição na mentoria do Dr. Bruno** | O desconto ou condição, a validade e quem concede | Os termos são do Dr. Bruno e ficam **fora deste chat**. Precisa estar acordado por escrito antes de aparecer na página |
@@ -77,7 +77,7 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 
 ## 5. Perguntas para fechar
 
-1. **Attlas:** qual é o nome certo e o que ele entrega?
+1. **Attlas:** quais módulos entram nos 2 meses, quando a conta é ativada e quem configura?
 2. **Material do evento (Prata) e todos os materiais (Ouro):** qual é a diferença? Por exemplo, Prata com slides e workbook, e Ouro com a gravação completa também.
 3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (a verba de brindes previa cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
 4. **Consultoria:** duração, formato e prazo.
