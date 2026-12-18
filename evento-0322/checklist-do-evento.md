@@ -164,3 +164,5 @@
 ☐ **P2 · Link único por embaixador** na plataforma de ingressos.
 ☐ **P2 · Definir o prêmio do 2º lugar** (faixa de valor) e do 3º (produto Altta).
 ☐ **P2 · Orçar o custo da campanha** (cerca de R$ 5,5 a 6 mil de prêmios, ainda não está nas verbas).
+
+☐ **P2 · Caderno de Aplicação** (impresso no Ouro, PDF no Prata): definir quem recebe, o nome, quem escreve e cotar a impressão. Ver `material-de-aplicacao.md`.
