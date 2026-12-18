@@ -124,16 +124,16 @@ A identidade completa está em `identidade.md`.
 
 ### 6.1 Ingressos (3 planos)
 
-| | **Plano 1 · Base** | **Plano 2 · Ascensão** | **Plano 3 · Topo** |
+| | **Plano 1 · Bronze** | **Plano 2 · Prata** | **Plano 3 · Ouro** |
 |---|---|---|---|
 | Vagas pagas | 50 | 25 | 10 |
 | Lote 1 | R$ 497 | R$ 897 | |
 | Lote 2 | R$ 597 | R$ 997 | |
 | Lote 3 | R$ 697 | R$ 1.097 | |
 | Preço único | | | R$ 1.997 |
-| Entrega | Acesso, comida e bebida, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + mesa reservada, **diagnóstico individual**, acompanhamento. **O que a Altta entrega: A DEFINIR** |
+| Entrega | Acesso, comida e bebida, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + 2 meses de acesso ao Attlas, 1 consultoria estratégica, todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto no evento (bônus) e voucher de 35% para entrar na Altta. Detalhes em `planos-e-ingressos.md` |
 
-**Meta do Plano 3 (Topo): no mínimo 6 vendidos até 28/02**, por convite personalizado aos clientes e contatos de maior faturamento.
+**Meta do Plano 3 (Ouro): no mínimo 6 vendidos até 28/02**, por convite personalizado aos clientes e contatos de maior faturamento.
 
 Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 7.
 

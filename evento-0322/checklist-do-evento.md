@@ -56,7 +56,8 @@
 ## 4. Ingressos, página e cadastro
 
 ☐ **P1 · Plataforma de ingresso** e **taxa real** (hoje estimada em 7%).
-☐ **P1 · O que a Altta entrega no Ouro.** Sem isso, não dá para vender os 6 ou mais.
+☐ **P1 · Detalhar o Ouro.** Os itens estão definidos (Attlas, consultoria, materiais, condição na mentoria, vídeo e foto, voucher de 35%). Falta o escopo de cada um, o custo de entrega e a regra do voucher. Ver `planos-e-ingressos.md`.
+☐ **P1 · Confirmar o Bronze e o Prata** e a grafia de "Attlas".
 ☐ **P1 · Preço do lote 1.** Manter R$ 497 ou testar R$ 397.
 ☐ **P1 · Política de reembolso e cancelamento.**
 ☐ **P1 · Cadastro do ingresso.** Nome, WhatsApp, Instagram, especialidade, **faixa de faturamento**, **consentimento de contato por parceiros (LGPD)**, termo de imagem e restrição alimentar.
