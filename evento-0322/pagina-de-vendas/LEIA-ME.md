@@ -8,15 +8,17 @@ Arquivo único: `index.html` (HTML, CSS e JavaScript juntos, sem dependências, 
 2. **Textos e valores** estão no próprio HTML. Os planos seguem a seção 6 de `planos-e-ingressos.md`.
 3. **Paleta:** verde floresta `#10241C`, creme `#F2ECDD` e dourado `#C9A961`. A marca das montanhas está embutida no arquivo.
 
-## O que a página já tem (v4)
+## O que a página já tem (v5)
 
-Abertura em tela cheia com o render do auditório ao fundo, a promessa, o botão dourado e a faixa de números (**+R$ 10 milhões em vendas na HOF em 2026**, 120 lugares, 4 horas, data, 100% presencial); faixa de urgência do lote 1; **carrossel de resultados** (7 fotos de clientes com a placa de faturamento); "Você reconhece essa rotina?"; **a tese em pirâmide** (posicionamento, aquisição e vendas); **"Por que o Altta Summit" em 6 cartões** numerados; **"Para quem é / não é" em cartões**, com chamada para o ingresso; a programação com o cartão do Dr. Bruno Velasco (palestrante convidado); os três planos (Prata como "Recomendado"); data e local; perguntas frequentes e fechamento. Alterna seções escuras e claras e tem botão fixo de compra no celular. Funciona no computador e no celular. O Dr. Bruno aparece só na programação, não na abertura.
+Abertura em tela cheia com o render do auditório ao fundo, a promessa, o botão dourado e a faixa de números (**+R$ 10 milhões em vendas na HOF em 2026**, 120 lugares, 4 horas, data, 100% presencial); faixa de urgência do lote 1; **mosaico de resultados** (7 fotos pequenas de clientes com a placa de faturamento); "Você reconhece essa rotina?"; **a tese em pirâmide**; **"Por que o Altta Summit" em 6 cartões**; **seção do palestrante oficial (Dr. Bruno Velasco)**, com arco e foto recortada; **programação** em fundo claro, com a lista de horários ao lado; **"Para quem é / não é" em cartões**; os três planos (Prata como "Recomendado"); data e local; perguntas frequentes e fechamento. Alterna seções escuras e claras e tem botão fixo de compra no celular.
+
+**As fontes (Cormorant Garamond e Jost) estão embutidas no arquivo**, então a página aparece igual mesmo sem internet ou com bloqueio do Google Fonts.
 
 As fotos estão embutidas no `index.html` e também salvas em `../assets/resultados/` para o time reaproveitar.
 
 ## O que ainda falta (não inventei)
 
-- **Autorização do Dr. Bruno Velasco** para usar a foto dele na abertura e na programação (arquivos em `../assets/bruno-velasco-recorte.png` e `bruno-velasco-retrato.jpg`).
+- **Texto do palestrante:** a seção do Dr. Bruno Velasco traz um texto neutro (comentário `BIO` no HTML). Troque pela bio aprovada por ele. **Autorização do Dr. Bruno Velasco** para usar a foto e o nome dele na seção do palestrante (arquivos em `../assets/bruno-velasco-recorte.png` e `bruno-velasco-retrato.jpg`).
 - **O fundo da abertura é um render**, e as telas dele mostram "Evento Altta 2027" (desfocadas na página). Troque por foto real do evento quando existir.
 - **Autorização de uso de imagem** das pessoas que aparecem nas 7 fotos (em duas aparece o nome de uma clínica). As legendas trazem só o marco de faturamento, sem nomes.
 - **Comprovação do número de R$ 10 milhões** (planilha ou relatório), e a confirmação de que são vendas que os clientes da Altta geraram na HOF em 2026.
