@@ -23,7 +23,7 @@ O Ouro inclui os três temas. O Prata inclui os dois primeiros.
 
 - **Valor percebido:** o Prata e o Ouro ganham um item concreto que o Bronze não tem, e o Ouro um módulo a mais.
 - **Aplicação:** quem preenche e segue o plano de 30 dias aplica mais do que quem só assiste.
-- **Ponte para a Altta:** o autodiagnóstico é a porta de entrada para as consultorias do Ouro e para as conversas de fechamento.
+- **Ponte para a Altta:** o autodiagnóstico é a porta de entrada para as conversas de fechamento com a Altta.
 
 ## 3. Estrutura
 
@@ -33,9 +33,9 @@ O Ouro inclui os três temas. O Prata inclui os dois primeiros.
 | **Posicionamento** | ✓ | ✓ | Tese do evento (abertura do Arthur), autodiagnóstico de posicionamento (para quem, promessa, diferenciais, provas) e exercícios |
 | **Aquisição** | ✓ | ✓ | Canais de atração, indicação, conteúdo e parcerias, o que os embaixadores contam no talk, checklist e modelos de mensagem |
 | **Vendas** | | ✓ | Palestra do João: roteiro de atendimento, quebra de objeções, follow-up e fluxo comercial da clínica |
-| **Autodiagnóstico da clínica** | ✓ | ✓ | Faturamento, origem dos pacientes, conversão, retorno e gargalos. No Ouro, alimenta a consultoria de 60 minutos |
+| **Autodiagnóstico da clínica** | ✓ | ✓ | Faturamento, origem dos pacientes, conversão, retorno e gargalos. |
 | **Plano de 30 dias** | ✓ (2 temas) | ✓ (3 temas) | Quatro semanas de ações curtas, com checklist |
-| **Próximos passos com a Altta** | ✓ | ✓ | QR para agendar conversa. No Ouro, o voucher de 35% e como agendar a consultoria |
+| **Próximos passos com a Altta** | ✓ | ✓ | QR para agendar conversa. No Ouro, o voucher de 35% |
 
 Cada módulo tem uma página de anotações das falas ligadas a ele ("o que vou aplicar").
 
@@ -50,7 +50,7 @@ Cada módulo tem uma página de anotações das falas ligadas a ele ("o que vou 
 1. **Conteúdo do Dr. Bruno e dos embaixadores:** só entra com autorização por escrito. O termo do Dr. Bruno é combinado por ele, fora deste chat.
 2. **Sem promessa de resultado.** Os planos e os modelos são ferramentas de apoio, não garantia de faturamento.
 3. **Área da saúde:** a advogada deve revisar os modelos de comunicação e de atendimento antes de entrarem no caderno.
-4. **Dados do autodiagnóstico:** se forem coletados digitalmente (para a consultoria), precisam de consentimento (LGPD).
+4. **Dados do autodiagnóstico:** se forem coletados digitalmente (para as conversas com a Altta), precisam de consentimento (LGPD).
 5. **A palestra de vendas do João é para toda a sala.** Só o caderno escrito do módulo de Vendas é exclusivo do Ouro, e isso deve estar claro na página para ninguém achar que a fala foi reservada.
 
 ## 6. Cronograma sugerido
@@ -70,5 +70,5 @@ Como não tem impressão, o prazo é mais folgado e o custo é só de design.
 1. **Quem escreve:** sugiro o Arthur em Posicionamento e Aquisição e o João em Vendas.
 2. **O Bronze fica sem caderno**, como na tabela, ou recebe um resumo?
 3. **Entrega por link depois do evento** ou também QR no evento.
-4. **O autodiagnóstico** é só no PDF ou também em formulário digital (necessário para a consultoria do Ouro).
+4. **O autodiagnóstico** é só no PDF ou também em formulário digital (útil para as conversas de fechamento).
 5. **Quem faz o design** e quando.

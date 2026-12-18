@@ -1,6 +1,6 @@
 # Altta Summit — Planos e ingressos
 
-> Versão 1 · 18/12/2026 · venda abre em 11/01
+> Versão 2 · 18/12/2026 · venda abre em 11/01
 > **Bronze, Prata e Ouro** definidos pelo Arthur em 18/12. O que está como "a definir" bloqueia a página de vendas.
 
 ## 1. Os três planos
@@ -14,8 +14,6 @@
 | **Caderno de aplicação (PDF)** | | ✓ Posicionamento e Aquisição | ✓ Posicionamento, Aquisição e Vendas |
 | **Replay do evento** | | ✓ | ✓ |
 | **Lugar na frente** | | ✓ | ✓ |
-| **2 meses de acesso ao Attlas** (sistema completo da Altta para clínicas) | | | ✓ |
-| **1 consultoria estratégica** | | | ✓ |
 | **Condição especial na mentoria do Dr. Bruno Velasco** | | | ✓ |
 | **Cobertura de foto e vídeo do evento com a participante (bônus)** | | | ✓ |
 | **Voucher de 35% para entrar na Altta** | | | ✓ |
@@ -30,7 +28,7 @@ Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: 
 
 ### Texto provisório do Ouro (para a página)
 
-> **Ouro · 10 vagas.** Kit premium de boas-vindas, Caderno de Posicionamento, Aquisição e Vendas, lugar na frente e mais: 2 meses de acesso ao Attlas, o sistema completo da Altta para clínicas, 1 consultoria estratégica com a Altta, condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo sua no evento e um voucher de 35% para qualquer produto da Altta.
+> **Ouro · 10 vagas.** Kit premium de boas-vindas, Caderno de Posicionamento, Aquisição e Vendas, lugar na frente e mais: condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo sua no evento e um voucher de 35% para qualquer produto da Altta.
 
 Sem promessa de resultado, e só com os itens confirmados.
 
@@ -38,8 +36,6 @@ Sem promessa de resultado, e só com os itens confirmados.
 
 | Item | O que falta definir | Atenção |
 |---|---|---|
-| **Acesso ao Attlas (2 meses)** | O **Attlas é o sistema completo da Altta para clínicas**, com IA de pré-atendimento e a tecnologia para anamnese, consulta e o resto da rotina. Falta definir: quais módulos entram nos 2 meses, quando a conta é ativada (por exemplo em até 7 dias depois do evento), limite de uso, quem faz a configuração inicial e o que acontece depois dos 2 meses | São 10 contas, com custo e suporte. Anamnese e consulta envolvem **dados de saúde de pacientes**: precisam de termo de uso e de tratamento de dados (LGPD) e de uma regra para exportar ou apagar os dados ao fim dos 2 meses |
-| **Consultoria estratégica** | **Definido:** 60 minutos, por videochamada, a agendar **em até 15 dias depois do evento**, **com o Arthur e o João**, com a análise do negócio de ponta a ponta, o levantamento dos gaps que podem melhorar e do que a Altta pode fazer para ajudar, e **um resumo curto por escrito** no fim | 10 sessões divididas entre os dois (cerca de 5 cada), mais a preparação e o resumo de cada uma. Nos mesmos dias eles fazem as calls de fechamento (48 horas depois do evento), então vale reservar horários separados. A pessoa responde um questionário antes. **Sem prometer resultado** |
 | **Todos os materiais do evento** | O que entra (gravação, slides, workbook), por quanto tempo e para quem | **Precisa de autorização por escrito** do Dr. Bruno, do Dr. Derek e dos embaixadores para distribuir a gravação e os slides |
 | **Condição na mentoria do Dr. Bruno** | O desconto ou condição, a validade e quem concede | Os termos são do Dr. Bruno e ficam **fora deste chat**. Precisa estar acordado por escrito antes de aparecer na página |
 | **Cobertura de foto e vídeo (bônus)** | **Escopo definido:** é a cobertura do evento. A equipe da Altta registra as participantes do Ouro em foto e vídeo ao longo da noite. Falta definir: o que cada uma recebe (por exemplo fotos e um vídeo curto com ela), o prazo de entrega e os momentos de captação (credenciamento, cenário de fotos, palestras) | Com uma equipe só, a verba de R$ 1 mil precisa cobrir a cobertura geral e essas 10 participantes. Combinar uma lista de momentos para ninguém ficar de fora. Termo de imagem assinado |
@@ -59,8 +55,6 @@ Para saber se o preço fecha, preencher:
 
 | Item | Valor de mercado (para ancorar) | Custo para entregar |
 |---|---|---|
-| 2 meses de Attlas | R$ ___ | R$ ___ por conta |
-| 1 consultoria estratégica (60 min, com resumo) | R$ ___ | 1 hora do Arthur ou do João, mais preparação e resumo |
 | Cobertura de foto e vídeo com a participante | R$ ___ | R$ ___ por pessoa |
 | Materiais do evento | | |
 | Condição na mentoria do Dr. Bruno | | quem arca: ___ |
@@ -77,12 +71,11 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 
 ## 5. Perguntas para fechar
 
-1. **Attlas:** quais módulos entram nos 2 meses, quando a conta é ativada e quem configura?
-2. ~~Material do evento (Prata) e todos os materiais (Ouro)~~ **Definido:** Prata recebe o Caderno de Posicionamento e Aquisição, e o Ouro o Caderno de Posicionamento, Aquisição e Vendas. Detalhes em `material-de-aplicacao.md`.
-3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
-4. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
-5. **Mesa com o palestrante:** entra no Prata?
-6. **Replay:** por quantos dias fica disponível e onde será hospedado?
+1. ~~Material do evento (Prata) e todos os materiais (Ouro)~~ **Definido:** Prata recebe o Caderno de Posicionamento e Aquisição, e o Ouro o Caderno de Posicionamento, Aquisição e Vendas. Detalhes em `material-de-aplicacao.md`.
+2. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
+3. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
+4. **Mesa com o palestrante:** entra no Prata?
+5. **Replay:** por quantos dias fica disponível e onde será hospedado?
 
 ## 6. O que o replay exige
 
@@ -92,20 +85,7 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 - **Onde hospedar** e como liberar o acesso só para o Prata e o Ouro (link privado ou plataforma de cursos).
 - **Prazo de acesso** (por exemplo 30 dias, ou sem prazo) e **quando é entregue** (por exemplo em até 7 dias depois do evento).
 
-## 7. Modelo do resumo da consultoria (proposta)
-
-Um documento curto, de uma página, enviado em até 2 dias depois da sessão:
-
-1. **O negócio em uma frase**, como o Arthur ou o João entenderam.
-2. **Os 3 gaps principais** que apareceram na análise.
-3. **O que pode melhorar primeiro** (até 3 ações).
-4. **Como a Altta pode ajudar**, ligado aos produtos e ao voucher de 35%.
-5. **Próximo passo** sugerido.
-
-Sem promessa de resultado e sem números inventados. Usar só o que a pessoa informou no questionário e na conversa. Como o resumo trata de dados do negócio da pessoa, combinar com ela que o conteúdo é confidencial.
-
-
-## 6. Cartões de entregáveis (texto para a página)
+## 7. Cartões de entregáveis (texto para a página)
 
 > Versão de 18/12/2026. Formato: título curto em maiúsculas e uma linha de explicação. Cada plano repete a lista completa. Preços do lote 1.
 
@@ -126,8 +106,6 @@ Sem promessa de resultado e sem números inventados. Usar só o que a pessoa inf
 - **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
 - **CADERNO DE POSICIONAMENTO, AQUISIÇÃO E VENDAS** · Material em PDF com exercícios, modelos de atendimento e um plano de 30 dias para aplicar na sua clínica.
 - **REPLAY** · Acesso à gravação do evento depois da noite.
-- **ATTLAS POR 2 MESES** · Acesso ao sistema completo da Altta para clínicas, com IA de pré-atendimento e recursos para anamnese e consulta.
-- **CONSULTORIA ESTRATÉGICA** · 60 minutos por videochamada com o Arthur e o João, com análise do seu negócio de ponta a ponta e resumo por escrito.
 
 **Bônus exclusivos do Ouro**
 - **VOUCHER ALTTA 35%** · Desconto para qualquer produto da Altta.
@@ -138,3 +116,6 @@ Sem promessa de resultado e sem números inventados. Usar só o que a pessoa inf
 - Use "Recomendado" (e não "O mais escolhido") até haver dado de venda.
 - Só mostre preço "de" se esse preço já foi praticado de verdade.
 - O prazo do replay e o conteúdo do kit premium ainda estão em definição.
+
+### Nota sobre o Ouro (18/12)
+O **Attlas por 2 meses** e a **consultoria estratégica** saíram do Ouro, porque fazem parte do pitch da Altta no evento e ficariam incongruentes como bônus do ingresso. O Ouro fica com kit premium, Caderno completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno.

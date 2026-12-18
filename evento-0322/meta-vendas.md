@@ -99,7 +99,7 @@ Ritmo médio: cerca de 10 ingressos por semana no lote 1, 8 a 9 no lote 2 e 4 no
 
 ## Pendências
 
-1. **Detalhar o Ouro** (itens e escopos definidos em 18/12; falta o custo de entrega e os módulos do Attlas). O voucher de 35%, válido para qualquer produto, reduz o ticket dos Ouro que fecharem de R$ 6.000 para R$ 3.900. Ver `planos-e-ingressos.md`.
+1. **Detalhar o Ouro** (itens e escopos definidos em 18/12; falta o custo de entrega). O voucher de 35%, válido para qualquer produto, reduz o ticket dos Ouro que fecharem de R$ 6.000 para R$ 3.900. Ver `planos-e-ingressos.md`.
 2. **Tamanho da base**, para dimensionar o tráfego pago (não incluído).
 3. **Taxa real** da plataforma de ingresso.
 4. **O que os R$ 20 mil cobrem** (espaço, comida e bebida, som, decoração, equipe).
