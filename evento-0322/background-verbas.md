@@ -21,13 +21,13 @@ Usando a verba recomendada (R$ 1.000 + R$ 4.000 de tráfego + R$ 4.500 de brinde
 
 | | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Resultado dos ingressos antes das verbas novas | R$ 15.572 | R$ 35.594 | R$ 46.630 |
+| Resultado dos ingressos antes das verbas novas | R$ 13.340 | R$ 31.688 | R$ 41.980 |
 | (–) Filmagem, tráfego e brindes | R$ 9.500 | R$ 9.500 | R$ 9.500 |
-| **Resultado dos ingressos** | **R$ 6.072** | **R$ 26.094** | **R$ 37.130** |
+| **Resultado dos ingressos** | **R$ 3.840** | **R$ 22.188** | **R$ 32.480** |
 
-**Ponto de equilíbrio dos ingressos:** cerca de **42 ingressos pagos** (de 39, com as verbas mínimas, a 46, com as máximas). Antes das novas verbas era 29.
+**Ponto de equilíbrio dos ingressos:** cerca de **45 ingressos pagos** (de 42, com as verbas mínimas, a 49, com as máximas). Antes das novas verbas era 30.
 
-Os contratos (25 a 30, ticket médio de R$ 6 mil) continuam sendo o centro do retorno: o conjunto de verbas novas custa menos de 2% do faturamento projetado de R$ 188 mil a R$ 252 mil.
+Os contratos (25 a 30, ticket médio de R$ 6 mil) continuam sendo o centro do retorno: o conjunto de verbas novas custa menos de 2% do faturamento projetado de R$ 186 mil a R$ 247 mil.
 
 ## 3. Filmagem e foto (R$ 1.000)
 

@@ -8,23 +8,23 @@
 | | **Piso** | **Alvo** | **Arrojada** |
 |---|---|---|---|
 | **Ingressos Bronze** (R$ 397 / 597 / 697) | 32 | 45 | 50 |
-| **Ingressos Prata** (R$ 897 / 997 / 1.097) | 12 | 21 | 25 |
+| **Ingressos Prata** (R$ 697 / 797 / 897) | 12 | 21 | 25 |
 | **Ingressos Ouro** (R$ 1.997) | **6** | **8** | **10** |
 | **Total de ingressos pagos** | 50 | 74 | 85 |
-| **Valor total dos ingressos** | **R$ 38.250** | **R$ 59.778** | **R$ 71.645** |
+| **Valor total dos ingressos** | **R$ 35.850** | **R$ 55.578** | **R$ 66.645** |
 | **Novos contratos** | 25 | 28 | 30 |
 | Ticket médio | R$ 6.000 | R$ 6.000 | R$ 6.000 |
 | **Valor dos contratos** | **R$ 150.000** | **R$ 168.000** | **R$ 180.000** |
-| **Faturamento total projetado** | **R$ 188.250** | **R$ 227.778** | **R$ 251.645** |
+| **Faturamento total projetado** | **R$ 185.850** | **R$ 223.578** | **R$ 246.645** |
 
-**Meta:** no mínimo **25 a 30 novos contratos** a R$ 6 mil de ticket médio, mais os ingressos, somando **R$ 188 mil a R$ 252 mil** de faturamento (cerca de R$ 228 mil no Alvo). Mínimo de **6 ingressos Ouro** em qualquer cenário.
+**Meta:** no mínimo **25 a 30 novos contratos** a R$ 6 mil de ticket médio, mais os ingressos, somando **R$ 186 mil a R$ 247 mil** de faturamento (cerca de R$ 224 mil no Alvo). Mínimo de **6 ingressos Ouro** em qualquer cenário.
 
 ## Detalhe dos ingressos por lote
 
 | Tipo | Lote 1 (11/01 a 31/01) | Lote 2 (01/02 a 28/02) | Lote 3 (01/03 a 18/03) |
 |---|---|---|---|
 | Bronze | R$ 397 | R$ 597 | R$ 697 |
-| Prata | R$ 897 | R$ 997 | R$ 1.097 |
+| Prata | R$ 697 | R$ 797 | R$ 897 |
 | Ouro | R$ 1.997 (preço único, 10 vagas) | | |
 
 Mix por lote nos cenários (Bronze L1/L2/L3 · Prata L1/L2/L3):
@@ -39,13 +39,13 @@ Mix por lote nos cenários (Bronze L1/L2/L3 · Prata L1/L2/L3):
 
 | | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Ingressos (valor) | R$ 38.250 | R$ 59.778 | R$ 71.645 |
+| Ingressos (valor) | R$ 35.850 | R$ 55.578 | R$ 66.645 |
 | (–) Infra fixa (com comida e bebida) | R$ 20.000 | R$ 20.000 | R$ 20.000 |
-| (–) Taxas de plataforma e cartão (7%) | R$ 2.678 | R$ 4.184 | R$ 5.015 |
-| **Resultado dos ingressos** | **R$ 15.572** | **R$ 35.594** | **R$ 46.630** |
+| (–) Taxas de plataforma e cartão (7%) | R$ 2.510 | R$ 3.890 | R$ 4.665 |
+| **Resultado dos ingressos** | **R$ 13.340** | **R$ 31.688** | **R$ 41.980** |
 | Contratos em caixa (≈ 67% do valor, referência do jantar) | ≈ R$ 100 mil | ≈ R$ 113 mil | ≈ R$ 121 mil |
 
-Ponto de equilíbrio dos ingressos: **29 ingressos pagos**, descontando só a infra e as taxas. Com a verba recomendada de filmagem, tráfego e brindes (R$ 9,5 mil), o resultado dos ingressos cai para **R$ 6,1 mil, R$ 26,1 mil e R$ 37,1 mil** e o equilíbrio sobe para cerca de **42 ingressos pagos** (ver `background-verbas.md`).
+Ponto de equilíbrio dos ingressos: **30 ingressos pagos**, descontando só a infra e as taxas. Com a verba recomendada de filmagem, tráfego e brindes (R$ 9,5 mil), o resultado dos ingressos cai para **R$ 3,8 mil, R$ 22,2 mil e R$ 32,5 mil** e o equilíbrio sobe para cerca de **45 ingressos pagos** (ver `background-verbas.md`).
 
 ## Atenção: a conversão exigida é alta
 
@@ -83,9 +83,9 @@ A 30% de conversão, o faturamento total (ingressos + contratos a R$ 6 mil) fica
 
 | Marco | Bronze | Prata | Ouro | Total acumulado | Receita acumulada |
 |---|---|---|---|---|---|
-| 31/01 | 20 | 8 | 2 | 30 | R$ 19.110 |
-| 28/02 | 40 | 18 | **6** | 64 | R$ 49.008 |
-| 18/03 | 45 | 21 | 8 | 74 | R$ 59.778 |
+| 31/01 | 20 | 8 | 2 | 30 | R$ 17.510 |
+| 28/02 | 40 | 18 | **6** | 64 | R$ 45.408 |
+| 18/03 | 45 | 21 | 8 | 74 | R$ 55.578 |
 
 Ritmo médio: cerca de 10 ingressos por semana no lote 1, 8 a 9 no lote 2 e 4 no lote 3.
 

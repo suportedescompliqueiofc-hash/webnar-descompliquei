@@ -8,7 +8,7 @@
 | | **Bronze** | **Prata** | **Ouro** |
 |---|---|---|---|
 | Vagas | 50 | 25 | 10 |
-| Preço | R$ 397 · 597 · 697 (3 lotes) | R$ 897 · 997 · 1.097 (3 lotes) | R$ 1.997 (preço único) |
+| Preço | R$ 397 · 597 · 697 (3 lotes) | R$ 697 · 797 · 897 (3 lotes) | R$ 1.997 (preço único) |
 | Acesso à noite (17h às 22h), comida e bebida | ✓ | ✓ | ✓ |
 | **Kit de boas-vindas** | ✓ | ✓ | **Kit premium** (caixa de presente, com item personalizado) |
 | **Material do evento** | | ✓ | ✓ (todos os materiais) |
