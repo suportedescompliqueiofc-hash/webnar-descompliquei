@@ -29,7 +29,7 @@
 | **Recebe** | Estande no credenciamento, logo, menção | Mesa pequena, logo, menção | Mesa pequena, logo, menção, item no kit | Mesa pequena, logo, menção, item no kit |
 | **Exclusividade** | Sua categoria | Jurídica | Contábil | Seguros |
 
-**Efeito no caixa:** duas cotas de apoio de R$ 3 a 5 mil somam R$ 6 a 10 mil, o que cobre a verba de filmagem e boa parte dos brindes e baixa o ponto de equilíbrio em 8 a 13 ingressos. Esse valor **não está nas contas** do plano de vendas.
+**Efeito no caixa:** duas cotas de apoio de R$ 3 a 5 mil somam R$ 6 a 10 mil, o que cobre a verba de filmagem e boa parte dos brindes e baixa o ponto de equilíbrio em 8 a 14 ingressos. Esse valor **não está nas contas** do plano de vendas.
 
 ## 4. Onde os parceiros aparecem no evento
 

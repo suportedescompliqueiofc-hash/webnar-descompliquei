@@ -76,25 +76,25 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 |---|---|---|---|
 | Ingressos pagos vendidos (Bronze + Prata + Ouro) | 50 | 74 | 85 |
 | **Ouro (Plano 3, Topo) vendidos** | **6 (mínimo)** | **8** | **10** |
-| Receita de ingressos | R$ 40,3 mil | R$ 61,8 mil | R$ 73,6 mil |
-| Custo (infra + taxas) | R$ 22,8 mil | R$ 24,3 mil | R$ 25,2 mil |
-| **Resultado dos ingressos** | **R$ 17,4 mil** | **R$ 37,5 mil** | **R$ 48,5 mil** |
+| Receita de ingressos | R$ 38,3 mil | R$ 59,8 mil | R$ 71,6 mil |
+| Custo (infra + taxas) | R$ 22,7 mil | R$ 24,2 mil | R$ 25,0 mil |
+| **Resultado dos ingressos** | **R$ 15,6 mil** | **R$ 35,6 mil** | **R$ 46,6 mil** |
 | Presentes no total, com a família (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
 | **Pessoas aptas a comprar** (pagantes presentes + cerca de 7 prospects gratuitos) | **cerca de 51** | **cerca de 72** | **cerca de 81** |
 | **Novos contratos da Altta** (meta: 25 a 30) | **25** | **28** | **30** |
 | Ticket médio dos contratos | R$ 6 mil | R$ 6 mil | R$ 6 mil |
 | **Valor contratado** | **R$ 150 mil** | **R$ 168 mil** | **R$ 180 mil** |
-| **Faturamento total projetado** (ingressos + contratos) | **R$ 190 mil** | **R$ 230 mil** | **R$ 254 mil** |
+| **Faturamento total projetado** (ingressos + contratos) | **R$ 188 mil** | **R$ 228 mil** | **R$ 252 mil** |
 | Conversão necessária sobre as pessoas aptas | cerca de 49% | cerca de 39% | cerca de 37% |
 | Em caixa dos contratos depois dos custos da empresa (≈ 67%) | cerca de R$ 100 mil | cerca de R$ 113 mil | cerca de R$ 121 mil |
 | Calls de diagnóstico (conversa de fechamento em metade dos casos) | cerca de 50 | cerca de 56 | cerca de 60 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
-**Ponto de equilíbrio dos ingressos:** 27 ingressos pagos, descontando só a infra e as taxas.
+**Ponto de equilíbrio dos ingressos:** 29 ingressos pagos, descontando só a infra e as taxas.
 
 **Atenção:** a conversão necessária (37% a 49% das pessoas aptas a comprar, já que só 10 a 12 gratuitos são prospects e o resto é família) é bem mais alta do que a hipótese anterior. A 30% de conversão, o Alvo rende cerca de 22 contratos (R$ 194 mil de faturamento total). Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
 
-**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 4,5 mil), na verba recomendada, o resultado dos ingressos cai para **R$ 7,9 mil (Piso), R$ 28,0 mil (Alvo) e R$ 39,0 mil (Arrojada)**, e o equilíbrio sobe para cerca de **40 ingressos pagos**. Ver seção 10 e `background-verbas.md`.
+**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 4,5 mil), na verba recomendada, o resultado dos ingressos cai para **R$ 6,1 mil (Piso), R$ 26,1 mil (Alvo) e R$ 37,1 mil (Arrojada)**, e o equilíbrio sobe para cerca de **42 ingressos pagos**. Ver seção 10 e `background-verbas.md`.
 
 **Metas de conteúdo:** ver o briefing de filmagem (seção 8).
 
@@ -127,7 +127,7 @@ A identidade completa está em `identidade.md`.
 | | **Plano 1 · Bronze** | **Plano 2 · Prata** | **Plano 3 · Ouro** |
 |---|---|---|---|
 | Vagas pagas | 50 | 25 | 10 |
-| Lote 1 | R$ 497 | R$ 897 | |
+| Lote 1 | R$ 397 | R$ 897 | |
 | Lote 2 | R$ 597 | R$ 997 | |
 | Lote 3 | R$ 697 | R$ 1.097 | |
 | Preço único | | | R$ 1.997 |
@@ -264,11 +264,11 @@ Detalhes e benchmark de brindes em `background-verbas.md`.
 | Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
 | **Total fora a taxa** | **R$ 27 a 32 mil** (recomendado R$ 29,5 mil) |
 
-Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 27 para cerca de **40 ingressos pagos**.
+Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 29 para cerca de **42 ingressos pagos**.
 
 **Cenografia do hall:** sem verba definida. Ver `hall-de-entrada.md` e `benchmark-first-class.md`.
 
-**Parcerias:** quatro parceiros (Renova, advogada, contabilidade e seguro). A Renova entra sem cobrança. Duas cotas de apoio de R$ 3 a 5 mil poderiam somar R$ 6 a 10 mil e baixar o equilíbrio em 8 a 13 ingressos, mas esse valor não está nas contas. Detalhes em `parcerias.md`.
+**Parcerias:** quatro parceiros (Renova, advogada, contabilidade e seguro). A Renova entra sem cobrança. Duas cotas de apoio de R$ 3 a 5 mil poderiam somar R$ 6 a 10 mil e baixar o equilíbrio em 8 a 14 ingressos, mas esse valor não está nas contas. Detalhes em `parcerias.md`.
 
 ---
 
@@ -291,7 +291,7 @@ Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 27 para ce
 
 | Risco | Como reduzir |
 |---|---|
-| Vender poucos ingressos a R$ 497 ou mais | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de cerca de 40 ingressos pagos (com as verbas de filmagem, tráfego e brindes) e o piso é de 50 |
+| Vender poucos ingressos (lote 1 a R$ 397, lotes seguintes mais caros) | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de cerca de 42 ingressos pagos (com as verbas de filmagem, tráfego e brindes) e o piso é de 50 |
 | Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
 | Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
 | Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |

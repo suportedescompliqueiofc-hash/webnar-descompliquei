@@ -8,7 +8,7 @@
 | | **Bronze** | **Prata** | **Ouro** |
 |---|---|---|---|
 | Vagas | 50 | 25 | 10 |
-| Preço | R$ 497 · 597 · 697 (3 lotes) | R$ 897 · 997 · 1.097 (3 lotes) | R$ 1.997 (preço único) |
+| Preço | R$ 397 · 597 · 697 (3 lotes) | R$ 897 · 997 · 1.097 (3 lotes) | R$ 1.997 (preço único) |
 | Acesso à noite (17h às 22h), comida e bebida | ✓ | ✓ | ✓ |
 | **Kit de boas-vindas** | ✓ | ✓ | **Kit premium** (caixa de presente, com item personalizado) |
 | **Material do evento** | | ✓ | ✓ (todos os materiais) |
@@ -81,9 +81,8 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 2. **Material do evento (Prata) e todos os materiais (Ouro):** qual é a diferença? Por exemplo, Prata com slides e workbook, e Ouro com a gravação completa também.
 3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
 4. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
-5. **Preço do lote 1:** R$ 497 ou R$ 397?
-6. **Mesa com o palestrante:** entra no Prata?
-7. **Replay:** por quantos dias fica disponível e onde será hospedado?
+5. **Mesa com o palestrante:** entra no Prata?
+6. **Replay:** por quantos dias fica disponível e onde será hospedado?
 
 ## 6. O que o replay exige
 
