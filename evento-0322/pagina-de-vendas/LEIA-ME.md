@@ -32,3 +32,10 @@ As fotos estão embutidas no `index.html` e também salvas em `../assets/resulta
 - **Pixel e métricas**, se vão usar.
 - **Revisão da advogada** da página: texto de cancelamento (7 dias), menção à mentoria do Dr. Bruno e uso de resultados e imagens (publicidade na área da saúde).
 - O texto diz "Lote 1, até 31/01": confirme as datas dos lotes. Só mantenha a faixa de urgência se for verdade.
+
+## v6 (18/12/2026)
+
+- **Cases com plaquinha:** no computador, as 7 fotos em grade de quadradinhos à esquerda (mais um quadrado dourado com "+R$ 10 mi na HOF em 2026") e o texto à direita. No celular, só 3 fotos: R$ 1 milhão e dois de R$ 500 mil.
+- **Tema Everest nos ingressos:** título "Rumo ao cume · 8.849 m", lotes tratados como "Campo 1" e o cume ao fundo. A seção final usa a mesma cena.
+- **Atenção:** `assets/everest-fundo.webp` é uma **ilustração gerada por código**, não uma foto. Para trocar por uma foto real (com licença), substitua o arquivo e ajuste a variável `--cume` no CSS.
+- Prévias novas: `previa-desktop-resultados.png`, `previa-desktop-ingressos.png`, `previa-celular-resultados.png`, `previa-celular-ingressos.png`.
