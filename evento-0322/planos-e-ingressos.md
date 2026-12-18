@@ -104,3 +104,37 @@ Um documento curto, de uma página, enviado em até 2 dias depois da sessão:
 
 Sem promessa de resultado e sem números inventados. Usar só o que a pessoa informou no questionário e na conversa. Como o resumo trata de dados do negócio da pessoa, combinar com ela que o conteúdo é confidencial.
 
+
+## 6. Cartões de entregáveis (texto para a página)
+
+> Versão de 18/12/2026. Formato: título curto em maiúsculas e uma linha de explicação. Cada plano repete a lista completa. Preços do lote 1.
+
+### BRONZE · lote 1 · R$ 397
+- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
+- **KIT DE BOAS-VINDAS BRONZE** · Itens preparados para acompanhar a sua noite no evento.
+
+### PRATA · lote 1 · R$ 697
+- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
+- **KIT DE BOAS-VINDAS PRATA** · Itens preparados para acompanhar a sua noite no evento.
+- **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
+- **CADERNO DE POSICIONAMENTO E AQUISIÇÃO** · Material em PDF com exercícios, modelos e um plano de 30 dias para aplicar na sua clínica.
+- **REPLAY** · Acesso à gravação do evento depois da noite.
+
+### OURO · R$ 1.997 · 10 vagas
+- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
+- **KIT PREMIUM OURO** · Itens preparados em caixa de presente, com um item personalizado.
+- **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
+- **CADERNO DE POSICIONAMENTO, AQUISIÇÃO E VENDAS** · Material em PDF com exercícios, modelos de atendimento e um plano de 30 dias para aplicar na sua clínica.
+- **REPLAY** · Acesso à gravação do evento depois da noite.
+- **ATTLAS POR 2 MESES** · Acesso ao sistema completo da Altta para clínicas, com IA de pré-atendimento e recursos para anamnese e consulta.
+- **CONSULTORIA ESTRATÉGICA** · 60 minutos por videochamada com o Arthur e o João, com análise do seu negócio de ponta a ponta e resumo por escrito.
+
+**Bônus exclusivos do Ouro**
+- **VOUCHER ALTTA 35%** · Desconto para qualquer produto da Altta.
+- **COBERTURA DE FOTO E VÍDEO** · A equipe da Altta registra você durante o evento.
+- **CONDIÇÃO ESPECIAL NA MENTORIA DO DR. BRUNO VELASCO** · Só entra com o acordo por escrito dele.
+
+### Observações para o time da página
+- Use "Recomendado" (e não "O mais escolhido") até haver dado de venda.
+- Só mostre preço "de" se esse preço já foi praticado de verdade.
+- O prazo do replay e o conteúdo do kit premium ainda estão em definição.
