@@ -39,3 +39,9 @@ As fotos estão embutidas no `index.html` e também salvas em `../assets/resulta
 - **Tema Everest nos ingressos:** título "Rumo ao cume · 8.849 m", lotes tratados como "Campo 1" e o cume ao fundo. A seção final usa a mesma cena.
 - **Foto do Everest:** `assets/everest-foto.webp` é a foto do cume ao pôr do sol enviada pelo Arthur, com leve ajuste de cor. **A licença e o crédito da foto precisam ser confirmados antes de publicar.** Para trocar, substitua o arquivo e a variável `--cume` no CSS.
 - Prévias novas: `previa-desktop-resultados.png`, `previa-desktop-ingressos.png`, `previa-celular-resultados.png`, `previa-celular-ingressos.png`.
+
+## v7 (18/12/2026)
+
+- **Celular, cases:** a terceira foto agora é a do quadro de R$ 500 mil com três pessoas (`assets/resultados/resultado-celular-500k.jpg`). Ela aparece só no celular; no computador a grade segue com as 7 fotos de antes.
+- **Dr. Bruno Velasco:** novo recorte, com os dois braços inteiros (`assets/bruno-velasco-recorte.png`). O recorte é automático. Se o time de design tiver um recorte profissional, é só trocar o arquivo.
+- **Nova seção "O que você vai aprender"** (`#aprender`), antes do palestrante: Marketing, Posicionamento, Vendas e "O Full Face Perfeito com Dr. Bruno Velasco". As descrições curtas foram escritas por nós e precisam de aprovação. A frase do Dr. Bruno deve ser confirmada com ele.
