@@ -111,6 +111,7 @@
 ☐ **P2 · Profissional contratado** dentro de R$ 1.000, com escopo claro (fotos, depoimentos e cortes curtos).
 ☐ **P2 · Fotógrafo no cenário de fotos e no credenciamento** nos primeiros 60 minutos.
 ☐ **P2 · Lista de depoimentos** (6 a 10 pessoas) e as perguntas.
+☐ **P1 · Replay (Prata e Ouro).** Captação completa das falas (a verba de R$ 1 mil não cobre), autorização por escrito de quem fala, onde hospedar, prazo de acesso e data de entrega.
 ☐ **P3 · Entrega das fotos** por WhatsApp ou QR code depois do evento.
 
 ## 10. Jurídico, fiscal e conformidade

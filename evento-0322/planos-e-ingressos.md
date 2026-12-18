@@ -12,6 +12,7 @@
 | Acesso à noite (17h às 22h), comida e bebida | ✓ | ✓ | ✓ |
 | **Kit de boas-vindas** | ✓ | ✓ | **Kit premium** (caixa de presente, com item personalizado) |
 | **Material do evento** | | ✓ | ✓ (todos os materiais) |
+| **Replay do evento** | | ✓ | ✓ |
 | **Lugar na frente** | | ✓ | ✓ |
 | **2 meses de acesso ao Attlas** | | | ✓ |
 | **1 consultoria estratégica** | | | ✓ |
@@ -19,9 +20,11 @@
 | **Vídeo e foto da participante no evento (bônus)** | | | ✓ |
 | **Voucher de 35% para entrar na Altta** | | | ✓ |
 
-Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, material do evento e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
+Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, material do evento, **replay** e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
 
-**Itens que eu havia sugerido antes e que ficam como opção para o Prata**, cada um com uma condição: *mesa com o palestrante* (depende da disponibilidade e da autorização do palestrante) e *replay* (depende da autorização de todos os que falam). Se quiser somar, é só dizer.
+**Replay entrou no Prata** (decisão do Arthur). Ele exige **autorização por escrito de todos os que falam** (Dr. Bruno, Dr. Derek, embaixadores, João e Arthur), uma captação de vídeo e áudio das falas e um lugar para hospedar. Ver a seção 6.
+
+**Opção ainda em aberto para o Prata:** *mesa com o palestrante*, que depende da disponibilidade e da autorização do palestrante.
 
 **A confirmar no Ouro, do plano anterior:** mesa reservada e entrada sem fila no cenário de fotos.
 
@@ -81,4 +84,14 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 5. **Vídeo e foto:** "dela" é da participante? Qual o escopo?
 6. **Voucher:** validade, programas e se soma com a condição de 48 horas.
 7. **Preço do lote 1:** R$ 497 ou R$ 397?
-8. **Mesa com o palestrante e replay:** entram no Prata?
+8. **Mesa com o palestrante:** entra no Prata?
+9. **Replay:** por quantos dias fica disponível e onde será hospedado?
+
+## 6. O que o replay exige
+
+- **Captação das falas.** São cerca de 3 horas de conteúdo (abertura, palestra do Dr. Bruno, talk, palestra do João e os pitches). A verba de foto e vídeo é de R$ 1 mil, pensada para fotos, depoimentos e cortes curtos. **Não cobre a gravação completa** com câmera, áudio limpo e edição básica. Precisa de um profissional dedicado ou de verba extra.
+- **Autorização por escrito** de cada pessoa que aparece, inclusive para a venda do replay.
+- **O que entra no replay:** decidir se o pitch do Dr. Bruno e o pitch da Altta ficam dentro ou são cortados.
+- **Onde hospedar** e como liberar o acesso só para o Prata e o Ouro (link privado ou plataforma de cursos).
+- **Prazo de acesso** (por exemplo 30 dias, ou sem prazo) e **quando é entregue** (por exemplo em até 7 dias depois do evento).
+
