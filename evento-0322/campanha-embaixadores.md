@@ -1,7 +1,7 @@
 # Altta Summit — Campanha dos embaixadores
 
-> Versão 1 · 18/12/2026 · rascunho para validar com você e revisar com a advogada
-> Viagem do 1º lugar: Beto Carrero World, com 2 acompanhantes. Os valores de custo abaixo são **hipóteses minhas, sem cotação**.
+> Versão 2 · 18/12/2026 · rascunho para validar com você e revisar com a advogada
+> Viagem do 1º lugar: Beto Carrero World, com 2 acompanhantes, custo estimado por você em **R$ 3,5 a 4 mil**. Os demais custos são **hipóteses minhas, sem cotação**.
 
 ## 1. Resumo
 
@@ -15,7 +15,7 @@
 
 | Lugar | Prêmio | Observação |
 |---|---|---|
-| **1º** | Viagem ao Beto Carrero World para o embaixador e 2 acompanhantes | Cotar passagem, hospedagem e ingressos do parque. Procurar permuta com agência, hotel ou companhia aérea |
+| **1º** | Viagem ao Beto Carrero World para o embaixador e 2 acompanhantes | Confirmar a cotação de passagem, hospedagem e ingressos do parque. Permuta com agência ou hotel ainda pode baixar o custo |
 | **2º** | Premiação surpresa | No regulamento, descrever uma **faixa de valor** (por exemplo, "até R$ 2.000"), e revelar o item no evento. Não escrever "surpresa" sem valor, porque o prêmio precisa ser identificável |
 | **3º** | Produto ou serviço da Altta | Sugestão: 3 meses de Attlas e uma consultoria de implementação. Custo baixo, porque é produto próprio |
 
@@ -51,14 +51,14 @@ Com 6 embaixadores (3 de alto potencial), e R$ 717 de valor médio por ingresso 
 
 | Item | Estimativa |
 |---|---|
-| Viagem ao Beto Carrero (3 pessoas) | R$ 10 a 15 mil |
+| Viagem ao Beto Carrero (3 pessoas), estimativa do Arthur | R$ 3,5 a 4 mil |
 | Prêmio do 2º lugar | até R$ 2 mil |
 | Prêmio do 3º lugar (produto Altta) | custo interno baixo |
 | Jantar de lançamento | R$ 1,5 a 2,5 mil |
 | Kits dos embaixadores (6) | R$ 1 a 1,8 mil |
-| **Total** | **cerca de R$ 15 a 22 mil** |
+| **Total** | **cerca de R$ 8 a 10,5 mil** |
 
-Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfego e brindes). Para a campanha se pagar só com ingressos, os embaixadores teriam que trazer cerca de **22 a 33 ingressos que não viriam sem eles**. O retorno maior vem dos contratos que esses doutores fecham com a Altta, mas essa conta ainda não foi feita. Duas formas de reduzir o custo: permuta da viagem e o piso de indicados do item 7 das regras.
+Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfego e brindes). Para a campanha se pagar só com ingressos, os embaixadores teriam que trazer cerca de **12 a 16 ingressos que não viriam sem eles**. Só a viagem (R$ 4 mil) se paga com cerca de 6 ingressos. O retorno maior vem dos contratos que esses doutores fecham com a Altta, mas essa conta ainda não foi feita. Com a viagem a R$ 3,5 a 4 mil, o piso de indicados do item 7 pode ser baixo (por exemplo, 6 a 8), porque é a partir daí que a viagem se paga.
 
 ## 6. Jantar de lançamento
 

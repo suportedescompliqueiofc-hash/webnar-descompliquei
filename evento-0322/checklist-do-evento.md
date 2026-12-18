@@ -158,9 +158,9 @@
 ## 13. Campanha dos embaixadores
 
 ☐ **P1 · Definir o regulamento** (piso de indicados, corte do ranking, desempate) e mandar para a advogada.
-☐ **P1 · Cotar a viagem ao Beto Carrero** (3 pessoas) e buscar permuta.
+☐ **P1 · Confirmar a cotação da viagem ao Beto Carrero** (3 pessoas, estimada em R$ 3,5 a 4 mil).
 ☐ **P1 · Escolher a data do jantar de lançamento** (semana de 04/01/2027) e confirmar os 5 a 6 embaixadores.
 ☐ **P2 · Kit do embaixador:** caixa, carta, cartão com link e QR, pulseira e textos prontos.
 ☐ **P2 · Link único por embaixador** na plataforma de ingressos.
 ☐ **P2 · Definir o prêmio do 2º lugar** (faixa de valor) e do 3º (produto Altta).
-☐ **P2 · Orçar o custo da campanha** (cerca de R$ 15 a 22 mil, ainda não está nas verbas).
+☐ **P2 · Orçar o custo da campanha** (cerca de R$ 8 a 10,5 mil, ainda não está nas verbas).
