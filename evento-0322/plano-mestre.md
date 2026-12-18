@@ -131,7 +131,7 @@ A identidade completa está em `identidade.md`.
 | Lote 2 | R$ 597 | R$ 997 | |
 | Lote 3 | R$ 697 | R$ 1.097 | |
 | Preço único | | | R$ 1.997 |
-| Entrega | Acesso, comida e bebida, kit | + lugar na frente, mesa com o palestrante, kit de ferramentas, replay | + 2 meses de acesso ao Attlas, 1 consultoria estratégica, todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto no evento (bônus) e voucher de 35% para entrar na Altta. Detalhes em `planos-e-ingressos.md` |
+| Entrega | Kit de boas-vindas (além do acesso, comida e bebida) | Kit de boas-vindas + material do evento | Kit de boas-vindas + material do evento + 2 meses de acesso ao Attlas, 1 consultoria estratégica, todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto no evento (bônus) e voucher de 35% para entrar na Altta. Detalhes em `planos-e-ingressos.md` |
 
 **Meta do Plano 3 (Ouro): no mínimo 6 vendidos até 28/02**, por convite personalizado aos clientes e contatos de maior faturamento.
 
