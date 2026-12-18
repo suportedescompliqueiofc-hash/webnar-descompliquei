@@ -154,3 +154,13 @@
 | 18/03 | Fim da venda de ingressos |
 | 21/03 | Teste de som e plano B |
 | 22/03 | Montagem às 16h, credenciamento às 17h |
+
+## 13. Campanha dos embaixadores
+
+☐ **P1 · Definir o regulamento** (piso de indicados, corte do ranking, desempate) e mandar para a advogada.
+☐ **P1 · Cotar a viagem ao Beto Carrero** (3 pessoas) e buscar permuta.
+☐ **P1 · Escolher a data do jantar de lançamento** (semana de 04/01/2027) e confirmar os 5 a 6 embaixadores.
+☐ **P2 · Kit do embaixador:** caixa, carta, cartão com link e QR, pulseira e textos prontos.
+☐ **P2 · Link único por embaixador** na plataforma de ingressos.
+☐ **P2 · Definir o prêmio do 2º lugar** (faixa de valor) e do 3º (produto Altta).
+☐ **P2 · Orçar o custo da campanha** (cerca de R$ 15 a 22 mil, ainda não está nas verbas).

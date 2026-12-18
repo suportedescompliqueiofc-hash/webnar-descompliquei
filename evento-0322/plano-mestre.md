@@ -266,6 +266,8 @@ Detalhes e benchmark de brindes em `background-verbas.md`.
 
 Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 30 para cerca de **45 ingressos pagos**.
 
+**Campanha dos embaixadores:** 5 a 6 embaixadores, jantar de lançamento na semana de 04/01, ranking de indicados com viagem ao Beto Carrero para o 1º lugar. Custo estimado de R$ 15 a 22 mil, ainda fora das verbas. Ver `campanha-embaixadores.md`.
+
 **Cenografia do hall:** sem verba definida. Ver `hall-de-entrada.md` e `benchmark-first-class.md`.
 
 **Parcerias:** quatro parceiros (Renova, advogada, contabilidade e seguro). A Renova entra sem cobrança. Duas cotas de apoio de R$ 3 a 5 mil poderiam somar R$ 6 a 10 mil e baixar o equilíbrio em 9 a 15 ingressos, mas esse valor não está nas contas. Detalhes em `parcerias.md`.
