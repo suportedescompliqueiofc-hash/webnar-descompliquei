@@ -56,7 +56,7 @@
 ## 4. Ingressos, página e cadastro
 
 ☐ **P1 · Plataforma de ingresso** e **taxa real** (hoje estimada em 7%).
-☐ **P1 · Detalhar o Ouro.** Os itens estão definidos (Attlas, consultoria, materiais, condição na mentoria, vídeo e foto, voucher de 35%). Consultoria (análise de ponta a ponta), cobertura de foto e vídeo e voucher de 35% para qualquer produto já têm escopo. A consultoria é de 60 minutos por videochamada, agendada em até 15 dias depois do evento; falta quem atende e se há resumo por escrito. Falta também o que cada Ouro recebe na cobertura e o custo de entrega. Ver `planos-e-ingressos.md`.
+☐ **P1 · Detalhar o Ouro.** Os itens estão definidos (Attlas, consultoria, materiais, condição na mentoria, vídeo e foto, voucher de 35%). Consultoria (análise de ponta a ponta), cobertura de foto e vídeo e voucher de 35% para qualquer produto já têm escopo. A consultoria é de 60 minutos por videochamada, com o Arthur e o João, agendada em até 15 dias depois do evento; falta decidir se há resumo por escrito e reservar a agenda dos dois (as calls de fechamento caem nos mesmos dias). Falta também o que cada Ouro recebe na cobertura e o custo de entrega. Ver `planos-e-ingressos.md`.
 ☐ **P1 · Attlas (2 meses no Ouro).** Quais módulos entram, ativação, configuração inicial, termo de uso e LGPD (são dados de saúde), e o que acontece com os dados ao fim dos 2 meses. Definir também a diferença entre o material do Prata e "todos os materiais" do Ouro. Bronze e Prata têm o kit de boas-vindas definido (o Prata ainda com material do evento e lugar na frente) e o Ouro tem um kit premium, a detalhar.
 ☐ **P1 · Preço do lote 1.** Manter R$ 497 ou testar R$ 397.
 ☐ **P1 · Política de reembolso e cancelamento.**

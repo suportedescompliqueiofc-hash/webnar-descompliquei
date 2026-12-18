@@ -39,7 +39,7 @@ Sem promessa de resultado, e só com os itens confirmados.
 | Item | O que falta definir | Atenção |
 |---|---|---|
 | **Acesso ao Attlas (2 meses)** | O **Attlas é o sistema completo da Altta para clínicas**, com IA de pré-atendimento e a tecnologia para anamnese, consulta e o resto da rotina. Falta definir: quais módulos entram nos 2 meses, quando a conta é ativada (por exemplo em até 7 dias depois do evento), limite de uso, quem faz a configuração inicial e o que acontece depois dos 2 meses | São 10 contas, com custo e suporte. Anamnese e consulta envolvem **dados de saúde de pacientes**: precisam de termo de uso e de tratamento de dados (LGPD) e de uma regra para exportar ou apagar os dados ao fim dos 2 meses |
-| **Consultoria estratégica** | **Definido:** 60 minutos, por videochamada, a agendar **em até 15 dias depois do evento**, com a análise do negócio de ponta a ponta, o levantamento dos gaps que podem melhorar e do que a Altta pode fazer para ajudar. Falta definir: quem atende e se há um resumo por escrito | São 10 sessões (10 horas de videochamada) concentradas em 15 dias, mais a preparação de cada análise. Combinar com o time quantas por dia cabem na agenda. A pessoa responde um questionário antes. **Sem prometer resultado** |
+| **Consultoria estratégica** | **Definido:** 60 minutos, por videochamada, a agendar **em até 15 dias depois do evento**, **com o Arthur e o João**, com a análise do negócio de ponta a ponta, o levantamento dos gaps que podem melhorar e do que a Altta pode fazer para ajudar. Falta definir: se há um resumo por escrito | 10 sessões divididas entre os dois (cerca de 5 cada), mais a preparação. Nos mesmos dias eles fazem as calls de fechamento (48 horas depois do evento), então vale reservar horários separados para as consultorias. A pessoa responde um questionário antes. **Sem prometer resultado** |
 | **Todos os materiais do evento** | O que entra (gravação, slides, workbook), por quanto tempo e para quem | **Precisa de autorização por escrito** do Dr. Bruno, do Dr. Derek e dos embaixadores para distribuir a gravação e os slides |
 | **Condição na mentoria do Dr. Bruno** | O desconto ou condição, a validade e quem concede | Os termos são do Dr. Bruno e ficam **fora deste chat**. Precisa estar acordado por escrito antes de aparecer na página |
 | **Cobertura de foto e vídeo (bônus)** | **Escopo definido:** é a cobertura do evento. A equipe da Altta registra as participantes do Ouro em foto e vídeo ao longo da noite. Falta definir: o que cada uma recebe (por exemplo fotos e um vídeo curto com ela), o prazo de entrega e os momentos de captação (credenciamento, cenário de fotos, palestras) | Com uma equipe só, a verba de R$ 1 mil precisa cobrir a cobertura geral e essas 10 participantes. Combinar uma lista de momentos para ninguém ficar de fora. Termo de imagem assinado |
@@ -60,7 +60,7 @@ Para saber se o preço fecha, preencher:
 | Item | Valor de mercado (para ancorar) | Custo para entregar |
 |---|---|---|
 | 2 meses de Attlas | R$ ___ | R$ ___ por conta |
-| 1 consultoria estratégica (60 min) | R$ ___ | 1 hora de videochamada mais a preparação |
+| 1 consultoria estratégica (60 min) | R$ ___ | 1 hora do Arthur ou do João, mais a preparação |
 | Cobertura de foto e vídeo com a participante | R$ ___ | R$ ___ por pessoa |
 | Materiais do evento | | |
 | Condição na mentoria do Dr. Bruno | | quem arca: ___ |
@@ -80,7 +80,7 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 1. **Attlas:** quais módulos entram nos 2 meses, quando a conta é ativada e quem configura?
 2. **Material do evento (Prata) e todos os materiais (Ouro):** qual é a diferença? Por exemplo, Prata com slides e workbook, e Ouro com a gravação completa também.
 3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
-4. **Consultoria (60 min, videochamada, agendada em até 15 dias):** quem atende e se há resumo por escrito.
+4. **Consultoria (60 min, videochamada, com o Arthur e o João, agendada em até 15 dias):** há resumo por escrito?
 5. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
 6. **Preço do lote 1:** R$ 497 ou R$ 397?
 7. **Mesa com o palestrante:** entra no Prata?
