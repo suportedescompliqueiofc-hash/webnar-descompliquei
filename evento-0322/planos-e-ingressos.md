@@ -17,7 +17,7 @@
 | **2 meses de acesso ao Attlas** (sistema completo da Altta para clínicas) | | | ✓ |
 | **1 consultoria estratégica** | | | ✓ |
 | **Condição especial na mentoria do Dr. Bruno Velasco** | | | ✓ |
-| **Vídeo e foto da participante no evento (bônus)** | | | ✓ |
+| **Cobertura de foto e vídeo do evento com a participante (bônus)** | | | ✓ |
 | **Voucher de 35% para entrar na Altta** | | | ✓ |
 
 Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, material do evento, **replay** e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
@@ -30,7 +30,7 @@ Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: 
 
 ### Texto provisório do Ouro (para a página)
 
-> **Ouro · 10 vagas.** Kit premium de boas-vindas, material do evento, lugar na frente e mais: 2 meses de acesso ao Attlas, o sistema completo da Altta para clínicas, 1 consultoria estratégica com a Altta, acesso a todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, vídeo e foto sua no evento e um voucher de 35% para entrar na Altta.
+> **Ouro · 10 vagas.** Kit premium de boas-vindas, material do evento, lugar na frente e mais: 2 meses de acesso ao Attlas, o sistema completo da Altta para clínicas, 1 consultoria estratégica com a Altta, acesso a todos os materiais do evento, condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo sua no evento e um voucher de 35% para qualquer produto da Altta.
 
 Sem promessa de resultado, e só com os itens confirmados.
 
@@ -39,15 +39,15 @@ Sem promessa de resultado, e só com os itens confirmados.
 | Item | O que falta definir | Atenção |
 |---|---|---|
 | **Acesso ao Attlas (2 meses)** | O **Attlas é o sistema completo da Altta para clínicas**, com IA de pré-atendimento e a tecnologia para anamnese, consulta e o resto da rotina. Falta definir: quais módulos entram nos 2 meses, quando a conta é ativada (por exemplo em até 7 dias depois do evento), limite de uso, quem faz a configuração inicial e o que acontece depois dos 2 meses | São 10 contas, com custo e suporte. Anamnese e consulta envolvem **dados de saúde de pacientes**: precisam de termo de uso e de tratamento de dados (LGPD) e de uma regra para exportar ou apagar os dados ao fim dos 2 meses |
-| **Consultoria estratégica** | Duração (por exemplo 60 min), formato (videochamada), quem atende, prazo para agendar (por exemplo até 30 dias depois) | 10 sessões saem da agenda do time. Se é a mesma coisa que o "diagnóstico individual" do plano antigo |
+| **Consultoria estratégica** | **Escopo definido:** análise do negócio de ponta a ponta, levantamento dos gaps que podem melhorar e do que a Altta pode fazer para ajudar. Falta definir: duração (por exemplo 60 a 90 minutos), formato (videochamada), quem atende, se há um resumo por escrito e o prazo para agendar (por exemplo até 30 dias depois do evento) | São 10 análises completas na agenda do time. Combinar o que se entrega ao final, para a pessoa saber o que esperar, **sem prometer resultado** |
 | **Todos os materiais do evento** | O que entra (gravação, slides, workbook), por quanto tempo e para quem | **Precisa de autorização por escrito** do Dr. Bruno, do Dr. Derek e dos embaixadores para distribuir a gravação e os slides |
 | **Condição na mentoria do Dr. Bruno** | O desconto ou condição, a validade e quem concede | Os termos são do Dr. Bruno e ficam **fora deste chat**. Precisa estar acordado por escrito antes de aparecer na página |
-| **Vídeo e foto (bônus)** | Se é da participante (foto profissional e vídeo curto dela, para as redes), quando é feito, prazo e formato de entrega | A verba de foto e vídeo é de R$ 1 mil e não cobre 10 sessões individuais além da cobertura geral. Precisa de profissional dedicado ou de mais verba. Termo de imagem assinado |
-| **Voucher de 35%** | Vale para quais programas, validade, uso único, se pode ser transferido, se soma com a condição de fechar em 48 horas | Ver o impacto abaixo |
+| **Cobertura de foto e vídeo (bônus)** | **Escopo definido:** é a cobertura do evento. A equipe da Altta registra as participantes do Ouro em foto e vídeo ao longo da noite. Falta definir: o que cada uma recebe (por exemplo fotos e um vídeo curto com ela), o prazo de entrega e os momentos de captação (credenciamento, cenário de fotos, palestras) | Com uma equipe só, a verba de R$ 1 mil precisa cobrir a cobertura geral e essas 10 participantes. Combinar uma lista de momentos para ninguém ficar de fora. Termo de imagem assinado |
+| **Voucher de 35%** | **Definido:** vale para **qualquer produto da Altta**. Sem outras regras, por decisão do Arthur | O desconto vale sobre o produto escolhido. Se não houver prazo, o termo do ingresso deve dizer isso com clareza |
 
 ### Impacto do voucher na meta
 
-O ticket médio de referência é R$ 6 mil. Com 35% de desconto, cada Ouro que fechar paga **R$ 3.900**, e não R$ 6.000 (R$ 2.100 a menos).
+Como o voucher vale para qualquer produto, o desconto acompanha o preço de cada um. Com o ticket médio de referência de R$ 6 mil, Com 35% de desconto, cada Ouro que fechar paga **R$ 3.900**, e não R$ 6.000 (R$ 2.100 a menos).
 
 Se os 10 Ouro fecharem usando o voucher, o valor contratado é de **R$ 39 mil, contra R$ 60 mil** sem desconto, ou seja, R$ 21 mil a menos. São clientes que talvez não comprassem sem o desconto, então o voucher pode somar volume, mas a conta da meta (25 a 30 contratos a R$ 6 mil) precisa considerar quantos serão a R$ 3.900.
 
@@ -61,10 +61,10 @@ Para saber se o preço fecha, preencher:
 |---|---|---|
 | 2 meses de Attlas | R$ ___ | R$ ___ por conta |
 | 1 consultoria estratégica | R$ ___ | ___ horas do time |
-| Vídeo e foto da participante | R$ ___ | R$ ___ por pessoa |
+| Cobertura de foto e vídeo com a participante | R$ ___ | R$ ___ por pessoa |
 | Materiais do evento | | |
 | Condição na mentoria do Dr. Bruno | | quem arca: ___ |
-| Voucher de 35% | R$ 2.100 sobre R$ 6.000 | desconto na venda |
+| Voucher de 35% (qualquer produto) | R$ 2.100 sobre R$ 6.000 | desconto na venda |
 
 A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lado, mas só com valores de mercado reais (nada de preço "de" inventado).
 
@@ -79,13 +79,12 @@ A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lad
 
 1. **Attlas:** quais módulos entram nos 2 meses, quando a conta é ativada e quem configura?
 2. **Material do evento (Prata) e todos os materiais (Ouro):** qual é a diferença? Por exemplo, Prata com slides e workbook, e Ouro com a gravação completa também.
-3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (a verba de brindes previa cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
-4. **Consultoria:** duração, formato e prazo.
-5. **Vídeo e foto:** "dela" é da participante? Qual o escopo?
-6. **Voucher:** validade, programas e se soma com a condição de 48 horas.
-7. **Preço do lote 1:** R$ 497 ou R$ 397?
-8. **Mesa com o palestrante:** entra no Prata?
-9. **Replay:** por quantos dias fica disponível e onde será hospedado?
+3. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
+4. **Consultoria:** duração, formato, resumo por escrito e prazo para agendar.
+5. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
+6. **Preço do lote 1:** R$ 497 ou R$ 397?
+7. **Mesa com o palestrante:** entra no Prata?
+8. **Replay:** por quantos dias fica disponível e onde será hospedado?
 
 ## 6. O que o replay exige
 
