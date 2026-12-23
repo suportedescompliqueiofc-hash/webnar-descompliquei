@@ -78,7 +78,7 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 | Receita bruta de ingressos (hipótese: 40% em dupla, lotes 35/40/25) | R$ 14,7 mil | R$ 22,1 mil | R$ 31,2 mil |
 | Líquido após taxas de 7% | R$ 13,7 mil | R$ 20,5 mil | R$ 29,1 mil |
 | **Resultado depois da infra (R$ 20 mil)** | **−R$ 6,3 mil** | **+R$ 0,5 mil** | **+R$ 9,1 mil** |
-| **Resultado depois da infra e das verbas (R$ 9,5 mil)** | **−R$ 15,8 mil** | **−R$ 9,0 mil** | **−R$ 0,4 mil** |
+| **Resultado depois da infra e das verbas (R$ 7,7 mil)** | **−R$ 14,0 mil** | **−R$ 7,2 mil** | **+R$ 1,4 mil** |
 | Presentes no total, com a família (estimativa) | cerca de 57 | cerca de 74 | cerca de 96 |
 | **Pessoas aptas a comprar** (pagantes presentes + cerca de 7 prospects gratuitos) | **cerca de 42** | **cerca de 59** | **cerca de 81** |
 | **Novos contratos da Altta** (meta: 25 a 30) | **25** | **28** | **30** |
@@ -90,11 +90,11 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 | Calls de diagnóstico (conversa de fechamento em metade dos casos) | cerca de 50 | cerca de 56 | cerca de 60 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
-**Ponto de equilíbrio dos ingressos:** cerca de 59 pessoas pagantes, descontando só a infra e as taxas (cerca de 87 com as verbas).
+**Ponto de equilíbrio dos ingressos:** cerca de 59 pessoas pagantes, descontando só a infra e as taxas (cerca de 81 com as verbas).
 
 **Atenção:** a conversão necessária (37% a 60% das pessoas aptas a comprar, já que só 10 a 12 gratuitos são prospects e o resto é família) é bem mais alta do que a hipótese anterior. A 30% de conversão, o Alvo rende cerca de 18 contratos (R$ 130 mil de faturamento total). Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
 
-**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 4,5 mil), na verba recomendada, o resultado dos ingressos fica em **−R$ 15,8 mil (Piso), −R$ 9,0 mil (Alvo) e −R$ 0,4 mil (Arrojada)**, e o equilíbrio passa de **85 pessoas pagantes**. Ver seção 10 e `background-verbas.md`.
+**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 2,7 mil, cotação de 120 kits), o resultado dos ingressos fica em **−R$ 14,0 mil (Piso), −R$ 7,2 mil (Alvo) e +R$ 1,4 mil (Arrojada)**, e o equilíbrio fica em cerca de **81 pessoas pagantes**. Ver seção 10 e `background-verbas.md`.
 
 **Metas de conteúdo:** ver o briefing de filmagem (seção 8).
 
@@ -261,10 +261,10 @@ Detalhes e benchmark de brindes em `background-verbas.md`.
 | **Infra (espaço, comida e bebida, som, decoração)** | **R$ 20 mil, fixo** |
 | Filmagem e foto | R$ 1 mil |
 | Tráfego pago | R$ 3 a 5 mil |
-| Brindes e kits | R$ 3 a 6 mil (recomendado R$ 4,5 mil) |
+| Brindes e kits | R$ 2,7 mil (cotação de 120 kits; menos se o pedido for menor) |
 | Palestrantes | R$ 0 (permuta) |
 | Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
-| **Total fora a taxa** | **R$ 27 a 32 mil** (recomendado R$ 29,5 mil) |
+| **Total fora a taxa** | **R$ 26,7 a 28,7 mil** (recomendado R$ 27,7 mil) |
 
 Com a verba recomendada, o ponto de equilíbrio dos ingressos passa de cerca de 59 pessoas pagantes (só infra) para mais de **85**: o ingresso não cobre as verbas, quem cobre é o contrato.
 

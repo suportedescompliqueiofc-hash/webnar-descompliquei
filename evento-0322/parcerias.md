@@ -29,7 +29,7 @@
 | **Recebe** | Estande no credenciamento, logo, menção | Mesa pequena, logo, menção | Mesa pequena, logo, menção, item no kit | Mesa pequena, logo, menção, item no kit |
 | **Exclusividade** | Sua categoria | Jurídica | Contábil | Seguros |
 
-**Efeito no caixa:** duas cotas de apoio de R$ 3 a 5 mil somam R$ 6 a 10 mil, o que cobre a verba de filmagem e boa parte dos brindes e baixa o ponto de equilíbrio em cerca de 17 a 29 pessoas pagantes (no novo modelo cada pessoa deixa cerca de R$ 342 líquidos). Mesmo assim, o equilíbrio com as verbas continua acima de 85 pessoas, e esse valor **não está nas contas** do plano de vendas. Ver `meta-vendas.md`.
+**Efeito no caixa:** duas cotas de apoio de R$ 3 a 5 mil somam R$ 6 a 10 mil, o que cobre a verba de filmagem e os brindes e baixa o ponto de equilíbrio em cerca de 17 a 29 pessoas pagantes (no novo modelo cada pessoa deixa cerca de R$ 342 líquidos). Mesmo assim, o equilíbrio com as verbas continua acima de 85 pessoas, e esse valor **não está nas contas** do plano de vendas. Ver `meta-vendas.md`.
 
 **Meta de contatos:** "pelo menos 100 contatos" é meta, não garantia. Com 40 a 85 pessoas pagantes e cerca de 35 gratuitos (Obsidian), alcançá-la exige cadastro completo e autorização de contato de quase toda a sala, e inclusive de convidados e de interessados que não compraram. Se a venda ficar no Piso, a meta pode não fechar.
 

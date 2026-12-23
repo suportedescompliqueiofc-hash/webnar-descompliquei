@@ -10,26 +10,26 @@
 | Infra (espaço, comida e bebida, som, decoração) | R$ 20.000 (fixo) | contrato já assinado |
 | Filmagem e foto | R$ 1.000 | ver seção 3 |
 | Tráfego pago | R$ 3.000 a R$ 5.000 | reforço da divulgação orgânica; ver seção 4 |
-| Brindes e kits | R$ 3.000 a R$ 6.000 (recomendo R$ 4.500) | ver seção 5 |
+| Brindes e kits | R$ 2.700 (cotação para 120 kits, R$ 22,50 cada; menos se o pedido for menor) | ver seção 5 |
 | Taxas da plataforma e do cartão | ≈ 7% da receita | estimativa |
 | Palestrantes | R$ 0 | permuta |
-| **Total fora a taxa** | **R$ 27.000 a R$ 32.000** (recomendado: R$ 29.500) | |
+| **Total fora a taxa** | **R$ 26.700 a R$ 28.700** (recomendado: R$ 27.700) | |
 
 ## 2. Impacto no resultado dos ingressos
 
-Usando a verba recomendada (R$ 1.000 + R$ 4.000 de tráfego + R$ 4.500 de brindes = R$ 9.500 além da infra):
+Usando a verba recomendada (R$ 1.000 + R$ 4.000 de tráfego + R$ 2.700 de brindes = R$ 7.700 além da infra):
 
 Novo modelo de ingressos (Padrão e Obsidian), cenários de 40, 60 e 85 pessoas pagantes (ver `meta-vendas.md`):
 
 | | Piso (40) | Alvo (60) | Arrojada (85) |
 |---|---|---|---|
 | Resultado dos ingressos depois da infra e das taxas | −R$ 6.325 | R$ 512 | R$ 9.059 |
-| (–) Filmagem, tráfego e brindes | R$ 9.500 | R$ 9.500 | R$ 9.500 |
-| **Resultado dos ingressos** | **−R$ 15.825** | **−R$ 8.988** | **−R$ 441** |
+| (–) Filmagem, tráfego e brindes | R$ 7.700 | R$ 7.700 | R$ 7.700 |
+| **Resultado dos ingressos** | **−R$ 14.025** | **−R$ 7.188** | **+R$ 1.359** |
 
-**Ponto de equilíbrio dos ingressos:** cerca de **59 pessoas pagantes** só com a infra, e cerca de **87** com as verbas recomendadas, acima das 85 do cenário Arrojada. Antes (modelo Bronze, Prata e Ouro) eram 30 e 45 ingressos.
+**Ponto de equilíbrio dos ingressos:** cerca de **59 pessoas pagantes** só com a infra, e cerca de **81** com as verbas recomendadas, dentro das 85 do cenário Arrojada. Antes (modelo Bronze, Prata e Ouro) eram 30 e 45 ingressos.
 
-**O ingresso não paga o evento sozinho.** Os contratos (25 a 30, ticket médio de R$ 6 mil) são o centro do retorno: o déficit depois das verbas é coberto por 1 a 3 contratos, e o conjunto de verbas novas custa cerca de 5% do faturamento total projetado de R$ 165 mil a R$ 211 mil.
+**O ingresso não paga o evento sozinho.** Os contratos (25 a 30, ticket médio de R$ 6 mil) são o centro do retorno: o déficit depois das verbas é coberto por 0 a 3 contratos, e o conjunto de verbas novas custa cerca de 4% a 5% do faturamento total projetado de R$ 165 mil a R$ 211 mil.
 
 ## 3. Filmagem e foto (R$ 1.000)
 
@@ -68,31 +68,30 @@ Pelo que encontrei, o padrão é **kit incluído no ingresso base**, e os nívei
 
 ### Proposta para o Summit
 
-**Kit único para todos (decisão do Arthur, 23/12/2026):** todos os presentes recebem o mesmo kit, pagantes, convidados Obsidian, prospects e família. O custo estimado é de **R$ 45 a R$ 55 por pessoa**. Esse valor é a estimativa do Arthur, ainda sem cotação de fornecedor.
+**Kit único para todos (decisão do Arthur, 23/12/2026):** todos os presentes recebem o mesmo kit, pagantes, convidados Obsidian, prospects e família. A **cotação** que o Arthur recebeu é de **R$ 2.700 por 120 kits (cerca de R$ 22,50 cada)**. A quantidade só será decidida depois de ver a adesão (o preço por kit pode subir se o pedido for menor, a confirmar com o fornecedor). Antes, a estimativa era de R$ 45 a R$ 55 por pessoa.
 
 - Credencial "expedição" com cordão.
 - Caderno ou bloco com a marca, mais uma caneta.
 - Cartão com **QR do WhatsApp do evento** e QR para agendar o diagnóstico.
-- Estimativa: R$ 45 a 55 por pessoa (o conteúdo acima é uma sugestão e precisa caber nessa faixa).
+- Cotação: R$ 22,50 por kit para 120 unidades (o conteúdo acima é uma sugestão e precisa caber nesse valor).
 
-**Kit Ouro: saiu** com o fim dos planos Bronze, Prata e Ouro. Agora há um kit só, o de boas-vindas do Ingresso Padrão (conteúdo a confirmar). **Decisão do Arthur (23/12/2026): manter a verba total em R$ 9,5 mil**, sem cortar brindes. Os R$ 1.500 que eram do kit Ouro passam a reforçar o kit de boas-vindas único (item melhor ou mais completo), a definir com o conteúdo do kit.
+**Kit Ouro: saiu** com o fim dos planos Bronze, Prata e Ouro. Agora há um kit só, o de boas-vindas do Ingresso Padrão (conteúdo a confirmar). Com a cotação de R$ 2.700 para 120 kits, **a verba de brindes passa de R$ 4.500 para R$ 2.700** (decisão registrada em 23/12/2026) e o total de verbas cai de R$ 9,5 mil para R$ 7,7 mil.
 
-Quanto o kit custa em cada cenário (presentes = pessoas pagantes + cerca de 35 lugares gratuitos, todos com kit):
+Quanto o kit custa em cada cenário, ao preço cotado de R$ 22,50 (presentes = pessoas pagantes mais cerca de 35 lugares gratuitos, todos com kit):
 
-| Cenário | Presentes | Custo a R$ 45 | Custo a R$ 50 | Custo a R$ 55 |
-|---|---|---|---|---|
-| Piso | 75 | R$ 3.375 | R$ 3.750 | R$ 4.125 |
-| Alvo | 95 | R$ 4.275 | R$ 4.750 | R$ 5.225 |
-| Arrojada | 120 | R$ 5.400 | R$ 6.000 | R$ 6.600 |
+| Cenário | Presentes | Custo do kit |
+|---|---|---|
+| Piso | 75 | R$ 1.688 |
+| Alvo | 95 | R$ 2.138 |
+| Arrojada | 120 | R$ 2.700 |
 
-- A verba de brindes mantida (**R$ 4.500**) cobre cerca de **82 a 100 kits**. No Piso sobra um pouco; no Alvo falta cerca de R$ 250 em média; na Arrojada faltam R$ 1,5 mil em média (a R$ 50).
-- O kit é custo que cresce com a presença: quando a sala enche, o ingresso também entra, então a diferença é pequena perto da receita.
-- Se o fornecedor pedir quantidade mínima, a sugestão é fechar um primeiro lote de cerca de 90 kits e deixar um segundo pedido pequeno para depois de 15/03, quando o número de ingressos estiver claro.
+- **Quantidade ainda em aberto:** o Arthur vai esperar a adesão para decidir quantos kits pedir. Antes de decidir, pedir ao fornecedor o preço por kit para 60, 90 e 120 unidades, o prazo de um segundo pedido e se há cobrança de arte.
+- **Prazo:** os itens do kit entram no calendário até 08/03, e o campo 3 de ingressos vai até 18/03. Para não ficar sem kit, vale fechar o pedido assim que o campo 2 terminar (28/02) e ter a opção de um pedido complementar pequeno.
 
 ### Regras que eu usaria
 
 - **Retirada só com check-in.** Cortesia sem confirmação nominal não retira kit.
-- **Produzir cerca de 90 kits no primeiro pedido**, com um segundo pedido pequeno depois de 15/03. A presença estimada é de 75 a 120 pessoas, e kit sobrando é custo sem retorno.
+- **Decidir a quantidade depois de ver a adesão**, com a possibilidade de um pedido complementar. A presença estimada é de 75 a 120 pessoas, e kit sobrando é custo sem retorno.
 - **Kit de quem faltou** vira motivo de contato depois do evento ("guardamos o seu kit").
 - **Entregar no credenciamento**, para o kit já ser fotografado e publicado durante o evento.
 
@@ -122,4 +121,4 @@ Credenciamento às **17h**, início às **18h em ponto** e encerramento às **22
 2. **Quem faz o tráfego** e a partir de qual data.
 3. **Número de WhatsApp** do evento e a ferramenta usada para as mensagens.
 4. **Briefing do evento** (programa com horários), que você disse que será estruturado depois.
-5. **Entregáveis do Ingresso Padrão** e o conteúdo do kit (a verba de R$ 4.500 está mantida).
+5. **Entregáveis do Ingresso Padrão** e o conteúdo do kit (a verba de brindes agora é de R$ 2.700, pela cotação).

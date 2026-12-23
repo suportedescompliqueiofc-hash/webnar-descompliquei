@@ -3,7 +3,7 @@
 > Versão 4 · 23/12/2026 · novo modelo de ingressos (Padrão e Obsidian)
 > Projeções para validar com o ritmo real. Gráfico em `meta-vendas.png`: **gráfico a regenerar** (o arquivo atual ainda mostra os planos antigos).
 
-**Em uma frase: o ingresso agora não paga o evento sozinho. Quem paga é o contrato.** O equilíbrio só da infra fica em cerca de **60 pessoas pagantes**; com as verbas (filmagem, tráfego e brindes, cerca de R$ 9,5 mil) passa de **85**, ou seja, o ingresso nunca cobre tudo. O resto vem dos contratos fechados depois do evento.
+**Em uma frase: o ingresso agora não paga o evento sozinho. Quem paga é o contrato.** O equilíbrio só da infra fica em cerca de **60 pessoas pagantes**; com as verbas (filmagem, tráfego e brindes, cerca de R$ 7,7 mil) fica em cerca de **81**, dentro dos 85 pagantes da lotação, mas só com a sala quase cheia. O resto vem dos contratos fechados depois do evento.
 
 ## Hipóteses do modelo (todas a validar)
 
@@ -11,7 +11,7 @@
 - As vendas se distribuem **35% no lote 1, 40% no lote 2 e 25% no lote 3**.
 - Valor médio por pessoa no lote = 0,6 × individual + 0,4 × (preço da dupla ÷ 2).
 - Preços da dupla dos lotes 2 e 3 **a confirmar** (fórmula 2 × individual − 97).
-- Taxas de 7%, infra fixa de R$ 20 mil (já com comida e bebida) e verbas de R$ 9,5 mil nas contas atuais.
+- Taxas de 7%, infra fixa de R$ 20 mil (já com comida e bebida) e verbas de R$ 7,7 mil nas contas atuais (filmagem R$ 1 mil, tráfego R$ 4 mil e brindes R$ 2,7 mil, pela cotação de 120 kits).
 - Cenários por número de **pessoas pagantes** (não por ingressos): Piso 40, Alvo 60, Arrojada 85. Mais cerca de 35 lugares gratuitos (Obsidian).
 
 | | Lote 1 | Lote 2 | Lote 3 |
@@ -34,9 +34,9 @@ Valor médio ponderado: **R$ 367,60 por pessoa pagante**.
 | **Líquido após taxas** | **R$ 13.675** | **R$ 20.512** | **R$ 29.059** |
 | (–) Infra fixa | R$ 20.000 | R$ 20.000 | R$ 20.000 |
 | **Resultado depois da infra** | **−R$ 6.325** | **+R$ 512** | **+R$ 9.059** |
-| (–) Verbas (filmagem, tráfego, brindes) | R$ 9.500 | R$ 9.500 | R$ 9.500 |
-| **Resultado depois das verbas** | **−R$ 15.825** | **−R$ 8.988** | **−R$ 441** |
-| Contratos de R$ 6 mil que cobrem o déficit | 3 | 2 | 1 |
+| (–) Verbas (filmagem, tráfego, brindes) | R$ 7.700 | R$ 7.700 | R$ 7.700 |
+| **Resultado depois das verbas** | **−R$ 14.025** | **−R$ 7.188** | **+R$ 1.359** |
+| Contratos de R$ 6 mil que cobrem o déficit | 3 | 2 | 0 |
 | Novos contratos (meta) | 25 | 28 | 30 |
 | Valor dos contratos (ticket médio R$ 6 mil) | R$ 150.000 | R$ 168.000 | R$ 180.000 |
 | **Faturamento total projetado** (ingressos + contratos) | **R$ 164.704** | **R$ 190.056** | **R$ 211.246** |
@@ -44,7 +44,7 @@ Valor médio ponderado: **R$ 367,60 por pessoa pagante**.
 **Ponto de equilíbrio dos ingressos** (por pessoa pagante, R$ 367,60 × 0,93 = R$ 341,87 líquidos):
 
 - **Só a infra (R$ 20 mil):** cerca de **59 pessoas pagantes**.
-- **Infra + verbas (R$ 29,5 mil):** cerca de **87 pessoas pagantes**, acima do máximo de 85. Mesmo no cenário Arrojada o ingresso não cobre tudo.
+- **Infra + verbas (R$ 27,7 mil):** cerca de **81 pessoas pagantes**, dentro do máximo de 85. Só o cenário Arrojada cobre tudo com ingressos.
 
 Comparação com o modelo anterior: o equilíbrio era de cerca de 30 ingressos (só infra) e 45 (com verbas). O preço médio caiu de cerca de R$ 750 para R$ 368 por pessoa, e o ingresso deixou de ser fonte de resultado. Se parceiros entrarem (cotas de R$ 3.500 cada, hipótese), cada cota cobre cerca de 10 pessoas pagantes.
 
