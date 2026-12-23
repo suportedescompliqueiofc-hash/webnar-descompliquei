@@ -46,3 +46,10 @@ As fotos estão embutidas no `index.html` e também salvas em `../assets/resulta
 - **Dr. Bruno Velasco:** novo recorte, com os dois braços inteiros (`assets/bruno-velasco-recorte.png`). O recorte é automático. Se o time de design tiver um recorte profissional, é só trocar o arquivo.
 - **Nova seção "O que você vai aprender"** (`#aprender`), antes do palestrante: Marketing, Posicionamento, Vendas e "O Full Face Perfeito com Dr. Bruno Velasco". Cada cartão tem uma altitude (5.364 m a 8.849 m, o cume) e uma barra de progresso, e no computador os cartões sobem em degraus. As descrições curtas foram escritas por nós e precisam de aprovação; a frase do Dr. Bruno deve ser confirmada com ele.
 - **Fundo da seção "O que você vai aprender":** foto aérea do Everest enviada pelo Arthur (`assets/everest-aerea.webp`), escurecida e com tom ajustado à paleta. No celular ela aparece só atrás do título, porque os cartões ocupam a tela. **Licença e crédito da foto precisam ser confirmados antes de publicar.**
+
+## v8 (23/12/2026): ingresso único
+
+- Acabaram os planos Bronze, Prata e Ouro. Agora há **um ingresso padrão** com preço por campo (lote) e a opção de **2 ingressos** (a segunda pessoa paga menos), mais o **convite Obsidian** (convidado, não vendido).
+- **Valores:** Campo 1, até 31/01: R$ 297 (2 por R$ 497). Campo 2, 01/02 a 28/02: R$ 397 (2 por R$ 697). Campo 3, 01/03 a 18/03: R$ 497 (2 por R$ 897). Os valores da dupla nos campos 2 e 3 são extensão nossa do exemplo do campo 1 e precisam de confirmação.
+- **Entregáveis do ingresso (a confirmar):** acesso, comida e bebida, kit de boas-vindas e o Guia de Posicionamento, Aquisição e Vendas (digital). Replay, voucher, cobertura e condição na mentoria saíram do ingresso.
+- **Checkout:** o objeto `CHECKOUT` no fim do arquivo agora tem `individual`, `dupla` e `obsidian` (link de confirmação de presença).
