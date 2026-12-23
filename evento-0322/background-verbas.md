@@ -68,25 +68,31 @@ Pelo que encontrei, o padrão é **kit incluído no ingresso base**, e os nívei
 
 ### Proposta para o Summit
 
-**Kit básico para pagantes e para os 10 a 12 prospects gratuitos:** é o padrão dos eventos grandes, e esses prospects são o público que a Altta quer converter. **Família:** só credencial e um lembrete simples (cerca de 23 pessoas), o que economiza algo como R$ 700 em relação ao kit completo. Decida se quer assim.
+**Kit único para todos (decisão do Arthur, 23/12/2026):** todos os presentes recebem o mesmo kit, pagantes, convidados Obsidian, prospects e família. O custo estimado é de **R$ 45 a R$ 55 por pessoa**. Esse valor é a estimativa do Arthur, ainda sem cotação de fornecedor.
 
 - Credencial "expedição" com cordão.
 - Caderno ou bloco com a marca, mais uma caneta.
 - Cartão com **QR do WhatsApp do evento** e QR para agendar o diagnóstico.
-- Estimativa: R$ 30 por pessoa, para 100 kits = **R$ 3.000**.
+- Estimativa: R$ 45 a 55 por pessoa (o conteúdo acima é uma sugestão e precisa caber nessa faixa).
 
 **Kit Ouro: saiu** com o fim dos planos Bronze, Prata e Ouro. Agora há um kit só, o de boas-vindas do Ingresso Padrão (conteúdo a confirmar). **Decisão do Arthur (23/12/2026): manter a verba total em R$ 9,5 mil**, sem cortar brindes. Os R$ 1.500 que eram do kit Ouro passam a reforçar o kit de boas-vindas único (item melhor ou mais completo), a definir com o conteúdo do kit.
 
-| Opção | O que inclui | Custo |
-|---|---|---|
-| A. Enxuta | Kit básico para todos | R$ 3.000 |
-| **B. Recomendada (mantida)** | Kit de boas-vindas único, com os R$ 1.500 do antigo kit Ouro reaproveitados no kit | **R$ 4.500** |
-| C. Cheia (modelo antigo) | Kit básico + item extra para a Prata (R$ 40 × 25) + kit Ouro | R$ 6.000 |
+Quanto o kit custa em cada cenário (presentes = pessoas pagantes + cerca de 35 lugares gratuitos, todos com kit):
+
+| Cenário | Presentes | Custo a R$ 45 | Custo a R$ 50 | Custo a R$ 55 |
+|---|---|---|---|---|
+| Piso | 75 | R$ 3.375 | R$ 3.750 | R$ 4.125 |
+| Alvo | 95 | R$ 4.275 | R$ 4.750 | R$ 5.225 |
+| Arrojada | 120 | R$ 5.400 | R$ 6.000 | R$ 6.600 |
+
+- A verba de brindes mantida (**R$ 4.500**) cobre cerca de **82 a 100 kits**. No Piso sobra um pouco; no Alvo falta cerca de R$ 250 em média; na Arrojada faltam R$ 1,5 mil em média (a R$ 50).
+- O kit é custo que cresce com a presença: quando a sala enche, o ingresso também entra, então a diferença é pequena perto da receita.
+- Se o fornecedor pedir quantidade mínima, a sugestão é fechar um primeiro lote de cerca de 90 kits e deixar um segundo pedido pequeno para depois de 15/03, quando o número de ingressos estiver claro.
 
 ### Regras que eu usaria
 
 - **Retirada só com check-in.** Cortesia sem confirmação nominal não retira kit.
-- **Produzir para 100 e não para 120**, pela presença estimada de 66 a 97 pessoas, com margem.
+- **Produzir cerca de 90 kits no primeiro pedido**, com um segundo pedido pequeno depois de 15/03. A presença estimada é de 75 a 120 pessoas, e kit sobrando é custo sem retorno.
 - **Kit de quem faltou** vira motivo de contato depois do evento ("guardamos o seu kit").
 - **Entregar no credenciamento**, para o kit já ser fotografado e publicado durante o evento.
 

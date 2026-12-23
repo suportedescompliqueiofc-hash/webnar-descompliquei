@@ -97,6 +97,6 @@ Nos lotes 2 e 3, trocar o preço no título.
 5. **Replay:** haverá? Exige autorização por escrito de todos os palestrantes, captação completa (a verba de R$ 1 mil não cobre), hospedagem e prazo de acesso.
 6. **Voucher e condição na mentoria** viram oferta pós-evento no pitch? Decisão do Arthur.
 7. **Pulseiras:** se já foram mandadas para produção, avisar o fornecedor antes (agora 2 tipos).
-8. **Kit de boas-vindas:** conteúdo e custo do kit único.
+8. **Kit de boas-vindas:** o kit é o mesmo para todos, a cerca de R$ 45 a 55 por pessoa (estimativa do Arthur). Falta definir o conteúdo e cotar.
 9. Regra para cancelar só um ingresso da dupla e para completar a dupla depois.
 10. Compra de dupla: as duas pessoas preenchem o cadastro individualmente?

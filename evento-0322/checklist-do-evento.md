@@ -59,7 +59,7 @@
 ☐ **P1 · Definir os entregáveis do Ingresso Padrão** (acesso 17h às 22h, comida e bebida, kit de boas-vindas e guia digital em até 2 dias). Proposta a confirmar com o Arthur. Ver `planos-e-ingressos.md`.
 ☐ **P1 · Decidir o replay.** Exige autorização por escrito de todos os palestrantes, captação completa e hospedagem. Hoje não é entregável.
 ☐ **P1 · Tratar o Obsidian.** Definir o significado do nome, se o cliente pode levar um convidado e como a lista nominal é confirmada.
-☐ **P2 · Kit de boas-vindas único.** Definir conteúdo e cotação.
+☐ **P2 · Kit de boas-vindas único, igual para todos (R$ 45 a 55 por pessoa).** Definir conteúdo, cotar com 2 ou 3 fornecedores e fechar um primeiro pedido de cerca de 90 kits.
 ☑ **Preços por lote definidos pelo Arthur:** individual R$ 297, R$ 397 e R$ 497; lote 1 com 2 ingressos por R$ 497. **A confirmar:** dupla dos lotes 2 e 3 (R$ 697 e R$ 897).
 ☐ **P1 · Política de reembolso e cancelamento.** Rever o texto do termo de compra para o novo modelo (sem plano, replay, voucher ou cobertura como itens do ingresso; regra para a dupla).
 ☐ **P1 · Cadastro do ingresso.** Nome, WhatsApp, Instagram, especialidade, **faixa de faturamento**, **consentimento de contato por parceiros (LGPD)**, termo de imagem e restrição alimentar.
