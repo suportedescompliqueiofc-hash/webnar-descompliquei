@@ -6,7 +6,7 @@
 ## 1. Resumo
 
 - **5 a 6 embaixadores** (base Obsidian), cerca de 3 com alto potencial de conversão.
-- Eles entram no evento como **convidados** (ingresso gratuito, pulseira Convidado) e **falam no talk**. O ingresso deles não conta no ranking.
+- Eles entram no evento como **convidados** (**Ingresso Obsidian**, nominal, pulseira Obsidian) e **falam no talk**. O ingresso deles não conta no ranking.
 - **Jantar de lançamento** na semana de 04/01/2027, antes de a venda abrir (11/01).
 - Cada embaixador recebe um **kit** (com a pulseira dele dentro) e um **link próprio** para divulgar.
 - Todos falam no evento, no **talk dos embaixadores** (35 min). O Dr. Bruno Velasco continua sendo o palestrante oficial.
@@ -24,8 +24,8 @@ Com só 5 a 6 embaixadores, três prêmios cobrem metade do grupo. Para ninguém
 
 ## 3. Regras (rascunho para a advogada)
 
-1. **O que conta:** cada ingresso **pago** comprado pelo link do embaixador, com pagamento confirmado e **sem reembolso depois de 7 dias** (o prazo de arrependimento da compra online).
-2. **Não contam:** o ingresso do próprio embaixador, ingressos gratuitos e convidados, e compras reembolsadas.
+1. **O que conta:** cada ingresso **Padrão pago** comprado pelo link do embaixador (**a confirmar:** cada ingresso conta 1; a dupla conta 2, por serem duas pessoas), com pagamento confirmado e **sem reembolso depois de 7 dias** (o prazo de arrependimento da compra online).
+2. **Não contam:** o ingresso do próprio embaixador, ingressos Obsidian (gratuitos) e convidados, e compras reembolsadas.
 3. **Quem vale como indicado:** profissional da área, com cadastro completo (nome, especialidade, telefone, Instagram).
 4. **Link único:** cada embaixador tem um link e um código. Vale o link usado na compra.
 5. **Período:** de 11/01 a 15/03. A data de corte é antes do evento para fechar o prazo de 7 dias. **Decisão sua:** as compras de 16/03 a 18/03 (lote 3) não entram no ranking, ou entram só se não houver reembolso até 22/03.
@@ -37,16 +37,16 @@ Com só 5 a 6 embaixadores, três prêmios cobrem metade do grupo. Para ninguém
 
 ## 4. O que esperar das indicações (hipóteses para trocar pela sua estimativa)
 
-Com 6 embaixadores (3 de alto potencial), e R$ 717 de valor médio por ingresso (média do Piso):
+Com 6 embaixadores (3 de alto potencial), e R$ 368 de valor médio por pessoa pagante (média ponderada do novo modelo, ver `meta-vendas.md`):
 
 | | Conservador | Alvo | Arrojado |
 |---|---|---|---|
 | Alto potencial (3) | 6 cada, 18 | 10 cada, 30 | 15 cada, 45 |
 | Demais (3) | 2 cada, 6 | 3 cada, 9 | 5 cada, 15 |
 | **Ingressos pelos embaixadores** | **24** | **39** | **60** |
-| Valor em ingressos | cerca de R$ 17 mil | cerca de R$ 28 mil | cerca de R$ 43 mil |
+| Valor em ingressos | cerca de R$ 9 mil | cerca de R$ 14 mil | cerca de R$ 22 mil |
 
-**Atenção:** esses ingressos **fazem parte** dos 50, 74 ou 85 do plano de vendas. Não são ingressos a mais. No cenário conservador, os embaixadores trariam quase metade do Piso (24 de 50), o que é muito. Vale ver com cada um o número realista.
+**Atenção:** esses ingressos **fazem parte** das 40, 60 ou 85 pessoas pagantes do plano de vendas. Não são ingressos a mais. No cenário conservador, os embaixadores trariam mais da metade do Piso (24 de 40), o que é muito. Vale ver com cada um o número realista.
 
 ## 5. Custo estimado da campanha (hipóteses, sem cotação)
 
@@ -59,7 +59,7 @@ Com 6 embaixadores (3 de alto potencial), e R$ 717 de valor médio por ingresso 
 
 O jantar de lançamento e os kits dos embaixadores **ficam fora desta conta**, por decisão sua.
 
-Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfego e brindes). Para a campanha se pagar só com ingressos, os embaixadores teriam que trazer cerca de **8 a 9 ingressos que não viriam sem eles**. Só a viagem (R$ 4 mil) se paga com cerca de 6 ingressos. O retorno maior vem dos contratos que esses doutores fecham com a Altta, mas essa conta ainda não foi feita. Com a viagem a R$ 3,5 a 4 mil, a viagem se paga com cerca de 6 ingressos, então o piso de 6 indicados do item 7 cobre o custo da viagem.
+Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfego e brindes). Para a campanha se pagar só com ingressos, os embaixadores teriam que trazer cerca de **16 a 18 pessoas pagantes que não viriam sem eles** (cerca de R$ 342 líquidos por pessoa no novo modelo). Só a viagem (R$ 4 mil) se paga com cerca de 12. O retorno maior vem dos contratos que esses doutores fecham com a Altta, mas essa conta ainda não foi feita. Com a viagem a R$ 3,5 a 4 mil, a viagem se paga com cerca de 11 a 12 pessoas pagantes, então o piso de 6 indicados do item 7 **não cobre sozinho** o custo da viagem no novo preço (o piso de 6 continua valendo; revisar se quiser subir).
 
 ## 6. Jantar de lançamento
 
@@ -69,7 +69,7 @@ Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfe
 |---|---|---|
 | Recepção e entrega do kit | 30 min | Cada um recebe a caixa, a pulseira e o cartão com link e QR |
 | Abertura | 10 min | Por que o Summit, o que se espera do ano |
-| O evento em detalhe | 15 min | Programa, planos e ingressos, o que cada embaixador diz ao convidar |
+| O evento em detalhe | 15 min | Programa, ingressos (Padrão e Obsidian) e dupla, o que cada embaixador diz ao convidar |
 | A campanha | 15 min | Prêmios, regras, como acompanhar o ranking |
 | Material e dúvidas | 20 min | Textos prontos, como usar o link, mensagens de WhatsApp |
 | Brinde e jantar | restante | Conversa livre |
@@ -90,5 +90,5 @@ Esse valor **não está nas verbas do plano** (infra R$ 20 mil, filmagem, tráfe
 2. O **corte do ranking** (15/03 ou depois).
 3. O **reconhecimento mínimo** para todos os embaixadores, sim ou não.
 4. **Quanto pode gastar** no total da campanha.
-5. ~~Os embaixadores ganham ingresso?~~ **Definido:** entram como convidados, com ingresso gratuito e a **pulseira Convidado** dentro do kit. Eles ocupam lugares dos cerca de 35 gratuitos e não contam entre os 10 a 12 prospects de venda.
+5. ~~Os embaixadores ganham ingresso?~~ **Definido:** entram como convidados, com o **Ingresso Obsidian** (gratuito) e a **pulseira Obsidian** dentro do kit. Eles ocupam lugares dos cerca de 35 gratuitos e não contam entre os 10 a 12 prospects de venda.
 6. Os **nomes e a estimativa** de cada embaixador.

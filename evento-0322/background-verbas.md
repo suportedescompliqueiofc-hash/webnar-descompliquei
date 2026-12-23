@@ -19,15 +19,17 @@
 
 Usando a verba recomendada (R$ 1.000 + R$ 4.000 de tráfego + R$ 4.500 de brindes = R$ 9.500 além da infra):
 
-| | Piso | Alvo | Arrojada |
+Novo modelo de ingressos (Padrão e Obsidian), cenários de 40, 60 e 85 pessoas pagantes (ver `meta-vendas.md`):
+
+| | Piso (40) | Alvo (60) | Arrojada (85) |
 |---|---|---|---|
-| Resultado dos ingressos antes das verbas novas | R$ 13.340 | R$ 31.688 | R$ 41.980 |
+| Resultado dos ingressos depois da infra e das taxas | −R$ 6.325 | R$ 512 | R$ 9.059 |
 | (–) Filmagem, tráfego e brindes | R$ 9.500 | R$ 9.500 | R$ 9.500 |
-| **Resultado dos ingressos** | **R$ 3.840** | **R$ 22.188** | **R$ 32.480** |
+| **Resultado dos ingressos** | **−R$ 15.825** | **−R$ 8.988** | **−R$ 441** |
 
-**Ponto de equilíbrio dos ingressos:** cerca de **45 ingressos pagos** (de 42, com as verbas mínimas, a 49, com as máximas). Antes das novas verbas era 30.
+**Ponto de equilíbrio dos ingressos:** cerca de **59 pessoas pagantes** só com a infra, e cerca de **87** com as verbas recomendadas, acima das 85 do cenário Arrojada. Antes (modelo Bronze, Prata e Ouro) eram 30 e 45 ingressos.
 
-Os contratos (25 a 30, ticket médio de R$ 6 mil) continuam sendo o centro do retorno: o conjunto de verbas novas custa menos de 2% do faturamento projetado de R$ 186 mil a R$ 247 mil.
+**O ingresso não paga o evento sozinho.** Os contratos (25 a 30, ticket médio de R$ 6 mil) são o centro do retorno: o déficit depois das verbas é coberto por 1 a 3 contratos, e o conjunto de verbas novas custa cerca de 5% do faturamento total projetado de R$ 165 mil a R$ 211 mil.
 
 ## 3. Filmagem e foto (R$ 1.000)
 
@@ -50,7 +52,7 @@ A divulgação principal continua vindo das bases (Altta, Dr. Bruno, Dr. Derek e
 - **Cerca de 25%:** teste de público novo semelhante ao dos clientes, durante o lote 1.
 - **Cerca de 15%:** reserva para as duas últimas semanas.
 
-Gatilho: se em 31/01 houver menos de 24 ingressos, decidir se a verba sobe para o teto de R$ 5.000.
+Gatilho: se em 31/01 houver menos de 17 pessoas pagantes, decidir se a verba sobe para o teto de R$ 5.000.
 
 ## 5. Brindes e kits
 
@@ -73,15 +75,13 @@ Pelo que encontrei, o padrão é **kit incluído no ingresso base**, e os nívei
 - Cartão com **QR do WhatsApp do evento** e QR para agendar o diagnóstico.
 - Estimativa: R$ 30 por pessoa, para 100 kits = **R$ 3.000**.
 
-**Kit Ouro** (10 pessoas): o kit básico em caixa de presente, mais um item personalizado. Estimativa: R$ 150 por pessoa = **R$ 1.500**.
-
-A diferença entre Bronze e Prata fica no **lugar e na experiência**, não no brinde.
+**Kit Ouro: saiu** com o fim dos planos Bronze, Prata e Ouro. Agora há um kit só, o de boas-vindas do Ingresso Padrão (conteúdo a confirmar). A linha de R$ 1.500 do kit Ouro fica sem destino definido; as contas atuais mantêm a verba de R$ 9,5 mil até o Arthur decidir se reduz ou reaproveita.
 
 | Opção | O que inclui | Custo |
 |---|---|---|
 | A. Enxuta | Kit básico para todos | R$ 3.000 |
-| **B. Recomendada** | Kit básico para todos + kit Ouro | **R$ 4.500** |
-| C. Cheia | Kit básico + item extra para a Prata (R$ 40 × 25) + kit Ouro | R$ 6.000 |
+| **B. Recomendada (modelo antigo, com kit Ouro)** | Kit básico para todos + kit Ouro | **R$ 4.500** (a rever) |
+| C. Cheia (modelo antigo) | Kit básico + item extra para a Prata (R$ 40 × 25) + kit Ouro | R$ 6.000 |
 
 ### Regras que eu usaria
 
@@ -112,8 +112,8 @@ Credenciamento às **17h**, início às **18h em ponto** e encerramento às **22
 
 ## 8. Pendências
 
-1. **Cotação** de filmagem, brindes (kit básico e Ouro) e confirmar quantidades.
+1. **Cotação** de filmagem, brindes (kit de boas-vindas) e confirmar quantidades.
 2. **Quem faz o tráfego** e a partir de qual data.
 3. **Número de WhatsApp** do evento e a ferramenta usada para as mensagens.
 4. **Briefing do evento** (programa com horários), que você disse que será estruturado depois.
-5. **Entrega do Ouro** (o que a Altta oferece nesse nível).
+5. **Entregáveis do Ingresso Padrão** e destino da verba do antigo kit Ouro.

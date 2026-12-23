@@ -1,121 +1,102 @@
-# Altta Summit — Planos e ingressos
+# Altta Summit — Ingressos
 
-> Versão 2 · 18/12/2026 · venda abre em 11/01
-> **Bronze, Prata e Ouro** definidos pelo Arthur em 18/12. O que está como "a definir" bloqueia a página de vendas.
+> Versão 3 · 23/12/2026 · venda abre em 11/01/2027
+> Modelo novo definido pelo Arthur: **dois ingressos** (Padrão e Obsidian). Substitui os planos Bronze, Prata e Ouro. Tudo que está marcado **a confirmar** é proposta e bloqueia a página de vendas até o Arthur decidir.
 
-## 1. Os três planos
+## 1. Visão geral
 
-| | **Bronze** | **Prata** | **Ouro** |
+O ingresso anterior ficou caro demais para um evento de 4 horas. A estrutura agora é simples:
+
+| | **Ingresso Padrão** | **Ingresso Obsidian** |
+|---|---|---|
+| Para quem | Venda pública | Convidados, nominal, por lista |
+| Preço | Por lote (seção 2), com a opção de levar mais uma pessoa da área | Não é vendido |
+| Quem entra | Qualquer profissional que compre | Clientes da base Altta/Obsidian, embaixadores e convidados da lista |
+| Pulseira | Padrão | Obsidian |
+
+**Dinâmica única do ingresso pago:** "leve mais uma pessoa da área e pague menos". Existe só **individual** ou **2 ingressos (dupla)**. Não há quarteto nem número fixo de vagas por plano. A lotação total continua em 120 lugares (cerca de 85 pagos e 35 gratuitos).
+
+## 2. Lotes e preços do Ingresso Padrão
+
+| | **Lote 1** (até 31/01) | **Lote 2** (01/02 a 28/02) | **Lote 3** (01/03 a 18/03) |
 |---|---|---|---|
-| Vagas | 50 | 25 | 10 |
-| Preço | R$ 397 · 597 · 697 (3 lotes) | R$ 697 · 797 · 897 (3 lotes) | R$ 1.997 (preço único) |
-| Acesso à noite (17h às 22h), comida e bebida | ✓ | ✓ | ✓ |
-| **Kit de boas-vindas** | ✓ | ✓ | **Kit premium** (caixa de presente, com item personalizado) |
-| **Guia de aplicação** | | ✓ Posicionamento e Aquisição | ✓ Posicionamento, Aquisição e Vendas |
-| **Replay do evento** | | ✓ | ✓ |
-| **Lugar na frente** | | ✓ | ✓ |
-| **Condição especial na mentoria do Dr. Bruno Velasco** | | | ✓ |
-| **Cobertura de foto e vídeo do evento com a participante (bônus)** | | | ✓ |
-| **Voucher de 35% para entrar na Altta** | | | ✓ |
+| **Individual** | R$ 297 | R$ 397 | R$ 497 |
+| **2 ingressos (dupla)** | R$ 497 | R$ 697 | R$ 897 |
+| Valor por pessoa na dupla | R$ 248,50 | R$ 348,50 | R$ 448,50 |
+| Quanto a segunda pessoa paga | R$ 200 | R$ 300 | R$ 400 |
+| Economia da dupla (R$) | R$ 97 | R$ 97 | R$ 97 |
+| Economia da dupla (%) | 16,3% | 12,2% | 9,8% |
 
-Definição do Arthur em 18/12, com a sugestão aceita para o Bronze e o Prata: **Bronze** = kit de boas-vindas; **Prata** = kit de boas-vindas, **Guia de Posicionamento e Aquisição**, **replay** e lugar na frente (que não tem custo e ajuda a justificar o salto de preço); **Ouro** = kit premium diferente, mais o que está acima. O Ouro inclui tudo do Prata.
+- **Lote 1:** valores dados pelo Arthur (R$ 297 individual; 2 ingressos por R$ 497).
+- **Lotes 2 e 3: a confirmar.** O Arthur deu os preços individuais (R$ 397 e R$ 497); o preço da dupla é extensão nossa, pela fórmula **dupla = 2 × individual − 97**, a mesma do lote 1.
+- A economia fixa de R$ 97 fica proporcionalmente menor a cada lote. Isso reforça comprar cedo. Se o Arthur quiser que a dupla mantenha o mesmo atrativo em %, o preço da dupla dos lotes 2 e 3 muda (decisão dele).
+- Quem compra o individual no lote 1 e depois quer levar alguém: a regra de "completar a dupla" depois da compra é **a confirmar**.
 
-**Replay entrou no Prata** (decisão do Arthur). Ele exige **autorização por escrito de todos os que falam** (Dr. Bruno, Dr. Derek, embaixadores, João e Arthur), uma captação de vídeo e áudio das falas e um lugar para hospedar. Ver a seção 6.
+## 3. Ingresso Padrão: o que entrega (a confirmar)
 
-**Opção ainda em aberto para o Prata:** *mesa com o palestrante*, que depende da disponibilidade e da autorização do palestrante.
+Proposta, a validar com o Arthur:
 
-**A confirmar no Ouro, do plano anterior:** mesa reservada e entrada sem fila no cenário de fotos.
+- **Acesso à noite:** credenciamento às 17h, início às 18h em ponto, fim às 22h, sem intervalo.
+- **Comida e bebida** durante o evento.
+- **Kit de boas-vindas.**
+- **Guia digital "Guia de Posicionamento, Aquisição e Vendas"**, enviado em até 2 dias depois do evento (detalhes em `material-de-aplicacao.md`).
 
-### Texto provisório do Ouro (para a página)
+Sem promessa de resultado. Só entram na página os itens confirmados.
 
-> **Ouro · 10 vagas.** Kit premium de boas-vindas, Guia de Posicionamento, Aquisição e Vendas, lugar na frente e mais: condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo sua no evento e um voucher de 35% para qualquer produto da Altta.
+## 4. Ingresso Obsidian (convidado)
 
-Sem promessa de resultado, e só com os itens confirmados.
+- **Não é vendido.** É nominal, por lista.
+- **Clientes da base Altta/Obsidian** confirmam apenas o nome.
+- **Embaixadores** entram por ele (ver `campanha-embaixadores.md`).
+- Hipótese de quantidade: cerca de 35 (10 a 12 prospects de venda, o resto família e embaixadores).
 
-## 2. O que falta definir em cada item do Ouro
+**Em aberto, sem decisão:** o que "Obsidian" significa exatamente (nome do ingresso, do nível de cliente, de outra coisa?) e se o cliente pode levar um convidado.
 
-| Item | O que falta definir | Atenção |
-|---|---|---|
-| **Todos os materiais do evento** | O que entra (gravação, slides, workbook), por quanto tempo e para quem | **Precisa de autorização por escrito** do Dr. Bruno, do Dr. Derek e dos embaixadores para distribuir a gravação e os slides |
-| **Condição na mentoria do Dr. Bruno** | O desconto ou condição, a validade e quem concede | Os termos são do Dr. Bruno e ficam **fora deste chat**. Precisa estar acordado por escrito antes de aparecer na página |
-| **Cobertura de foto e vídeo (bônus)** | **Escopo definido:** é a cobertura do evento. A equipe da Altta registra as participantes do Ouro em foto e vídeo ao longo da noite. Falta definir: o que cada uma recebe (por exemplo fotos e um vídeo curto com ela), o prazo de entrega e os momentos de captação (credenciamento, cenário de fotos, palestras) | Com uma equipe só, a verba de R$ 1 mil precisa cobrir a cobertura geral e essas 10 participantes. Combinar uma lista de momentos para ninguém ficar de fora. Termo de imagem assinado |
-| **Voucher de 35%** | **Definido:** vale para **qualquer produto da Altta**. Sem outras regras, por decisão do Arthur | O desconto vale sobre o produto escolhido. Se não houver prazo, o termo do ingresso deve dizer isso com clareza |
+## 5. O que saiu do ingresso
 
-### Impacto do voucher na meta
+Antes (Bronze, Prata, Ouro), e **não fazem mais parte do ingresso**:
 
-Como o voucher vale para qualquer produto, o desconto acompanha o preço de cada um. Com o ticket médio de referência de R$ 6 mil, Com 35% de desconto, cada Ouro que fechar paga **R$ 3.900**, e não R$ 6.000 (R$ 2.100 a menos).
+- lugar privilegiado;
+- kit premium;
+- voucher de 35% para entrar na Altta;
+- cobertura de foto e vídeo com a participante;
+- condição especial na mentoria do Dr. Bruno Velasco;
+- replay (depende de autorização por escrito de todos os palestrantes; fica como **decisão em aberto**, não como entregável);
+- versões diferentes do guia (agora há um guia só).
 
-Se os 10 Ouro fecharem usando o voucher, o valor contratado é de **R$ 39 mil, contra R$ 60 mil** sem desconto, ou seja, R$ 21 mil a menos. São clientes que talvez não comprassem sem o desconto, então o voucher pode somar volume, mas a conta da meta (25 a 30 contratos a R$ 6 mil) precisa considerar quantos serão a R$ 3.900.
+**Possibilidade, sem decisão:** o voucher e a condição na mentoria podem virar **oferta pós-evento, no pitch**. Isso é decisão do Arthur. Nada disso aparece na página como entregável do ingresso. O Dr. Bruno aparece apenas como palestrante.
 
-## 3. Preço e custo do Ouro
+## 6. Cartões de entregáveis (texto para a página)
 
-Receita do Ouro: 10 × R$ 1.997 = **R$ 19.970** (R$ 18.570 depois de 7% de taxas, estimativa).
+> Formato: título em maiúsculas e uma linha. Tudo **a confirmar** antes de publicar.
 
-Para saber se o preço fecha, preencher:
+### INGRESSO PADRÃO · lote 1 · R$ 297 (2 ingressos: R$ 497)
+- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, das 18h às 22h.
+- **COMIDA E BEBIDA** · Para você aproveitar a noite toda, sem intervalo.
+- **KIT DE BOAS-VINDAS** · Itens preparados para acompanhar a sua noite no evento.
+- **GUIA DE POSICIONAMENTO, AQUISIÇÃO E VENDAS** · Guia digital para colocar em prática, na sua clínica, o que você viu no Summit. Enviado em até 2 dias depois do evento.
+- **LEVE MAIS UMA PESSOA DA ÁREA E PAGUE MENOS** · Dois ingressos juntos saem mais baratos do que dois individuais.
 
-| Item | Valor de mercado (para ancorar) | Custo para entregar |
-|---|---|---|
-| Cobertura de foto e vídeo com a participante | R$ ___ | R$ ___ por pessoa |
-| Materiais do evento | | |
-| Condição na mentoria do Dr. Bruno | | quem arca: ___ |
-| Voucher de 35% (qualquer produto) | R$ 2.100 sobre R$ 6.000 | desconto na venda |
+Nos lotes 2 e 3, trocar o preço no título.
 
-A página pode mostrar o **valor total dos itens** e o preço de R$ 1.997 ao lado, mas só com valores de mercado reais (nada de preço "de" inventado).
+## 7. Regras do termo de compra (proposta)
 
-## 4. Regras gerais (proposta)
-
-- **Reembolso:** compras online têm direito de arrependimento de 7 dias. Confirmar com a advogada parceira a regra do evento.
+- **Cancelamento:** compras online têm direito de arrependimento em até **7 dias** (CDC). Confirmar com a advogada parceira a regra para evento com data marcada.
 - **Cancelamento pela Altta:** reembolso integral.
+- **Dupla:** o direito de arrependimento vale por compra. Regra para cancelar só um dos dois ingressos: **a confirmar**.
 - **Troca de nome:** permitida até 7 dias antes, pela página ou pelo WhatsApp do evento.
 - **Cadastro:** nome, WhatsApp, Instagram, especialidade, faixa de faturamento, consentimento de contato por parceiros (LGPD), termo de imagem e restrição alimentar.
+- **Rever o termo** para tirar qualquer menção a planos, replay, cobertura e voucher como itens do ingresso.
 
-## 5. Perguntas para fechar
+## 8. Perguntas em aberto
 
-1. ~~Material do evento (Prata) e todos os materiais (Ouro)~~ **Definido:** Prata recebe o Guia de Posicionamento e Aquisição, e o Ouro o Guia de Posicionamento, Aquisição e Vendas. Detalhes em `material-de-aplicacao.md`.
-2. **Kit premium do Ouro:** o que vai nele? Sugestão: o kit básico em caixa de presente, com um item personalizado (cerca de R$ 150 por Ouro, ou R$ 1.500 para os 10).
-3. **Cobertura de foto e vídeo:** o que cada Ouro recebe e em quanto tempo.
-4. **Mesa com o palestrante:** entra no Prata?
-5. **Replay:** por quantos dias fica disponível e onde será hospedado?
-
-## 6. O que o replay exige
-
-- **Captação das falas.** São cerca de 3 horas de conteúdo (abertura, palestra do Dr. Bruno, talk, palestra do João e os pitches). A verba de foto e vídeo é de R$ 1 mil, pensada para fotos, depoimentos e cortes curtos. **Não cobre a gravação completa** com câmera, áudio limpo e edição básica. Precisa de um profissional dedicado ou de verba extra.
-- **Autorização por escrito** de cada pessoa que aparece, inclusive para a venda do replay.
-- **O que entra no replay:** decidir se o pitch do Dr. Bruno e o pitch da Altta ficam dentro ou são cortados.
-- **Onde hospedar** e como liberar o acesso só para o Prata e o Ouro (link privado ou plataforma de cursos).
-- **Prazo de acesso** (por exemplo 30 dias, ou sem prazo) e **quando é entregue** (por exemplo em até 7 dias depois do evento).
-
-## 7. Cartões de entregáveis (texto para a página)
-
-> Versão de 18/12/2026. Formato: título curto em maiúsculas e uma linha de explicação. Cada plano repete a lista completa. Preços do lote 1.
-
-### BRONZE · lote 1 · R$ 397
-- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
-- **KIT DE BOAS-VINDAS BRONZE** · Itens preparados para acompanhar a sua noite no evento.
-
-### PRATA · lote 1 · R$ 697
-- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
-- **KIT DE BOAS-VINDAS PRATA** · Itens preparados para acompanhar a sua noite no evento.
-- **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
-- **GUIA DE POSICIONAMENTO E AQUISIÇÃO** · O plano de 30 dias para colocar em prática, na sua clínica, o que você viu no Summit: exercícios, modelos e checklists.
-- **REPLAY** · Acesso à gravação do evento depois da noite.
-
-### OURO · R$ 1.997 · 10 vagas
-- **ACESSO AO ALTTA SUMMIT** · Uma noite de conteúdo e conexões com profissionais da harmonização, com comida e bebida.
-- **KIT PREMIUM OURO** · Itens preparados em caixa de presente, com um item personalizado.
-- **LUGAR PRIVILEGIADO** · Localização próxima ao palco.
-- **GUIA DE POSICIONAMENTO, AQUISIÇÃO E VENDAS** · O plano de 30 dias, agora com vendas: exercícios, modelos de atendimento e checklists para posicionar, atrair e vender melhor.
-- **REPLAY** · Acesso à gravação do evento depois da noite.
-
-**Bônus exclusivos do Ouro**
-- **VOUCHER ALTTA 35%** · Desconto para qualquer produto da Altta.
-- **COBERTURA DE FOTO E VÍDEO** · A equipe da Altta registra você durante o evento.
-- **CONDIÇÃO ESPECIAL NA MENTORIA DO DR. BRUNO VELASCO** · Só entra com o acordo por escrito dele.
-
-### Observações para o time da página
-- Use "Recomendado" (e não "O mais escolhido") até haver dado de venda.
-- Só mostre preço "de" se esse preço já foi praticado de verdade.
-- O prazo do replay e o conteúdo do kit premium ainda estão em definição.
-
-### Nota sobre o Ouro (18/12)
-O **Attlas por 2 meses** e a **consultoria estratégica** saíram do Ouro, porque fazem parte do pitch da Altta no evento e ficariam incongruentes como bônus do ingresso. O Ouro fica com kit premium, Guia completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno.
+1. O Arthur aprova os **entregáveis do Ingresso Padrão** da seção 3?
+2. Preço da **dupla nos lotes 2 e 3** (R$ 697 e R$ 897, pela fórmula) e se a economia deve ser fixa em R$ 97 ou proporcional.
+3. O que "**Obsidian**" significa exatamente?
+4. O cliente com Ingresso Obsidian **pode levar um convidado**?
+5. **Replay:** haverá? Exige autorização por escrito de todos os palestrantes, captação completa (a verba de R$ 1 mil não cobre), hospedagem e prazo de acesso.
+6. **Voucher e condição na mentoria** viram oferta pós-evento no pitch? Decisão do Arthur.
+7. **Pulseiras:** se já foram mandadas para produção, avisar o fornecedor antes (agora 2 tipos).
+8. **Kit de boas-vindas:** conteúdo e custo do kit único.
+9. Regra para cancelar só um ingresso da dupla e para completar a dupla depois.
+10. Compra de dupla: as duas pessoas preenchem o cadastro individualmente?

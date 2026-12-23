@@ -1,106 +1,112 @@
 # Altta Summit — Plano de vendas (ingressos + novos contratos)
 
-> Versão 3 · 15/12/2026 · gráfico em `meta-vendas.png`
-> Projeções para validar com o ritmo real. Bronze, Prata e Ouro = Base, Ascensão e Topo.
+> Versão 4 · 23/12/2026 · novo modelo de ingressos (Padrão e Obsidian)
+> Projeções para validar com o ritmo real. Gráfico em `meta-vendas.png`: **gráfico a regenerar** (o arquivo atual ainda mostra os planos antigos).
+
+**Em uma frase: o ingresso agora não paga o evento sozinho. Quem paga é o contrato.** O equilíbrio só da infra fica em cerca de **60 pessoas pagantes**; com as verbas (filmagem, tráfego e brindes, cerca de R$ 9,5 mil) passa de **85**, ou seja, o ingresso nunca cobre tudo. O resto vem dos contratos fechados depois do evento.
+
+## Hipóteses do modelo (todas a validar)
+
+- **40%** das pessoas pagantes compram em **dupla** e **60%** individual.
+- As vendas se distribuem **35% no lote 1, 40% no lote 2 e 25% no lote 3**.
+- Valor médio por pessoa no lote = 0,6 × individual + 0,4 × (preço da dupla ÷ 2).
+- Preços da dupla dos lotes 2 e 3 **a confirmar** (fórmula 2 × individual − 97).
+- Taxas de 7%, infra fixa de R$ 20 mil (já com comida e bebida) e verbas de R$ 9,5 mil nas contas atuais.
+- Cenários por número de **pessoas pagantes** (não por ingressos): Piso 40, Alvo 60, Arrojada 85. Mais cerca de 35 lugares gratuitos (Obsidian).
+
+| | Lote 1 | Lote 2 | Lote 3 |
+|---|---|---|---|
+| Individual | R$ 297 | R$ 397 | R$ 497 |
+| Dupla (2 ingressos) | R$ 497 | R$ 697 | R$ 897 |
+| **Valor médio por pessoa** | **R$ 277,60** | **R$ 377,60** | **R$ 477,60** |
+| Peso nas vendas | 35% | 40% | 25% |
+
+Valor médio ponderado: **R$ 367,60 por pessoa pagante**.
 
 ## O plano
 
 | | **Piso** | **Alvo** | **Arrojada** |
 |---|---|---|---|
-| **Ingressos Bronze** (R$ 397 / 597 / 697) | 32 | 45 | 50 |
-| **Ingressos Prata** (R$ 697 / 797 / 897) | 12 | 21 | 25 |
-| **Ingressos Ouro** (R$ 1.997) | **6** | **8** | **10** |
-| **Total de ingressos pagos** | 50 | 74 | 85 |
-| **Valor total dos ingressos** | **R$ 35.850** | **R$ 55.578** | **R$ 66.645** |
-| **Novos contratos** | 25 | 28 | 30 |
-| Ticket médio | R$ 6.000 | R$ 6.000 | R$ 6.000 |
-| **Valor dos contratos** | **R$ 150.000** | **R$ 168.000** | **R$ 180.000** |
-| **Faturamento total projetado** | **R$ 185.850** | **R$ 223.578** | **R$ 246.645** |
+| **Pessoas pagantes** | 40 | 60 | 85 |
+| Por lote (1 / 2 / 3) | 14 / 16 / 10 | 21 / 24 / 15 | 30 / 34 / 21 |
+| **Receita bruta dos ingressos** | **R$ 14.704** | **R$ 22.056** | **R$ 31.246** |
+| (–) Taxas (7%) | R$ 1.029 | R$ 1.544 | R$ 2.187 |
+| **Líquido após taxas** | **R$ 13.675** | **R$ 20.512** | **R$ 29.059** |
+| (–) Infra fixa | R$ 20.000 | R$ 20.000 | R$ 20.000 |
+| **Resultado depois da infra** | **−R$ 6.325** | **+R$ 512** | **+R$ 9.059** |
+| (–) Verbas (filmagem, tráfego, brindes) | R$ 9.500 | R$ 9.500 | R$ 9.500 |
+| **Resultado depois das verbas** | **−R$ 15.825** | **−R$ 8.988** | **−R$ 441** |
+| Contratos de R$ 6 mil que cobrem o déficit | 3 | 2 | 1 |
+| Novos contratos (meta) | 25 | 28 | 30 |
+| Valor dos contratos (ticket médio R$ 6 mil) | R$ 150.000 | R$ 168.000 | R$ 180.000 |
+| **Faturamento total projetado** (ingressos + contratos) | **R$ 164.704** | **R$ 190.056** | **R$ 211.246** |
 
-**Meta:** no mínimo **25 a 30 novos contratos** a R$ 6 mil de ticket médio, mais os ingressos, somando **R$ 186 mil a R$ 247 mil** de faturamento (cerca de R$ 224 mil no Alvo). Mínimo de **6 ingressos Ouro** em qualquer cenário.
+**Ponto de equilíbrio dos ingressos** (por pessoa pagante, R$ 367,60 × 0,93 = R$ 341,87 líquidos):
 
-## Detalhe dos ingressos por lote
+- **Só a infra (R$ 20 mil):** cerca de **59 pessoas pagantes**.
+- **Infra + verbas (R$ 29,5 mil):** cerca de **87 pessoas pagantes**, acima do máximo de 85. Mesmo no cenário Arrojada o ingresso não cobre tudo.
 
-| Tipo | Lote 1 (11/01 a 31/01) | Lote 2 (01/02 a 28/02) | Lote 3 (01/03 a 18/03) |
-|---|---|---|---|
-| Bronze | R$ 397 | R$ 597 | R$ 697 |
-| Prata | R$ 697 | R$ 797 | R$ 897 |
-| Ouro | R$ 1.997 (preço único, 10 vagas) | | |
+Comparação com o modelo anterior: o equilíbrio era de cerca de 30 ingressos (só infra) e 45 (com verbas). O preço médio caiu de cerca de R$ 750 para R$ 368 por pessoa, e o ingresso deixou de ser fonte de resultado. Se parceiros entrarem (cotas de R$ 3.500 cada, hipótese), cada cota cobre cerca de 10 pessoas pagantes.
 
-Mix por lote nos cenários (Bronze L1/L2/L3 · Prata L1/L2/L3):
-
-| | Bronze | Prata |
-|---|---|---|
-| Piso | 20 / 12 / 0 | 8 / 4 / 0 |
-| Alvo | 20 / 20 / 5 | 8 / 10 / 3 |
-| Arrojada | 20 / 20 / 10 | 8 / 10 / 7 |
-
-## O que sobra de cada parte
-
-| | Piso | Alvo | Arrojada |
-|---|---|---|---|
-| Ingressos (valor) | R$ 35.850 | R$ 55.578 | R$ 66.645 |
-| (–) Infra fixa (com comida e bebida) | R$ 20.000 | R$ 20.000 | R$ 20.000 |
-| (–) Taxas de plataforma e cartão (7%) | R$ 2.510 | R$ 3.890 | R$ 4.665 |
-| **Resultado dos ingressos** | **R$ 13.340** | **R$ 31.688** | **R$ 41.980** |
-| Contratos em caixa (≈ 67% do valor, referência do jantar) | ≈ R$ 100 mil | ≈ R$ 113 mil | ≈ R$ 121 mil |
-
-Ponto de equilíbrio dos ingressos: **30 ingressos pagos**, descontando só a infra e as taxas. Com a verba recomendada de filmagem, tráfego e brindes (R$ 9,5 mil), o resultado dos ingressos cai para **R$ 3,8 mil, R$ 22,2 mil e R$ 32,5 mil** e o equilíbrio sobe para cerca de **45 ingressos pagos** (ver `background-verbas.md`).
+**Meta de contratos:** no mínimo **25 a 30 novos contratos** a R$ 6 mil, somando **R$ 165 mil a R$ 211 mil** de faturamento total projetado (cerca de R$ 190 mil no Alvo). O contrato é o que paga o evento.
 
 ## Atenção: a conversão exigida é alta
 
-Dos 35 lugares gratuitos, **no máximo 10 a 12 são oportunidades de venda** (convidados qualificados). Os demais são família e não entram na conta de venda. Quem pode comprar na sala, então, é: pagantes presentes + cerca de 11 prospects gratuitos (60% a 70% de presença, ≈ 7 pessoas).
+Dos 35 lugares gratuitos, **no máximo 10 a 12 são oportunidades de venda** (convidados qualificados). Os demais são família e embaixadores e não entram na conta de venda. Quem pode comprar na sala é: pagantes presentes + cerca de 7 prospects gratuitos presentes (de 10 a 12, com 60% a 70% de presença).
 
 | | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Pagantes presentes (≈ 87% dos pagantes) | ≈ 44 | ≈ 64 | ≈ 74 |
-| Prospects gratuitos presentes (≈ 7) | ≈ 7 | ≈ 7 | ≈ 7 |
-| **Pessoas aptas a comprar** | **≈ 51** | **≈ 72** | **≈ 81** |
+| Pessoas pagantes | 40 | 60 | 85 |
+| Pagantes presentes (≈ 87%) | ≈ 35 | ≈ 52 | ≈ 74 |
+| Prospects gratuitos presentes | ≈ 7 | ≈ 7 | ≈ 7 |
+| **Pessoas aptas a comprar** | **≈ 42** | **≈ 59** | **≈ 81** |
 | Contratos da meta | 25 | 28 | 30 |
-| **Conversão necessária** | **≈ 49%** | **≈ 39%** | **≈ 37%** |
+| **Conversão necessária** | **≈ 60%** | **≈ 47%** | **≈ 37%** |
 
-No jantar foram 5 fechamentos para 9 presentes (56%), numa sala pequena e aquecida. Numa sala de 51 a 81 pessoas aptas, 37% a 49% é muito exigente.
+No jantar foram 5 fechamentos para 9 presentes (56%), numa sala pequena e aquecida. Em uma sala de 42 a 81 pessoas, 37% a 60% é muito exigente. Com o ingresso mais barato, menos gente paga e a sala fica menor; quanto menos pagantes, mais difícil bater a meta de contratos.
 
 **O que sai com conversões mais realistas (hipóteses):**
 
-| Conversão sobre as pessoas aptas | Piso (51) | Alvo (72) | Arrojada (81) |
+| Conversão sobre as pessoas aptas | Piso (42) | Alvo (59) | Arrojada (81) |
 |---|---|---|---|
-| 25% | 13 contratos | 18 | 20 |
-| 30% | 15 contratos | 22 | 24 |
-| 35% | 18 contratos | 25 | 28 |
+| 25% | 10 contratos | 15 | 20 |
+| 30% | 13 contratos | 18 | 24 |
+| 35% | 15 contratos | 21 | 28 |
 
-A 30% de conversão, o faturamento total (ingressos + contratos a R$ 6 mil) fica em cerca de **R$ 130 mil (Piso), R$ 194 mil (Alvo) e R$ 218 mil (Arrojada)**. Chegar a 25 a 30 contratos pede um cenário Alvo ou Arrojada com conversão acima de 35%, ou contratos vindos de fora da sala.
+A 30% de conversão, o faturamento total (ingressos + contratos a R$ 6 mil) fica em cerca de **R$ 93 mil (Piso), R$ 130 mil (Alvo) e R$ 175 mil (Arrojada)**. Nesses números, cobrir o déficit das verbas (1 a 3 contratos) é fácil; o difícil é chegar a 25 a 30 contratos. Isso pede cenário Arrojada com conversão acima de 35%, ou contratos vindos de fora da sala.
 
 **Como aproximar da meta:**
 
 - **Cabines de diagnóstico** durante o evento, com a call de fechamento já marcada.
 - **Calls antes do evento** com quem comprou ingresso, usando o faturamento informado no cadastro.
 - **Fechamento por ligação nos 7 dias seguintes**, inclusive para quem comprou e não foi, e para leads da comunidade do WhatsApp.
-- **Mais pagantes na sala:** cada ingresso a mais aumenta o público apto.
+- **Mais pagantes na sala:** a dinâmica da dupla ("leve mais uma pessoa da área") serve a isso.
 - **Acompanhar de onde vem cada contrato** (presente, ausente, prospect gratuito), para ajustar a meta ao longo da venda.
 
-## Marcos de venda de ingressos (cenário Alvo)
+## Marcos de venda de pessoas pagantes (cenário Alvo, 60 pessoas)
 
-| Marco | Bronze | Prata | Ouro | Total acumulado | Receita acumulada |
-|---|---|---|---|---|---|
-| 31/01 | 20 | 8 | 2 | 30 | R$ 17.510 |
-| 28/02 | 40 | 18 | **6** | 64 | R$ 45.408 |
-| 18/03 | 45 | 21 | 8 | 74 | R$ 55.578 |
+| Marco | Pessoas acumuladas | Receita bruta acumulada |
+|---|---|---|
+| 31/01 (fim do lote 1) | 21 | R$ 5.830 |
+| 28/02 (fim do lote 2) | 45 | R$ 14.892 |
+| 18/03 (fim do lote 3) | 60 | R$ 22.056 |
 
-Ritmo médio: cerca de 10 ingressos por semana no lote 1, 8 a 9 no lote 2 e 4 no lote 3.
+Ritmo médio: cerca de 7 pessoas por semana no lote 1, 6 no lote 2 e 6 no lote 3.
 
 ## Gatilhos de alerta
 
 | Marco | Se estiver abaixo de | O que fazer |
 |---|---|---|
-| 31/01 | 24 ingressos | Reforçar tráfego e contato direto com a base |
-| 28/02 | 50 ingressos ou menos de 6 Ouro | Ligar para os clientes de maior potencial, rever a oferta Ouro |
-| 10/03 | 60 ingressos | Intensificar a divulgação e a ligação para a base (os gratuitos são só 10 a 12 prospects e o resto é família) |
+| 31/01 | 17 pessoas | Reforçar tráfego e contato direto com a base, destacar a dupla |
+| 28/02 | 36 pessoas | Ligar para os clientes de maior potencial e rever a oferta e o preço da dupla |
+| 10/03 | 48 pessoas | Intensificar a divulgação e a ligação para a base (os gratuitos são só 10 a 12 prospects e o resto é família) |
 
 ## Pendências
 
-1. **Detalhar o Ouro** (itens e escopos definidos em 18/12; falta o custo de entrega). O voucher de 35%, válido para qualquer produto, reduz o ticket dos Ouro que fecharem de R$ 6.000 para R$ 3.900. Ver `planos-e-ingressos.md`.
-2. **Tamanho da base**, para dimensionar o tráfego pago (não incluído).
-3. **Taxa real** da plataforma de ingresso.
-4. **O que os R$ 20 mil cobrem** (espaço, comida e bebida, som, decoração, equipe).
-5. **Time de vendas do dia:** quantas pessoas e como será o fluxo de diagnóstico.
+1. **Confirmar com o Arthur os preços da dupla nos lotes 2 e 3** (R$ 697 e R$ 897 são nossa extensão).
+2. **Validar as hipóteses** de 40% de duplas e 35/40/25 de distribuição por lote com o ritmo real de venda.
+3. **Tamanho da base**, para dimensionar o tráfego pago (não incluído).
+4. **Taxa real** da plataforma de ingresso.
+5. **O que os R$ 20 mil cobrem** (espaço, comida e bebida, som, decoração, equipe).
+6. **Time de vendas do dia:** quantas pessoas e como será o fluxo de diagnóstico.
+7. **Regenerar o gráfico** `meta-vendas.png`.

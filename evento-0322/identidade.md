@@ -66,13 +66,14 @@ Manter a dupla já usada no jantar, para a Altta continuar reconhecível:
 - **Movimento:** subida, revelação lenta, nada de transições rápidas.
 - **Som:** os efeitos que já criamos para a página do jantar (riser que termina num impacto grave e whoosh) servem de referência de "subida até o cume".
 
-## 8. Planos e lotes (sugestão de nomes)
+## 8. Ingressos e lotes (nomes)
 
-| Plano | Nome | Sentido |
+| Ingresso | Nome | Sentido |
 |---|---|---|
-| 1 | **Base** | O acampamento base, o ponto de partida |
-| 2 | **Ascensão** | A subida, mais proximidade com o palestrante |
-| 3 | **Topo** | O cume, a experiência completa |
+| Venda pública | **Padrão** | O ingresso de todos |
+| Convidado | **Obsidian** | Nominal, por lista (significado exato em aberto) |
+
+Os nomes Base, Ascensão e Topo (e Bronze, Prata e Ouro) foram descartados com o fim dos planos.
 
 Lotes (opcional): **Campo 1**, **Campo 2**, **Campo 3**, como os acampamentos de uma expedição.
 
@@ -85,7 +86,7 @@ Lotes (opcional): **Campo 1**, **Campo 2**, **Campo 3**, como os acampamentos de
 | Ingresso e credencial | A credencial pode se chamar **"expedição"**, com o nome do participante |
 | Convites e stories | Templates em preto e dourado |
 | Slides e cenário do palco | Linhas de altitude, o logo grande, boa leitura à distância |
-| Sinalização do espaço | Entrada, credenciamento, cabines de diagnóstico, áreas por plano |
+| Sinalização do espaço | Entrada, credenciamento, cabines de diagnóstico |
 | Kit e brindes | A DEFINIR |
 | Lower thirds e abertura do vídeo | Para o aftermovie e os cortes |
 

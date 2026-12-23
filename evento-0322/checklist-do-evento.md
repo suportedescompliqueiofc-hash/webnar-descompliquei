@@ -11,7 +11,7 @@
 ☐ **P1 · Logo em vetor** (PDF, SVG, AI ou CDR) e confirmar a **paleta oficial** (verde floresta `#10241C`, creme `#F2ECDD`, dourado `#C9A961`, dourado escuro `#8A7A45`).
 ☐ **P2 · Mural da turma.** Entra ou não? Se entrar, incluir no cadastro o consentimento de imagem.
 ☐ **P2 · Sem placas na parede.** Confirmado: as paredes ficam livres. Decidir se haverá algum cenário de foto em pé (opcional).
-☐ **P2 · Padronizar os nomes dos planos** (Bronze, Prata e Ouro). Alguns documentos ainda dizem Base, Ascensão e Topo.
+☐ **P2 · Padronizar os nomes dos ingressos** (Padrão e Obsidian) em todos os documentos e na página.
 ☐ **P2 · Atualizar a arte do auditório.** O render mostra "Evento Altta 2027" e o nome definido é Altta Summit.
 ☐ **P2 · Auditório.** O render mostra mesas escolares com caderno, e o programa tem um talk com cadeiras no palco. Definir o layout da sala.
 
@@ -56,16 +56,18 @@
 ## 4. Ingressos, página e cadastro
 
 ☐ **P1 · Plataforma de ingresso** e **taxa real** (hoje estimada em 7%).
-☐ **P1 · Detalhar o Ouro.** O Ouro agora tem kit premium, Guia completo (com Vendas), lugar privilegiado, replay, voucher de 35%, cobertura de foto e vídeo e a condição na mentoria do Dr. Bruno (o Attlas por 2 meses e a consultoria saíram, porque são o pitch da Altta). Falta o que cada Ouro recebe na cobertura, o custo de entrega e o conteúdo do kit premium. Ver `planos-e-ingressos.md`.
-☐ **P2 · Kits.** Bronze e Prata têm o kit de boas-vindas definido, e o Ouro tem um kit premium, a detalhar.
-☑ **Preço do lote 1 definido:** Bronze R$ 397 (lotes 2 e 3: R$ 597 e R$ 697).
-☐ **P1 · Política de reembolso e cancelamento.**
+☐ **P1 · Definir os entregáveis do Ingresso Padrão** (acesso 17h às 22h, comida e bebida, kit de boas-vindas e guia digital em até 2 dias). Proposta a confirmar com o Arthur. Ver `planos-e-ingressos.md`.
+☐ **P1 · Decidir o replay.** Exige autorização por escrito de todos os palestrantes, captação completa e hospedagem. Hoje não é entregável.
+☐ **P1 · Tratar o Obsidian.** Definir o significado do nome, se o cliente pode levar um convidado e como a lista nominal é confirmada.
+☐ **P2 · Kit de boas-vindas único.** Definir conteúdo e cotação.
+☑ **Preços por lote definidos pelo Arthur:** individual R$ 297, R$ 397 e R$ 497; lote 1 com 2 ingressos por R$ 497. **A confirmar:** dupla dos lotes 2 e 3 (R$ 697 e R$ 897).
+☐ **P1 · Política de reembolso e cancelamento.** Rever o texto do termo de compra para o novo modelo (sem plano, replay, voucher ou cobertura como itens do ingresso; regra para a dupla).
 ☐ **P1 · Cadastro do ingresso.** Nome, WhatsApp, Instagram, especialidade, **faixa de faturamento**, **consentimento de contato por parceiros (LGPD)**, termo de imagem e restrição alimentar.
 ☐ **P1 · Página do evento e checkout** com quem vai construir (use os documentos como escopo).
-☐ **P2 · Datas e quantidades dos lotes** conferidas (11/01, 01/02 e 01/03; Bronze 50, Prata 25 e Ouro 10).
+☐ **P2 · Datas e quantidades dos lotes** conferidas (11/01, 01/02 e 01/03; sem número fixo de vagas por plano).
 ☐ **P2 · 35 gratuidades.** Lista nominal: 10 a 12 prospects e o resto família.
 ☐ **P2 · Links por divulgador** (Altta, Dr. Bruno, Dr. Derek, clientes) para medir quem vende.
-☐ **P3 · Pulseira por tipo** controlada na lista do check-in.
+☐ **P3 · Pulseira por tipo** (Padrão e Obsidian) controlada na lista do check-in.
 
 ## 5. Divulgação
 
@@ -102,8 +104,9 @@
 ☐ **P1 · Fornecedor das pulseiras.** Orçamento, prova digital da arte e amostra da cor.
 ☐ **P1 · Prazo de entrega** (sugestão: 01/03).
 ☐ **P2 · Numeração na tag branca** com ou sem custo extra, decidindo se o controle fica ali.
-☐ **P2 · Kit.** Caderno, caneta, credencial com cordão e cartões, e a cotação dos kits básicos e do Ouro.
-☐ **P2 · Quantidades.** 135 pulseiras e cerca de 100 kits, com a família só em credencial.
+☐ **P2 · Kit.** Caderno, caneta, credencial com cordão e cartões, e a cotação do kit de boas-vindas.
+☐ **P1 · Avisar o fornecedor das pulseiras.** Agora são 2 tipos, Padrão e Obsidian. Se o pedido já foi para produção, avisar antes do prazo da mudança.
+☐ **P2 · Quantidades.** Hipótese: cerca de 85 pulseiras Padrão e 35 Obsidian (antes eram 135, com Ouro 12, Prata 28, Bronze 55 e Convidado 40) e cerca de 100 kits, com a família só em credencial.
 ☐ **P3 · Cartão de boas-vindas** assinado dentro do kit.
 
 ## 9. Foto e vídeo
@@ -111,7 +114,7 @@
 ☐ **P2 · Profissional contratado** dentro de R$ 1.000, com escopo claro (fotos, depoimentos e cortes curtos).
 ☐ **P2 · Fotógrafo no cenário de fotos e no credenciamento** nos primeiros 60 minutos.
 ☐ **P2 · Lista de depoimentos** (6 a 10 pessoas) e as perguntas.
-☐ **P1 · Replay (Prata e Ouro).** Captação completa das falas (a verba de R$ 1 mil não cobre), autorização por escrito de quem fala, onde hospedar, prazo de acesso e data de entrega.
+☐ **P1 · Replay (decisão em aberto, não é entregável do ingresso).** Captação completa das falas (a verba de R$ 1 mil não cobre), autorização por escrito de quem fala, onde hospedar, prazo de acesso e data de entrega.
 ☐ **P3 · Entrega das fotos** por WhatsApp ou QR code depois do evento.
 
 ## 10. Jurídico, fiscal e conformidade
@@ -160,10 +163,10 @@
 ☐ **P1 · Definir o regulamento** (piso de 6 indicados já definido; falta o corte do ranking, o desempate e o prêmio se ninguém chegar a 6) e mandar para a advogada.
 ☐ **P1 · Confirmar a cotação da viagem ao Beto Carrero** (3 pessoas, estimada em R$ 3,5 a 4 mil).
 ☐ **P1 · Escolher a data do jantar de lançamento** (semana de 04/01/2027) e confirmar os 5 a 6 embaixadores.
-☐ **P2 · Kit do embaixador:** caixa, carta, cartão com link e QR, pulseira Convidado e textos prontos.
+☐ **P2 · Kit do embaixador:** caixa, carta, cartão com link e QR, pulseira Obsidian e textos prontos.
 ☐ **P2 · Link único por embaixador** na plataforma de ingressos.
 ☐ **P2 · Definir o prêmio do 2º lugar** (faixa de valor) e do 3º (produto Altta).
 ☐ **P2 · Orçar o custo da campanha** (cerca de R$ 5,5 a 6 mil de prêmios, ainda não está nas verbas).
 
-☐ **P2 · Guias de aplicação** (digitais): Prata = Posicionamento e Aquisição, Ouro = Posicionamento, Aquisição e Vendas. Definir quem escreve, o design e o prazo (roteiros até 15/02). Ver `material-de-aplicacao.md`.
+☐ **P2 · Guias de aplicação** (digitais): guia único "Posicionamento, Aquisição e Vendas" para o Ingresso Padrão. Definir quem escreve, o design e o prazo (roteiros até 15/02). Ver `material-de-aplicacao.md`.
 ☐ **P1 · Página de vendas:** protótipo em `pagina-de-vendas/index.html`. Falta checkout, endereço, política de privacidade e termos, e validar provas e nomes. Ver `pagina-de-vendas/LEIA-ME.md`.

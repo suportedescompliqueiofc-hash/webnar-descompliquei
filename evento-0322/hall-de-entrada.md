@@ -27,7 +27,7 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 | Momento | O que acontece | Detalhe de encantamento |
 |---|---|---|
 | **Chegada** | Recepcionista na porta | Saudação pelo nome, antes mesmo do check-in |
-| **1. Credenciamento** | Check-in nominal, pulseira, termo de imagem e kit | Atendimento prioritário para o Ouro. O kit já está separado com o nome |
+| **1. Credenciamento** | Check-in nominal, pulseira, termo de imagem e kit | Duas filas por tipo de pulseira (Padrão e Obsidian) só se necessário. O kit já está separado com o nome |
 | **4. Parceiros** | Mesas dos 4 parceiros | Material dos parceiros sobre a mesa, sem placas na parede |
 | **2. Cenário de fotos** | Foto de chegada nos arcos | Fotógrafo registra quem chega, com a foto enviada no WhatsApp do evento |
 | **7. Bar** | Welcome drink e água | Bebida de chegada servida por garçom, sem fila |
@@ -44,9 +44,9 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 | **Olfato** | Fragrância discreta e suave no hall. Evite perfume forte (alergia) e flor de cheiro intenso |
 | **Paladar** | Bebida de boas-vindas, água, e um petisco simples. A comida e a bebida fazem parte da infra de R$ 20 mil |
 | **Tato** | Kit com caderno de capa em verde floresta, pulseira de cetim e cartão de boas-vindas assinado |
-| **Pessoas** | Equipe vestida em verde e creme, saudação pelo nome, uma pessoa dedicada ao Ouro |
+| **Pessoas** | Equipe vestida em verde e creme, saudação pelo nome, uma pessoa dedicada ao atendimento dos convidados Obsidian (a confirmar) |
 
-**Benchmark que consegui verificar:** o G4 Valley dá ao ingresso do meio uma **área exclusiva** e lugar privilegiado ([Instaninja](https://www.instaninja.com.br/eventos/g4-valley-2026)). Para a Altta, isso vira o **cantinho Ouro**, com poltronas reservadas e atendimento prioritário.
+**Benchmark que consegui verificar:** o G4 Valley dá ao ingresso do meio uma **área exclusiva** e lugar privilegiado ([Instaninja](https://www.instaninja.com.br/eventos/g4-valley-2026)). Esse tipo de área exclusiva e de lugar privilegiado **saiu do ingresso** da Altta (não há mais plano Ouro). Se o Arthur quiser um cantinho para os convidados Obsidian, é decisão em aberto.
 
 ## 5. O que fazer com a foto do espaço
 
@@ -67,7 +67,7 @@ A primeira hora (17h às 18h) é o primeiro contato da pessoa com a Altta. Em de
 - **Estrutura:** três arcos brancos em túnel, com plintos de base e luz quente. Alugar ou produzir.
 - **Flores:** naturais ou artificiais. Artificiais duram a noite toda e evitam alergia e cheiro forte. Cores sugeridas: verde, creme e dourado.
 - **Tapete:** verde-floresta, que continua o do hall.
-- **Fila e fotógrafo:** um fotógrafo dedicado nos primeiros 60 minutos. O Ouro entra sem fila.
+- **Fila e fotógrafo:** um fotógrafo dedicado nos primeiros 60 minutos. Entrada sem fila só se o Arthur decidir para o Obsidian.
 - **Entrega das fotos:** pelo WhatsApp do evento ou QR code, com a hashtag do evento.
 - **Marca:** sem placa. Se quiser identificação, um detalhe pequeno em dourado no plinto.
 - **Quem produz e quanto custa:** a definir, sem cotação ainda.

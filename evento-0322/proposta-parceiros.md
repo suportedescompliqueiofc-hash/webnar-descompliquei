@@ -47,7 +47,8 @@ O Altta Summit é um encontro fechado da Altta para profissionais da harmonizaç
 
 - **Meta:** pelo menos 100 contatos qualificados.
 - **O que é um contato qualificado:** profissional da harmonização com cadastro completo (nome, WhatsApp, especialidade e faixa de faturamento mensal) e **autorização de contato por parceiros**.
-- **Origem:** participantes do evento e interessados cadastrados na campanha de ingressos.
+- **Origem:** participantes do evento (Ingresso Padrão e Obsidian) e interessados cadastrados na campanha de ingressos.
+- **Atenção:** é uma meta, não uma garantia. Depende do número de pessoas na sala e de quantas autorizarem o contato.
 - **Entrega:** planilha em até 7 dias depois do evento.
 - **Uso:** apenas para o contato comercial combinado, respeitando a LGPD e as regras do conselho da profissão. Depois de receber a lista, o parceiro é responsável pelo uso.
 

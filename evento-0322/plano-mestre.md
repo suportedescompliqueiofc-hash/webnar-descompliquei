@@ -2,7 +2,7 @@
 
 > Documento de trabalho para o time. Itens marcados **A DEFINIR** dependem de decisão ou de dado que ainda não temos.
 > Valores de **comida, bebida e plataforma** são estimativas, a confirmar com orçamentos reais.
-> Versão 3 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`) · meta de ingressos em `meta-vendas.md` e `meta-vendas.png` · **infra fixa em R$ 20 mil, com comida e bebida incluídas**
+> Versão 3 · 15/12/2026 · nome definido: **Altta Summit** (identidade em `identidade.md`) · meta de ingressos em `meta-vendas.md` (gráfico `meta-vendas.png` a regenerar) · **modelo de 2 ingressos (Padrão e Obsidian) desde 23/12** · **infra fixa em R$ 20 mil, com comida e bebida incluídas**
 
 ---
 
@@ -40,7 +40,7 @@
 | **Data** | Segunda-feira, **22/03/2027** (clínicas costumam folgar nesse dia) |
 | **Local** | Espaço fechado em Barra da Tijuca (contrato assinado). Nome e endereço: **A DEFINIR** no documento |
 | **Capacidade** | 120 pessoas |
-| **Divisão** | 85 ingressos pagos + cerca de 35 gratuidades (10 a 12 prospects qualificados, o resto é família) |
+| **Divisão** | cerca de 85 pessoas pagantes + cerca de 35 gratuidades (10 a 12 prospects qualificados, o resto é família) |
 | **Formato** | Tarde e início de noite, com pôr do sol (por volta das 18h em março, a confirmar) |
 | **Horário** | Credenciamento às 17h, início às 18h em ponto, encerramento às 22h |
 | **Público** | Profissionais da harmonização |
@@ -74,27 +74,27 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 
 | Meta | Piso | Alvo | Arrojada |
 |---|---|---|---|
-| Ingressos pagos vendidos (Bronze + Prata + Ouro) | 50 | 74 | 85 |
-| **Ouro (Plano 3, Topo) vendidos** | **6 (mínimo)** | **8** | **10** |
-| Receita de ingressos | R$ 35,9 mil | R$ 55,6 mil | R$ 66,6 mil |
-| Custo (infra + taxas) | R$ 22,5 mil | R$ 23,9 mil | R$ 24,7 mil |
-| **Resultado dos ingressos** | **R$ 13,3 mil** | **R$ 31,7 mil** | **R$ 42,0 mil** |
-| Presentes no total, com a família (estimativa) | cerca de 66 | cerca de 87 | cerca de 97 |
-| **Pessoas aptas a comprar** (pagantes presentes + cerca de 7 prospects gratuitos) | **cerca de 51** | **cerca de 72** | **cerca de 81** |
+| Pessoas pagantes (Ingresso Padrão, individual ou dupla) | 40 | 60 | 85 |
+| Receita bruta de ingressos (hipótese: 40% em dupla, lotes 35/40/25) | R$ 14,7 mil | R$ 22,1 mil | R$ 31,2 mil |
+| Líquido após taxas de 7% | R$ 13,7 mil | R$ 20,5 mil | R$ 29,1 mil |
+| **Resultado depois da infra (R$ 20 mil)** | **−R$ 6,3 mil** | **+R$ 0,5 mil** | **+R$ 9,1 mil** |
+| **Resultado depois da infra e das verbas (R$ 9,5 mil)** | **−R$ 15,8 mil** | **−R$ 9,0 mil** | **−R$ 0,4 mil** |
+| Presentes no total, com a família (estimativa) | cerca de 57 | cerca de 74 | cerca de 96 |
+| **Pessoas aptas a comprar** (pagantes presentes + cerca de 7 prospects gratuitos) | **cerca de 42** | **cerca de 59** | **cerca de 81** |
 | **Novos contratos da Altta** (meta: 25 a 30) | **25** | **28** | **30** |
 | Ticket médio dos contratos | R$ 6 mil | R$ 6 mil | R$ 6 mil |
 | **Valor contratado** | **R$ 150 mil** | **R$ 168 mil** | **R$ 180 mil** |
-| **Faturamento total projetado** (ingressos + contratos) | **R$ 186 mil** | **R$ 224 mil** | **R$ 247 mil** |
-| Conversão necessária sobre as pessoas aptas | cerca de 49% | cerca de 39% | cerca de 37% |
+| **Faturamento total projetado** (ingressos + contratos) | **R$ 165 mil** | **R$ 190 mil** | **R$ 211 mil** |
+| Conversão necessária sobre as pessoas aptas | cerca de 60% | cerca de 47% | cerca de 37% |
 | Em caixa dos contratos depois dos custos da empresa (≈ 67%) | cerca de R$ 100 mil | cerca de R$ 113 mil | cerca de R$ 121 mil |
 | Calls de diagnóstico (conversa de fechamento em metade dos casos) | cerca de 50 | cerca de 56 | cerca de 60 |
 | Cadastros com faturamento informado | 100% dos ingressos | | |
 
-**Ponto de equilíbrio dos ingressos:** 30 ingressos pagos, descontando só a infra e as taxas.
+**Ponto de equilíbrio dos ingressos:** cerca de 59 pessoas pagantes, descontando só a infra e as taxas (cerca de 87 com as verbas).
 
-**Atenção:** a conversão necessária (37% a 49% das pessoas aptas a comprar, já que só 10 a 12 gratuitos são prospects e o resto é família) é bem mais alta do que a hipótese anterior. A 30% de conversão, o Alvo rende cerca de 22 contratos (R$ 194 mil de faturamento total). Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
+**Atenção:** a conversão necessária (37% a 60% das pessoas aptas a comprar, já que só 10 a 12 gratuitos são prospects e o resto é família) é bem mais alta do que a hipótese anterior. A 30% de conversão, o Alvo rende cerca de 18 contratos (R$ 130 mil de faturamento total). Ela só se sustenta com cabines de diagnóstico no evento e fechamento nos 7 dias seguintes. Ver `meta-vendas.md`.
 
-**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 4,5 mil), na verba recomendada, o resultado dos ingressos cai para **R$ 3,8 mil (Piso), R$ 22,2 mil (Alvo) e R$ 32,5 mil (Arrojada)**, e o equilíbrio sobe para cerca de **45 ingressos pagos**. Ver seção 10 e `background-verbas.md`.
+**Verbas novas:** com filmagem (R$ 1 mil), tráfego (R$ 4 mil) e brindes (R$ 4,5 mil), na verba recomendada, o resultado dos ingressos fica em **−R$ 15,8 mil (Piso), −R$ 9,0 mil (Alvo) e −R$ 0,4 mil (Arrojada)**, e o equilíbrio passa de **85 pessoas pagantes**. Ver seção 10 e `background-verbas.md`.
 
 **Metas de conteúdo:** ver o briefing de filmagem (seção 8).
 
@@ -112,30 +112,32 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 | Assinatura | **Altta Summit** · 22.03.2027 · Barra da Tijuca |
 | Hashtag | #AlttaSummit |
 | Frases para testar | "O encontro de quem está por cima." · "Quem chega ao topo conta como." · "Acima do mercado, de frente para o pôr do sol." |
-| Planos (sugestão) | **Base**, **Ascensão** e **Topo** |
+| Ingressos | **Padrão** e **Obsidian** (os nomes Base, Ascensão e Topo foram descartados) |
 
 **Antes de divulgar, o time precisa verificar:** registro de marca no INPI (classes 35 e 41), domínio `.com.br`, perfil nas redes e eventos já existentes com nome parecido.
 
 A identidade completa está em `identidade.md`.
 
+**O ingresso não paga o evento sozinho:** o equilíbrio só da infra é de cerca de 60 pessoas pagantes e, com as verbas, passa de 85. Quem paga o evento é o contrato.
+
 ---
 
 ## 6. Oferta
 
-### 6.1 Ingressos (3 planos)
+### 6.1 Ingressos (2 tipos)
 
-| | **Plano 1 · Bronze** | **Plano 2 · Prata** | **Plano 3 · Ouro** |
+**Ingresso Padrão** (venda pública), por lote, com uma única dinâmica: "leve mais uma pessoa da área e pague menos" (individual ou 2 ingressos).
+
+| | Lote 1 (até 31/01) | Lote 2 (01/02 a 28/02) | Lote 3 (01/03 a 18/03) |
 |---|---|---|---|
-| Vagas pagas | 50 | 25 | 10 |
-| Lote 1 | R$ 397 | R$ 697 | |
-| Lote 2 | R$ 597 | R$ 797 | |
-| Lote 3 | R$ 697 | R$ 897 | |
-| Preço único | | | R$ 1.997 |
-| Entrega | Kit de boas-vindas (além do acesso, comida e bebida) | Kit de boas-vindas + Guia de Posicionamento e Aquisição + replay + lugar na frente | Kit premium + Guia de Posicionamento, Aquisição e Vendas + replay + lugar na frente + condição especial na mentoria do Dr. Bruno Velasco, cobertura de foto e vídeo no evento (bônus) e voucher de 35% para qualquer produto da Altta. Detalhes em `planos-e-ingressos.md` |
+| Individual | R$ 297 | R$ 397 | R$ 497 |
+| 2 ingressos | R$ 497 | R$ 697 (a confirmar) | R$ 897 (a confirmar) |
 
-**Meta do Plano 3 (Ouro): no mínimo 6 vendidos até 28/02**, por convite personalizado aos clientes e contatos de maior faturamento.
+Entrega (a confirmar): acesso à noite (credenciamento 17h, início 18h, fim 22h), comida e bebida, kit de boas-vindas e guia digital "Guia de Posicionamento, Aquisição e Vendas", enviado em até 2 dias depois do evento.
 
-Distribuição dos lotes: Plano 1 com 20 / 20 / 10 vagas e Plano 2 com 8 / 10 / 7.
+**Ingresso Obsidian** (convidado): não é vendido, é nominal e por lista. Clientes da base Altta/Obsidian confirmam só o nome, e os embaixadores entram por ele. Significado exato e se o cliente pode levar um convidado: em aberto.
+
+Antes havia Bronze, Prata e Ouro, que foram descartados. Voucher, condição na mentoria, replay, cobertura de foto e vídeo e lugar privilegiado saíram do ingresso (podem virar oferta pós-evento, decisão do Arthur). Detalhes em `planos-e-ingressos.md`.
 
 **Gratuidades (cerca de 35):** **10 a 12 prospects qualificados** (profissionais da harmonização, convidados dos clientes e parceiros, escolhidos pelo perfil) e **o restante é família**. Regras: confirmação nominal e valor do ingresso informado no convite para os prospects.
 
@@ -236,7 +238,7 @@ Captar o evento para três usos: **(1)** mostrar a energia e o nível da sala, *
 
 | Quando | O que acontece |
 |---|---|
-| até 22/12 | Nome do evento, identidade, acordo escrito com o Dr. Bruno, definição do Plano 3 |
+| até 22/12 | Nome do evento, identidade, acordo escrito com o Dr. Bruno, definição dos entregáveis do Ingresso Padrão |
 | 23/12 a 08/01 | Página e checkout prontos (time externo), criativos, lista de interessados |
 | **11/01** | **Abre o lote 1** (primeiro para clientes e convidados do jantar) |
 | 01/02 | Lote 2 (pausa de venda forte de 6 a 9/02, Carnaval) |
@@ -264,13 +266,13 @@ Detalhes e benchmark de brindes em `background-verbas.md`.
 | Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
 | **Total fora a taxa** | **R$ 27 a 32 mil** (recomendado R$ 29,5 mil) |
 
-Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 30 para cerca de **45 ingressos pagos**.
+Com a verba recomendada, o ponto de equilíbrio dos ingressos passa de cerca de 59 pessoas pagantes (só infra) para mais de **85**: o ingresso não cobre as verbas, quem cobre é o contrato.
 
 **Campanha dos embaixadores:** 5 a 6 embaixadores, jantar de lançamento na semana de 04/01, ranking de indicados com viagem ao Beto Carrero para o 1º lugar. Custo dos prêmios estimado em R$ 5,5 a 6 mil (jantar e kits ficam fora desta conta), ainda fora das verbas. Ver `campanha-embaixadores.md`.
 
 **Cenografia do hall:** sem verba definida. Ver `hall-de-entrada.md` e `benchmark-first-class.md`.
 
-**Parcerias:** quatro parceiros (Renova, advogada, contabilidade e seguro). A Renova entra sem cobrança. Duas cotas de apoio de R$ 3 a 5 mil poderiam somar R$ 6 a 10 mil e baixar o equilíbrio em 9 a 15 ingressos, mas esse valor não está nas contas. Detalhes em `parcerias.md`.
+**Parcerias:** quatro parceiros (Renova, advogada, contabilidade e seguro). A Renova entra sem cobrança. Duas cotas de apoio de R$ 3 a 5 mil poderiam somar R$ 6 a 10 mil e baixar o equilíbrio em cerca de 17 a 29 pessoas pagantes, mas esse valor não está nas contas. Detalhes em `parcerias.md`.
 
 ---
 
@@ -293,7 +295,7 @@ Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 30 para ce
 
 | Risco | Como reduzir |
 |---|---|
-| Vender poucos ingressos (lote 1 a R$ 397, lotes seguintes mais caros) | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio é de cerca de 45 ingressos pagos (com as verbas de filmagem, tráfego e brindes) e o piso é de 50 |
+| Vender poucas pessoas (lote 1 a R$ 297, lotes seguintes mais caros) | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio só da infra é de cerca de 60 pessoas pagantes e, com as verbas, passa de 85; o piso é de 40. Por isso o contrato é quem paga o evento |
 | Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
 | Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
 | Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |
@@ -308,7 +310,7 @@ Com a verba recomendada, o ponto de equilíbrio dos ingressos sobe de 30 para ce
 1. ~~Nome do evento~~ **definido: Altta Summit.** Falta a checagem de marca (INPI), domínio e perfil.
 2. **Nome e foto do Dr. Bruno** na divulgação: sim ou não (e a autorização dele).
 3. **Tema da palestra** do Dr. Bruno.
-4. **O que a Altta entrega no Plano 3.**
+4. **Entregáveis do Ingresso Padrão e significado do Obsidian** (ver `planos-e-ingressos.md`).
 5. **Mentoria do Dr. Bruno:** formato, preço, vagas e comissão.
 6. **Quem recebe o pagamento** das vendas da mentoria e quem atende o aluno depois.
 7. **Tamanho da base** (clientes e contatos) para dimensionar a captação.
