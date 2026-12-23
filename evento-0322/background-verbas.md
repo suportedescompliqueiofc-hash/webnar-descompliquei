@@ -75,12 +75,12 @@ Pelo que encontrei, o padrão é **kit incluído no ingresso base**, e os nívei
 - Cartão com **QR do WhatsApp do evento** e QR para agendar o diagnóstico.
 - Estimativa: R$ 30 por pessoa, para 100 kits = **R$ 3.000**.
 
-**Kit Ouro: saiu** com o fim dos planos Bronze, Prata e Ouro. Agora há um kit só, o de boas-vindas do Ingresso Padrão (conteúdo a confirmar). A linha de R$ 1.500 do kit Ouro fica sem destino definido; as contas atuais mantêm a verba de R$ 9,5 mil até o Arthur decidir se reduz ou reaproveita.
+**Kit Ouro: saiu** com o fim dos planos Bronze, Prata e Ouro. Agora há um kit só, o de boas-vindas do Ingresso Padrão (conteúdo a confirmar). **Decisão do Arthur (23/12/2026): manter a verba total em R$ 9,5 mil**, sem cortar brindes. Os R$ 1.500 que eram do kit Ouro passam a reforçar o kit de boas-vindas único (item melhor ou mais completo), a definir com o conteúdo do kit.
 
 | Opção | O que inclui | Custo |
 |---|---|---|
 | A. Enxuta | Kit básico para todos | R$ 3.000 |
-| **B. Recomendada (modelo antigo, com kit Ouro)** | Kit básico para todos + kit Ouro | **R$ 4.500** (a rever) |
+| **B. Recomendada (mantida)** | Kit de boas-vindas único, com os R$ 1.500 do antigo kit Ouro reaproveitados no kit | **R$ 4.500** |
 | C. Cheia (modelo antigo) | Kit básico + item extra para a Prata (R$ 40 × 25) + kit Ouro | R$ 6.000 |
 
 ### Regras que eu usaria
@@ -116,4 +116,4 @@ Credenciamento às **17h**, início às **18h em ponto** e encerramento às **22
 2. **Quem faz o tráfego** e a partir de qual data.
 3. **Número de WhatsApp** do evento e a ferramenta usada para as mensagens.
 4. **Briefing do evento** (programa com horários), que você disse que será estruturado depois.
-5. **Entregáveis do Ingresso Padrão** e destino da verba do antigo kit Ouro.
+5. **Entregáveis do Ingresso Padrão** e o conteúdo do kit (a verba de R$ 4.500 está mantida).
