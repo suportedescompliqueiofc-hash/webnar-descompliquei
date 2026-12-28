@@ -118,7 +118,7 @@ Premissas: infra **R$ 20 mil (fixo, com comida e bebida incluídas)**, taxas de 
 
 A identidade completa está em `identidade.md`.
 
-**O ingresso não paga o evento sozinho:** o equilíbrio só da infra é de cerca de 60 pessoas pagantes e, com as verbas, passa de 85. Quem paga o evento é o contrato.
+**O ingresso não paga o evento sozinho:** o equilíbrio só da infra é de cerca de 59 pessoas pagantes e, com as verbas, de cerca de 81. Quem paga o evento é o contrato.
 
 ---
 
@@ -266,7 +266,7 @@ Detalhes e benchmark de brindes em `background-verbas.md`.
 | Taxas da plataforma de ingresso e do cartão | cerca de 7% da receita |
 | **Total fora a taxa** | **R$ 26,7 a 28,7 mil** (recomendado R$ 27,7 mil) |
 
-Com a verba recomendada, o ponto de equilíbrio dos ingressos passa de cerca de 59 pessoas pagantes (só infra) para mais de **85**: o ingresso não cobre as verbas, quem cobre é o contrato.
+Com a verba recomendada, o ponto de equilíbrio dos ingressos passa de cerca de 59 pessoas pagantes (só infra) para cerca de **81**: o ingresso só cobre as verbas com a sala quase cheia, e quem cobre o resto é o contrato.
 
 **Campanha dos embaixadores:** 5 a 6 embaixadores, jantar de lançamento na semana de 04/01, ranking de indicados com viagem ao Beto Carrero para o 1º lugar. Custo dos prêmios estimado em R$ 5,5 a 6 mil (jantar e kits ficam fora desta conta), ainda fora das verbas. Ver `campanha-embaixadores.md`.
 
@@ -295,7 +295,7 @@ Com a verba recomendada, o ponto de equilíbrio dos ingressos passa de cerca de 
 
 | Risco | Como reduzir |
 |---|---|
-| Vender poucas pessoas (lote 1 a R$ 297, lotes seguintes mais caros) | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio só da infra é de cerca de 60 pessoas pagantes e, com as verbas, passa de 85; o piso é de 40. Por isso o contrato é quem paga o evento |
+| Vender poucas pessoas (lote 1 a R$ 297, lotes seguintes mais caros) | Começar pela base quente, acompanhar semanalmente com os gatilhos de `meta-vendas.md`. O equilíbrio só da infra é de cerca de 59 pessoas pagantes e, com as verbas, de cerca de 81; o piso é de 40. Por isso o contrato é quem paga o evento |
 | Gratuidades que não aparecem | Confirmação nominal, cobrança do espaço por presentes confirmados com data de corte |
 | Chuva e luz ruim | Confirmar a cobertura do espaço e ter plano alternativo para a hora do pôr do sol |
 | Duas ofertas confundirem o público | Separar por faixa de faturamento (feito no cadastro) e manter o pitch do Dr. Bruno primeiro |
